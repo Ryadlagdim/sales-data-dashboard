@@ -2,6 +2,10 @@
 
 Builds a self-contained, interactive HTML sales dashboard from a CSV dataset using Python, pandas and plotly. Open the result in any browser, no server needed.
 
+## Screenshots
+
+![Dashboard](screenshots/dashboard.png)
+
 ## What it does
 
 1. `data/generate_dataset.py` creates a reproducible 3,000-row e-commerce dataset (channels, segments, products, quantities, prices).
