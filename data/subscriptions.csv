@@ -1,0 +1,3001 @@
+sale_id,date,channel,segment,product,quantity,unit_price
+S-00001,2025-03-19,Mobile App,Consumer,Basic Plan,1,29
+S-00002,2025-02-18,Mobile App,Consumer,Add-on Support,5,19
+S-00003,2025-02-14,Mobile App,Business,Basic Plan,1,29
+S-00004,2025-10-10,Mobile App,Consumer,Basic Plan,5,29
+S-00005,2025-04-25,Store,Consumer,Basic Plan,5,29
+S-00006,2025-01-26,Web,Consumer,Pro Plan,5,79
+S-00007,2025-05-29,Mobile App,Consumer,Add-on Support,5,19
+S-00008,2025-06-07,Store,Consumer,Basic Plan,1,29
+S-00009,2025-11-24,Web,Business,Pro Plan,1,79
+S-00010,2025-02-02,Store,Consumer,Pro Plan,5,79
+S-00011,2025-12-15,Store,Business,Basic Plan,3,29
+S-00012,2025-08-21,Mobile App,Business,Pro Plan,2,79
+S-00013,2025-12-24,Web,Consumer,Add-on Support,5,19
+S-00014,2025-09-11,Mobile App,Business,Basic Plan,3,29
+S-00015,2025-02-07,Web,Business,Pro Plan,2,79
+S-00016,2025-03-19,Mobile App,Business,Add-on Support,1,19
+S-00017,2025-02-09,Store,Business,Training,3,149
+S-00018,2025-11-01,Mobile App,Business,Enterprise Plan,1,249
+S-00019,2025-05-19,Mobile App,Consumer,Add-on Support,1,19
+S-00020,2025-06-08,Store,Business,Enterprise Plan,3,249
+S-00021,2025-12-09,Mobile App,Consumer,Enterprise Plan,4,249
+S-00022,2025-11-09,Web,Business,Pro Plan,1,79
+S-00023,2025-05-28,Web,Consumer,Basic Plan,4,29
+S-00024,2025-09-12,Web,Consumer,Pro Plan,4,79
+S-00025,2025-05-23,Web,Business,Pro Plan,5,79
+S-00026,2025-08-01,Mobile App,Business,Basic Plan,2,29
+S-00027,2025-04-01,Web,Consumer,Basic Plan,2,29
+S-00028,2025-10-29,Web,Business,Basic Plan,3,29
+S-00029,2025-08-03,Store,Business,Basic Plan,5,29
+S-00030,2025-03-06,Store,Consumer,Pro Plan,4,79
+S-00031,2025-12-15,Store,Business,Add-on Support,4,19
+S-00032,2025-02-23,Mobile App,Business,Pro Plan,1,79
+S-00033,2025-04-17,Mobile App,Consumer,Basic Plan,1,29
+S-00034,2025-01-27,Web,Consumer,Basic Plan,5,29
+S-00035,2025-02-21,Mobile App,Consumer,Basic Plan,1,29
+S-00036,2025-11-11,Mobile App,Consumer,Add-on Support,3,19
+S-00037,2025-11-05,Mobile App,Business,Training,1,149
+S-00038,2025-09-07,Mobile App,Business,Basic Plan,4,29
+S-00039,2025-03-15,Web,Business,Basic Plan,3,29
+S-00040,2025-12-21,Web,Consumer,Pro Plan,2,79
+S-00041,2025-09-28,Mobile App,Consumer,Training,5,149
+S-00042,2025-09-28,Mobile App,Consumer,Training,3,149
+S-00043,2025-03-27,Mobile App,Consumer,Pro Plan,5,79
+S-00044,2025-09-15,Mobile App,Consumer,Pro Plan,5,79
+S-00045,2025-04-10,Web,Business,Add-on Support,2,19
+S-00046,2025-09-10,Mobile App,Consumer,Basic Plan,1,29
+S-00047,2025-08-30,Mobile App,Consumer,Add-on Support,5,19
+S-00048,2025-08-17,Store,Business,Training,3,149
+S-00049,2025-02-22,Web,Business,Basic Plan,2,29
+S-00050,2025-09-05,Store,Consumer,Basic Plan,4,29
+S-00051,2025-06-26,Store,Consumer,Training,1,149
+S-00052,2025-12-31,Web,Business,Training,2,149
+S-00053,2025-11-22,Mobile App,Consumer,Pro Plan,4,79
+S-00054,2025-02-13,Store,Consumer,Pro Plan,2,79
+S-00055,2025-01-15,Web,Business,Training,2,149
+S-00056,2025-11-02,Mobile App,Business,Pro Plan,2,79
+S-00057,2025-03-09,Web,Consumer,Pro Plan,1,79
+S-00058,2025-03-13,Mobile App,Consumer,Pro Plan,2,79
+S-00059,2025-04-19,Mobile App,Consumer,Basic Plan,5,29
+S-00060,2025-10-06,Mobile App,Consumer,Basic Plan,1,29
+S-00061,2025-07-01,Mobile App,Business,Training,5,149
+S-00062,2025-03-19,Store,Consumer,Basic Plan,4,29
+S-00063,2025-11-08,Web,Consumer,Add-on Support,2,19
+S-00064,2025-11-13,Store,Consumer,Basic Plan,5,29
+S-00065,2025-12-16,Store,Business,Basic Plan,1,29
+S-00066,2025-01-30,Web,Consumer,Add-on Support,3,19
+S-00067,2025-02-20,Store,Business,Basic Plan,5,29
+S-00068,2025-02-02,Mobile App,Business,Basic Plan,5,29
+S-00069,2025-11-07,Store,Consumer,Training,3,149
+S-00070,2025-10-01,Mobile App,Consumer,Pro Plan,5,79
+S-00071,2025-05-13,Store,Consumer,Add-on Support,4,19
+S-00072,2025-03-04,Mobile App,Business,Basic Plan,3,29
+S-00073,2025-05-04,Mobile App,Consumer,Basic Plan,2,29
+S-00074,2025-03-04,Web,Business,Enterprise Plan,2,249
+S-00075,2025-03-12,Mobile App,Consumer,Basic Plan,1,29
+S-00076,2025-09-07,Web,Consumer,Pro Plan,2,79
+S-00077,2025-09-21,Mobile App,Business,Enterprise Plan,4,249
+S-00078,2025-06-13,Web,Business,Basic Plan,1,29
+S-00079,2025-08-23,Mobile App,Consumer,Basic Plan,4,29
+S-00080,2025-11-16,Mobile App,Consumer,Basic Plan,1,29
+S-00081,2025-04-28,Web,Consumer,Training,3,149
+S-00082,2025-04-03,Mobile App,Consumer,Basic Plan,4,29
+S-00083,2025-12-13,Mobile App,Business,Add-on Support,2,19
+S-00084,2025-09-21,Store,Business,Pro Plan,3,79
+S-00085,2025-01-30,Store,Consumer,Basic Plan,4,29
+S-00086,2025-05-18,Web,Consumer,Add-on Support,3,19
+S-00087,2025-04-24,Web,Business,Basic Plan,1,29
+S-00088,2025-06-23,Store,Business,Pro Plan,3,79
+S-00089,2025-01-23,Store,Consumer,Pro Plan,1,79
+S-00090,2025-05-15,Web,Consumer,Training,2,149
+S-00091,2025-11-18,Mobile App,Consumer,Training,3,149
+S-00092,2025-12-11,Web,Business,Pro Plan,3,79
+S-00093,2025-05-09,Web,Consumer,Add-on Support,1,19
+S-00094,2025-10-10,Web,Business,Enterprise Plan,2,249
+S-00095,2025-02-24,Store,Business,Training,4,149
+S-00096,2025-07-21,Store,Business,Pro Plan,2,79
+S-00097,2025-06-25,Web,Consumer,Training,4,149
+S-00098,2025-01-28,Web,Consumer,Training,1,149
+S-00099,2025-05-11,Mobile App,Consumer,Pro Plan,1,79
+S-00100,2025-07-15,Store,Business,Basic Plan,5,29
+S-00101,2025-05-31,Web,Business,Basic Plan,2,29
+S-00102,2025-08-17,Web,Business,Basic Plan,3,29
+S-00103,2025-10-08,Mobile App,Consumer,Training,1,149
+S-00104,2025-06-08,Web,Business,Training,2,149
+S-00105,2025-07-15,Web,Business,Basic Plan,3,29
+S-00106,2025-04-13,Web,Consumer,Pro Plan,1,79
+S-00107,2025-02-15,Web,Business,Basic Plan,5,29
+S-00108,2025-01-12,Mobile App,Business,Basic Plan,2,29
+S-00109,2025-09-28,Web,Business,Basic Plan,3,29
+S-00110,2025-09-11,Web,Business,Enterprise Plan,5,249
+S-00111,2025-01-23,Store,Business,Pro Plan,5,79
+S-00112,2025-09-26,Store,Consumer,Basic Plan,5,29
+S-00113,2025-12-31,Store,Consumer,Add-on Support,1,19
+S-00114,2025-03-10,Store,Business,Basic Plan,1,29
+S-00115,2025-08-20,Store,Consumer,Pro Plan,1,79
+S-00116,2025-12-15,Web,Business,Pro Plan,3,79
+S-00117,2025-02-05,Store,Consumer,Basic Plan,5,29
+S-00118,2025-08-31,Mobile App,Consumer,Basic Plan,3,29
+S-00119,2025-04-16,Web,Business,Basic Plan,4,29
+S-00120,2025-02-09,Mobile App,Business,Add-on Support,1,19
+S-00121,2025-11-26,Web,Consumer,Pro Plan,5,79
+S-00122,2025-05-11,Store,Business,Basic Plan,5,29
+S-00123,2025-01-07,Mobile App,Consumer,Pro Plan,4,79
+S-00124,2025-12-11,Web,Consumer,Basic Plan,4,29
+S-00125,2025-09-22,Mobile App,Business,Basic Plan,4,29
+S-00126,2025-03-02,Store,Consumer,Pro Plan,3,79
+S-00127,2025-08-31,Web,Business,Training,4,149
+S-00128,2025-09-17,Mobile App,Business,Basic Plan,4,29
+S-00129,2025-04-18,Web,Consumer,Basic Plan,2,29
+S-00130,2025-05-15,Mobile App,Consumer,Enterprise Plan,5,249
+S-00131,2025-09-18,Mobile App,Consumer,Add-on Support,3,19
+S-00132,2025-09-06,Mobile App,Consumer,Basic Plan,2,29
+S-00133,2025-09-09,Store,Business,Basic Plan,4,29
+S-00134,2025-03-14,Mobile App,Business,Basic Plan,4,29
+S-00135,2025-06-19,Web,Business,Basic Plan,3,29
+S-00136,2025-03-03,Web,Consumer,Add-on Support,3,19
+S-00137,2025-02-03,Mobile App,Business,Basic Plan,5,29
+S-00138,2025-08-08,Mobile App,Consumer,Basic Plan,3,29
+S-00139,2025-12-05,Mobile App,Consumer,Basic Plan,2,29
+S-00140,2025-08-12,Store,Business,Training,2,149
+S-00141,2025-08-08,Web,Business,Add-on Support,5,19
+S-00142,2025-02-11,Web,Business,Pro Plan,4,79
+S-00143,2025-03-12,Store,Business,Pro Plan,4,79
+S-00144,2025-10-09,Web,Consumer,Basic Plan,4,29
+S-00145,2025-05-25,Mobile App,Business,Pro Plan,3,79
+S-00146,2025-05-03,Mobile App,Business,Pro Plan,5,79
+S-00147,2025-03-03,Web,Consumer,Enterprise Plan,1,249
+S-00148,2025-09-12,Store,Consumer,Basic Plan,4,29
+S-00149,2025-08-19,Mobile App,Consumer,Training,5,149
+S-00150,2025-02-16,Web,Business,Basic Plan,5,29
+S-00151,2025-05-03,Mobile App,Business,Basic Plan,5,29
+S-00152,2025-01-11,Store,Business,Basic Plan,4,29
+S-00153,2025-09-26,Web,Business,Pro Plan,3,79
+S-00154,2025-02-01,Mobile App,Business,Basic Plan,5,29
+S-00155,2025-03-06,Store,Consumer,Training,1,149
+S-00156,2025-05-08,Mobile App,Business,Basic Plan,4,29
+S-00157,2025-06-09,Web,Consumer,Pro Plan,1,79
+S-00158,2025-08-31,Store,Business,Pro Plan,1,79
+S-00159,2025-09-28,Mobile App,Business,Basic Plan,2,29
+S-00160,2025-04-25,Web,Consumer,Add-on Support,5,19
+S-00161,2025-02-25,Store,Business,Training,1,149
+S-00162,2025-01-21,Web,Consumer,Pro Plan,2,79
+S-00163,2025-01-20,Store,Business,Pro Plan,2,79
+S-00164,2025-09-28,Store,Business,Pro Plan,1,79
+S-00165,2025-06-03,Store,Consumer,Basic Plan,4,29
+S-00166,2025-11-04,Web,Consumer,Basic Plan,5,29
+S-00167,2025-08-24,Mobile App,Business,Basic Plan,2,29
+S-00168,2025-05-01,Store,Consumer,Pro Plan,1,79
+S-00169,2025-12-27,Store,Business,Training,1,149
+S-00170,2025-09-13,Store,Business,Basic Plan,1,29
+S-00171,2025-12-08,Mobile App,Business,Basic Plan,2,29
+S-00172,2025-12-23,Mobile App,Business,Pro Plan,3,79
+S-00173,2025-04-12,Web,Business,Enterprise Plan,5,249
+S-00174,2025-09-11,Web,Business,Basic Plan,2,29
+S-00175,2025-04-24,Mobile App,Business,Basic Plan,1,29
+S-00176,2025-09-11,Store,Consumer,Training,2,149
+S-00177,2025-12-07,Web,Consumer,Pro Plan,4,79
+S-00178,2025-01-13,Store,Consumer,Basic Plan,4,29
+S-00179,2025-01-31,Web,Business,Basic Plan,4,29
+S-00180,2025-06-10,Store,Consumer,Add-on Support,1,19
+S-00181,2025-06-18,Web,Consumer,Training,5,149
+S-00182,2025-01-17,Mobile App,Business,Enterprise Plan,3,249
+S-00183,2025-08-15,Web,Consumer,Training,1,149
+S-00184,2025-02-11,Mobile App,Business,Basic Plan,1,29
+S-00185,2025-04-17,Mobile App,Business,Pro Plan,3,79
+S-00186,2025-08-10,Web,Consumer,Add-on Support,4,19
+S-00187,2025-10-05,Mobile App,Consumer,Basic Plan,3,29
+S-00188,2025-08-31,Web,Business,Pro Plan,2,79
+S-00189,2025-07-27,Web,Business,Add-on Support,1,19
+S-00190,2025-02-01,Mobile App,Consumer,Pro Plan,1,79
+S-00191,2025-06-23,Mobile App,Business,Add-on Support,3,19
+S-00192,2025-11-12,Web,Business,Training,3,149
+S-00193,2025-06-02,Web,Consumer,Training,1,149
+S-00194,2025-02-24,Mobile App,Business,Add-on Support,4,19
+S-00195,2025-08-09,Mobile App,Consumer,Add-on Support,4,19
+S-00196,2025-06-05,Store,Consumer,Basic Plan,5,29
+S-00197,2025-06-13,Mobile App,Business,Basic Plan,5,29
+S-00198,2025-04-12,Mobile App,Consumer,Basic Plan,2,29
+S-00199,2025-11-29,Web,Business,Pro Plan,5,79
+S-00200,2025-03-24,Mobile App,Consumer,Pro Plan,1,79
+S-00201,2025-02-13,Web,Consumer,Basic Plan,4,29
+S-00202,2025-12-30,Mobile App,Consumer,Pro Plan,2,79
+S-00203,2025-08-24,Store,Consumer,Basic Plan,5,29
+S-00204,2025-12-07,Web,Business,Add-on Support,3,19
+S-00205,2025-05-18,Mobile App,Business,Basic Plan,3,29
+S-00206,2025-05-07,Web,Consumer,Basic Plan,2,29
+S-00207,2025-10-24,Web,Business,Basic Plan,1,29
+S-00208,2025-05-06,Store,Consumer,Pro Plan,1,79
+S-00209,2025-01-19,Web,Consumer,Enterprise Plan,4,249
+S-00210,2025-04-29,Mobile App,Business,Add-on Support,1,19
+S-00211,2025-04-30,Web,Consumer,Add-on Support,2,19
+S-00212,2025-10-26,Web,Consumer,Pro Plan,3,79
+S-00213,2025-04-02,Mobile App,Business,Pro Plan,1,79
+S-00214,2025-11-02,Store,Business,Basic Plan,2,29
+S-00215,2025-06-24,Web,Consumer,Basic Plan,2,29
+S-00216,2025-01-20,Store,Consumer,Training,1,149
+S-00217,2025-07-29,Store,Business,Add-on Support,2,19
+S-00218,2025-02-09,Web,Consumer,Pro Plan,4,79
+S-00219,2025-02-02,Mobile App,Consumer,Pro Plan,4,79
+S-00220,2025-03-21,Store,Consumer,Enterprise Plan,2,249
+S-00221,2025-05-19,Mobile App,Business,Pro Plan,3,79
+S-00222,2025-01-27,Mobile App,Business,Pro Plan,4,79
+S-00223,2025-07-06,Store,Consumer,Pro Plan,4,79
+S-00224,2025-04-15,Web,Business,Enterprise Plan,2,249
+S-00225,2025-02-16,Mobile App,Business,Pro Plan,4,79
+S-00226,2025-03-08,Web,Consumer,Add-on Support,5,19
+S-00227,2025-07-23,Web,Business,Basic Plan,5,29
+S-00228,2025-06-28,Mobile App,Consumer,Basic Plan,5,29
+S-00229,2025-02-04,Web,Business,Basic Plan,4,29
+S-00230,2025-04-12,Mobile App,Consumer,Add-on Support,1,19
+S-00231,2025-09-05,Mobile App,Consumer,Training,5,149
+S-00232,2025-07-18,Web,Consumer,Training,2,149
+S-00233,2025-11-11,Web,Business,Pro Plan,2,79
+S-00234,2025-01-22,Mobile App,Consumer,Pro Plan,4,79
+S-00235,2025-03-18,Web,Consumer,Pro Plan,1,79
+S-00236,2025-12-11,Web,Business,Add-on Support,1,19
+S-00237,2025-08-22,Store,Business,Pro Plan,4,79
+S-00238,2025-05-08,Mobile App,Business,Basic Plan,3,29
+S-00239,2025-08-13,Web,Consumer,Pro Plan,1,79
+S-00240,2025-09-08,Mobile App,Consumer,Pro Plan,4,79
+S-00241,2025-08-23,Web,Business,Add-on Support,4,19
+S-00242,2025-03-07,Mobile App,Business,Basic Plan,3,29
+S-00243,2025-08-15,Store,Consumer,Basic Plan,1,29
+S-00244,2025-02-12,Store,Business,Pro Plan,5,79
+S-00245,2025-09-16,Mobile App,Consumer,Basic Plan,1,29
+S-00246,2025-11-11,Store,Consumer,Add-on Support,2,19
+S-00247,2025-09-09,Mobile App,Consumer,Basic Plan,2,29
+S-00248,2025-06-29,Store,Business,Basic Plan,2,29
+S-00249,2025-11-11,Mobile App,Business,Basic Plan,2,29
+S-00250,2025-09-03,Web,Business,Basic Plan,5,29
+S-00251,2025-06-13,Mobile App,Consumer,Pro Plan,2,79
+S-00252,2025-03-24,Store,Business,Basic Plan,3,29
+S-00253,2025-03-28,Mobile App,Consumer,Add-on Support,5,19
+S-00254,2025-07-04,Mobile App,Consumer,Basic Plan,3,29
+S-00255,2025-11-19,Mobile App,Business,Training,3,149
+S-00256,2025-07-08,Store,Consumer,Pro Plan,3,79
+S-00257,2025-02-11,Mobile App,Consumer,Basic Plan,2,29
+S-00258,2025-01-25,Mobile App,Business,Pro Plan,3,79
+S-00259,2025-10-27,Store,Business,Pro Plan,1,79
+S-00260,2025-04-24,Web,Business,Enterprise Plan,5,249
+S-00261,2025-08-02,Store,Business,Pro Plan,1,79
+S-00262,2025-04-27,Store,Consumer,Basic Plan,1,29
+S-00263,2025-10-18,Mobile App,Business,Basic Plan,1,29
+S-00264,2025-10-01,Web,Business,Pro Plan,5,79
+S-00265,2025-03-10,Web,Business,Basic Plan,5,29
+S-00266,2025-03-23,Web,Consumer,Add-on Support,2,19
+S-00267,2025-08-19,Web,Consumer,Enterprise Plan,2,249
+S-00268,2025-05-19,Mobile App,Business,Add-on Support,1,19
+S-00269,2025-10-15,Mobile App,Business,Basic Plan,5,29
+S-00270,2025-09-10,Web,Consumer,Training,1,149
+S-00271,2025-09-30,Web,Business,Basic Plan,2,29
+S-00272,2025-01-30,Web,Consumer,Basic Plan,5,29
+S-00273,2025-04-11,Web,Business,Pro Plan,2,79
+S-00274,2025-11-26,Store,Business,Pro Plan,5,79
+S-00275,2025-06-08,Web,Business,Basic Plan,1,29
+S-00276,2025-09-02,Store,Consumer,Training,4,149
+S-00277,2025-08-27,Web,Business,Add-on Support,2,19
+S-00278,2025-02-23,Mobile App,Consumer,Basic Plan,1,29
+S-00279,2025-12-22,Mobile App,Consumer,Basic Plan,3,29
+S-00280,2025-12-14,Mobile App,Business,Pro Plan,3,79
+S-00281,2025-04-22,Web,Consumer,Pro Plan,2,79
+S-00282,2025-05-01,Store,Consumer,Basic Plan,2,29
+S-00283,2025-06-17,Web,Business,Enterprise Plan,3,249
+S-00284,2025-07-14,Store,Business,Pro Plan,4,79
+S-00285,2025-12-24,Web,Consumer,Add-on Support,4,19
+S-00286,2025-04-30,Store,Business,Training,2,149
+S-00287,2025-10-27,Web,Consumer,Pro Plan,2,79
+S-00288,2025-02-27,Web,Consumer,Basic Plan,3,29
+S-00289,2025-12-25,Web,Consumer,Training,1,149
+S-00290,2025-11-26,Store,Consumer,Basic Plan,1,29
+S-00291,2025-02-03,Store,Business,Enterprise Plan,2,249
+S-00292,2025-10-01,Store,Consumer,Add-on Support,4,19
+S-00293,2025-04-16,Web,Consumer,Basic Plan,1,29
+S-00294,2025-11-21,Web,Business,Basic Plan,4,29
+S-00295,2025-02-20,Store,Consumer,Basic Plan,3,29
+S-00296,2025-08-05,Mobile App,Consumer,Basic Plan,3,29
+S-00297,2025-05-25,Web,Business,Basic Plan,3,29
+S-00298,2025-11-05,Store,Business,Add-on Support,3,19
+S-00299,2025-01-16,Mobile App,Consumer,Pro Plan,4,79
+S-00300,2025-02-20,Mobile App,Business,Pro Plan,1,79
+S-00301,2025-04-21,Store,Consumer,Pro Plan,5,79
+S-00302,2025-03-29,Mobile App,Consumer,Add-on Support,5,19
+S-00303,2025-01-28,Web,Business,Basic Plan,4,29
+S-00304,2025-12-22,Web,Business,Basic Plan,5,29
+S-00305,2025-09-21,Mobile App,Consumer,Basic Plan,3,29
+S-00306,2025-12-25,Web,Business,Add-on Support,2,19
+S-00307,2025-11-22,Web,Business,Basic Plan,5,29
+S-00308,2025-11-18,Mobile App,Business,Add-on Support,1,19
+S-00309,2025-07-22,Store,Consumer,Pro Plan,4,79
+S-00310,2025-01-13,Mobile App,Consumer,Add-on Support,3,19
+S-00311,2025-10-07,Store,Consumer,Basic Plan,4,29
+S-00312,2025-11-19,Web,Business,Training,2,149
+S-00313,2025-12-19,Store,Consumer,Pro Plan,3,79
+S-00314,2025-09-25,Web,Business,Pro Plan,5,79
+S-00315,2025-03-28,Mobile App,Business,Enterprise Plan,3,249
+S-00316,2025-03-06,Mobile App,Business,Pro Plan,2,79
+S-00317,2025-05-17,Mobile App,Consumer,Pro Plan,2,79
+S-00318,2025-06-17,Store,Business,Training,2,149
+S-00319,2025-04-07,Mobile App,Consumer,Basic Plan,2,29
+S-00320,2025-02-22,Web,Business,Training,2,149
+S-00321,2025-06-04,Store,Business,Training,4,149
+S-00322,2025-02-25,Store,Consumer,Basic Plan,3,29
+S-00323,2025-07-18,Mobile App,Consumer,Basic Plan,1,29
+S-00324,2025-08-12,Store,Consumer,Pro Plan,5,79
+S-00325,2025-06-01,Mobile App,Consumer,Training,2,149
+S-00326,2025-07-27,Web,Consumer,Basic Plan,4,29
+S-00327,2025-10-28,Store,Business,Enterprise Plan,2,249
+S-00328,2025-12-01,Store,Consumer,Enterprise Plan,2,249
+S-00329,2025-08-21,Mobile App,Business,Pro Plan,3,79
+S-00330,2025-02-20,Mobile App,Consumer,Pro Plan,4,79
+S-00331,2025-11-19,Web,Business,Enterprise Plan,4,249
+S-00332,2025-01-11,Store,Business,Pro Plan,5,79
+S-00333,2025-04-04,Store,Business,Enterprise Plan,1,249
+S-00334,2025-09-08,Web,Consumer,Pro Plan,3,79
+S-00335,2025-03-24,Store,Consumer,Pro Plan,5,79
+S-00336,2025-10-22,Mobile App,Consumer,Basic Plan,4,29
+S-00337,2025-11-24,Mobile App,Business,Pro Plan,4,79
+S-00338,2025-08-22,Web,Consumer,Enterprise Plan,4,249
+S-00339,2025-03-04,Store,Business,Pro Plan,1,79
+S-00340,2025-07-15,Mobile App,Consumer,Basic Plan,1,29
+S-00341,2025-08-04,Store,Business,Basic Plan,5,29
+S-00342,2025-04-25,Mobile App,Business,Basic Plan,5,29
+S-00343,2025-07-20,Mobile App,Consumer,Training,2,149
+S-00344,2025-02-05,Store,Consumer,Basic Plan,4,29
+S-00345,2025-04-26,Web,Business,Pro Plan,4,79
+S-00346,2025-05-31,Store,Consumer,Pro Plan,4,79
+S-00347,2025-04-28,Mobile App,Business,Pro Plan,3,79
+S-00348,2025-12-14,Web,Business,Training,1,149
+S-00349,2025-05-24,Mobile App,Consumer,Add-on Support,3,19
+S-00350,2025-09-06,Mobile App,Consumer,Basic Plan,3,29
+S-00351,2025-06-05,Mobile App,Consumer,Basic Plan,1,29
+S-00352,2025-06-16,Web,Business,Add-on Support,5,19
+S-00353,2025-01-06,Web,Consumer,Basic Plan,3,29
+S-00354,2025-02-21,Store,Consumer,Basic Plan,2,29
+S-00355,2025-08-20,Mobile App,Consumer,Basic Plan,2,29
+S-00356,2025-10-01,Web,Consumer,Training,5,149
+S-00357,2025-06-02,Web,Business,Add-on Support,2,19
+S-00358,2025-08-13,Store,Consumer,Pro Plan,5,79
+S-00359,2025-08-03,Web,Consumer,Basic Plan,4,29
+S-00360,2025-01-30,Mobile App,Business,Pro Plan,2,79
+S-00361,2025-05-07,Mobile App,Consumer,Enterprise Plan,5,249
+S-00362,2025-01-04,Web,Business,Pro Plan,4,79
+S-00363,2025-09-12,Store,Business,Enterprise Plan,4,249
+S-00364,2025-08-03,Store,Consumer,Pro Plan,2,79
+S-00365,2025-11-22,Store,Consumer,Pro Plan,1,79
+S-00366,2025-12-16,Store,Business,Pro Plan,1,79
+S-00367,2025-09-06,Web,Consumer,Pro Plan,2,79
+S-00368,2025-11-17,Web,Business,Enterprise Plan,1,249
+S-00369,2025-07-07,Mobile App,Business,Add-on Support,5,19
+S-00370,2025-04-18,Mobile App,Business,Pro Plan,3,79
+S-00371,2025-10-11,Web,Business,Pro Plan,3,79
+S-00372,2025-09-10,Mobile App,Business,Pro Plan,5,79
+S-00373,2025-09-17,Mobile App,Consumer,Training,4,149
+S-00374,2025-06-19,Web,Business,Add-on Support,3,19
+S-00375,2025-11-22,Web,Consumer,Basic Plan,4,29
+S-00376,2025-07-27,Store,Consumer,Enterprise Plan,4,249
+S-00377,2025-01-04,Web,Consumer,Basic Plan,4,29
+S-00378,2025-12-03,Web,Business,Pro Plan,5,79
+S-00379,2025-12-11,Store,Consumer,Basic Plan,2,29
+S-00380,2025-11-21,Mobile App,Consumer,Basic Plan,1,29
+S-00381,2025-01-19,Mobile App,Consumer,Enterprise Plan,1,249
+S-00382,2025-03-13,Mobile App,Business,Pro Plan,3,79
+S-00383,2025-01-18,Mobile App,Consumer,Basic Plan,4,29
+S-00384,2025-10-24,Web,Business,Pro Plan,5,79
+S-00385,2025-03-02,Mobile App,Business,Pro Plan,4,79
+S-00386,2025-12-15,Mobile App,Consumer,Basic Plan,4,29
+S-00387,2025-10-08,Web,Consumer,Add-on Support,4,19
+S-00388,2025-03-19,Store,Consumer,Basic Plan,4,29
+S-00389,2025-12-17,Store,Consumer,Basic Plan,1,29
+S-00390,2025-03-04,Web,Business,Basic Plan,1,29
+S-00391,2025-10-19,Web,Business,Basic Plan,2,29
+S-00392,2025-07-07,Store,Consumer,Training,1,149
+S-00393,2025-10-13,Store,Business,Basic Plan,4,29
+S-00394,2025-05-11,Web,Consumer,Enterprise Plan,1,249
+S-00395,2025-11-30,Store,Consumer,Basic Plan,4,29
+S-00396,2025-11-04,Web,Business,Basic Plan,5,29
+S-00397,2025-07-08,Store,Business,Basic Plan,4,29
+S-00398,2025-03-16,Web,Business,Enterprise Plan,2,249
+S-00399,2025-08-02,Mobile App,Business,Pro Plan,4,79
+S-00400,2025-10-18,Mobile App,Business,Training,3,149
+S-00401,2025-11-30,Store,Business,Basic Plan,5,29
+S-00402,2025-01-08,Web,Business,Enterprise Plan,5,249
+S-00403,2025-05-07,Mobile App,Business,Pro Plan,4,79
+S-00404,2025-04-30,Mobile App,Business,Pro Plan,1,79
+S-00405,2025-05-18,Mobile App,Consumer,Basic Plan,5,29
+S-00406,2025-01-22,Mobile App,Consumer,Training,5,149
+S-00407,2025-10-08,Store,Business,Basic Plan,3,29
+S-00408,2025-10-04,Store,Business,Pro Plan,4,79
+S-00409,2025-04-30,Mobile App,Consumer,Basic Plan,4,29
+S-00410,2025-04-16,Mobile App,Consumer,Pro Plan,4,79
+S-00411,2025-02-14,Store,Business,Pro Plan,1,79
+S-00412,2025-10-24,Store,Business,Basic Plan,5,29
+S-00413,2025-09-17,Store,Consumer,Basic Plan,2,29
+S-00414,2025-02-17,Web,Business,Basic Plan,3,29
+S-00415,2025-07-03,Mobile App,Consumer,Pro Plan,2,79
+S-00416,2025-09-10,Mobile App,Consumer,Basic Plan,3,29
+S-00417,2025-02-11,Web,Business,Pro Plan,5,79
+S-00418,2025-05-24,Store,Consumer,Basic Plan,1,29
+S-00419,2025-10-17,Mobile App,Consumer,Basic Plan,3,29
+S-00420,2025-05-24,Mobile App,Consumer,Training,4,149
+S-00421,2025-11-08,Web,Business,Add-on Support,1,19
+S-00422,2025-04-03,Mobile App,Consumer,Basic Plan,1,29
+S-00423,2025-10-13,Mobile App,Business,Basic Plan,4,29
+S-00424,2025-02-02,Store,Business,Training,1,149
+S-00425,2025-02-16,Mobile App,Business,Enterprise Plan,5,249
+S-00426,2025-02-15,Store,Business,Basic Plan,2,29
+S-00427,2025-03-23,Mobile App,Consumer,Pro Plan,2,79
+S-00428,2025-05-12,Mobile App,Consumer,Basic Plan,5,29
+S-00429,2025-01-25,Mobile App,Business,Training,1,149
+S-00430,2025-06-12,Web,Consumer,Basic Plan,3,29
+S-00431,2025-08-14,Store,Consumer,Pro Plan,4,79
+S-00432,2025-05-12,Mobile App,Consumer,Basic Plan,3,29
+S-00433,2025-03-28,Mobile App,Consumer,Pro Plan,2,79
+S-00434,2025-01-07,Mobile App,Consumer,Training,1,149
+S-00435,2025-04-23,Web,Business,Basic Plan,2,29
+S-00436,2025-02-19,Mobile App,Consumer,Add-on Support,1,19
+S-00437,2025-06-23,Mobile App,Consumer,Pro Plan,4,79
+S-00438,2025-07-07,Web,Business,Basic Plan,2,29
+S-00439,2025-04-03,Store,Business,Enterprise Plan,5,249
+S-00440,2025-08-13,Web,Business,Add-on Support,4,19
+S-00441,2025-03-21,Web,Business,Pro Plan,5,79
+S-00442,2025-06-21,Web,Business,Add-on Support,4,19
+S-00443,2025-08-22,Mobile App,Consumer,Basic Plan,2,29
+S-00444,2025-01-30,Store,Consumer,Training,5,149
+S-00445,2025-05-27,Web,Business,Pro Plan,2,79
+S-00446,2025-08-10,Mobile App,Consumer,Training,2,149
+S-00447,2025-05-29,Mobile App,Consumer,Basic Plan,1,29
+S-00448,2025-05-31,Web,Consumer,Add-on Support,4,19
+S-00449,2025-06-24,Store,Consumer,Add-on Support,4,19
+S-00450,2025-09-27,Mobile App,Consumer,Basic Plan,3,29
+S-00451,2025-07-29,Web,Business,Pro Plan,5,79
+S-00452,2025-04-03,Store,Consumer,Basic Plan,2,29
+S-00453,2025-02-10,Web,Business,Basic Plan,3,29
+S-00454,2025-03-12,Store,Consumer,Basic Plan,5,29
+S-00455,2025-01-06,Web,Business,Basic Plan,1,29
+S-00456,2025-06-27,Mobile App,Business,Pro Plan,4,79
+S-00457,2025-07-29,Mobile App,Consumer,Basic Plan,3,29
+S-00458,2025-10-16,Mobile App,Consumer,Basic Plan,2,29
+S-00459,2025-10-22,Store,Consumer,Enterprise Plan,3,249
+S-00460,2025-08-17,Store,Consumer,Pro Plan,1,79
+S-00461,2025-05-06,Mobile App,Business,Pro Plan,5,79
+S-00462,2025-02-01,Mobile App,Consumer,Add-on Support,4,19
+S-00463,2025-01-14,Store,Consumer,Pro Plan,1,79
+S-00464,2025-02-15,Web,Consumer,Basic Plan,2,29
+S-00465,2025-05-09,Store,Consumer,Basic Plan,1,29
+S-00466,2025-12-24,Store,Consumer,Basic Plan,3,29
+S-00467,2025-11-03,Store,Business,Basic Plan,5,29
+S-00468,2025-08-16,Web,Business,Basic Plan,1,29
+S-00469,2025-01-24,Mobile App,Consumer,Enterprise Plan,4,249
+S-00470,2025-09-14,Mobile App,Consumer,Pro Plan,1,79
+S-00471,2025-03-12,Store,Consumer,Basic Plan,2,29
+S-00472,2025-10-21,Mobile App,Business,Basic Plan,2,29
+S-00473,2025-01-10,Store,Business,Training,4,149
+S-00474,2025-11-05,Store,Consumer,Pro Plan,4,79
+S-00475,2025-01-27,Mobile App,Business,Training,4,149
+S-00476,2025-06-21,Store,Business,Basic Plan,5,29
+S-00477,2025-06-14,Mobile App,Consumer,Add-on Support,3,19
+S-00478,2025-12-15,Mobile App,Consumer,Pro Plan,4,79
+S-00479,2025-01-06,Mobile App,Consumer,Enterprise Plan,5,249
+S-00480,2025-06-16,Mobile App,Consumer,Basic Plan,5,29
+S-00481,2025-04-26,Web,Business,Enterprise Plan,4,249
+S-00482,2025-08-21,Store,Consumer,Add-on Support,1,19
+S-00483,2025-11-25,Store,Business,Basic Plan,5,29
+S-00484,2025-10-05,Web,Consumer,Basic Plan,3,29
+S-00485,2025-01-07,Mobile App,Consumer,Basic Plan,1,29
+S-00486,2025-06-06,Mobile App,Consumer,Basic Plan,1,29
+S-00487,2025-09-21,Mobile App,Consumer,Basic Plan,4,29
+S-00488,2025-03-17,Mobile App,Consumer,Pro Plan,5,79
+S-00489,2025-05-31,Mobile App,Business,Basic Plan,3,29
+S-00490,2025-02-14,Store,Business,Basic Plan,4,29
+S-00491,2025-10-19,Web,Business,Pro Plan,2,79
+S-00492,2025-07-07,Mobile App,Business,Pro Plan,5,79
+S-00493,2025-06-08,Web,Consumer,Pro Plan,3,79
+S-00494,2025-09-20,Store,Business,Basic Plan,5,29
+S-00495,2025-06-30,Web,Consumer,Pro Plan,3,79
+S-00496,2025-09-09,Mobile App,Business,Pro Plan,2,79
+S-00497,2025-01-12,Web,Consumer,Basic Plan,5,29
+S-00498,2025-08-14,Store,Consumer,Add-on Support,5,19
+S-00499,2025-08-14,Mobile App,Consumer,Pro Plan,5,79
+S-00500,2025-12-13,Store,Consumer,Basic Plan,4,29
+S-00501,2025-06-30,Web,Consumer,Basic Plan,5,29
+S-00502,2025-05-22,Store,Consumer,Pro Plan,4,79
+S-00503,2025-11-19,Store,Consumer,Basic Plan,4,29
+S-00504,2025-01-03,Mobile App,Consumer,Add-on Support,4,19
+S-00505,2025-10-20,Web,Business,Pro Plan,3,79
+S-00506,2025-11-07,Web,Business,Add-on Support,4,19
+S-00507,2025-05-28,Store,Business,Enterprise Plan,3,249
+S-00508,2025-09-27,Store,Business,Pro Plan,3,79
+S-00509,2025-09-13,Mobile App,Business,Basic Plan,3,29
+S-00510,2025-06-05,Web,Business,Basic Plan,5,29
+S-00511,2025-04-29,Web,Business,Pro Plan,3,79
+S-00512,2025-11-08,Web,Business,Training,2,149
+S-00513,2025-01-06,Web,Consumer,Training,3,149
+S-00514,2025-09-12,Mobile App,Business,Pro Plan,5,79
+S-00515,2025-08-12,Store,Business,Pro Plan,4,79
+S-00516,2025-01-21,Store,Business,Pro Plan,4,79
+S-00517,2025-12-13,Web,Consumer,Training,1,149
+S-00518,2025-09-14,Mobile App,Consumer,Pro Plan,2,79
+S-00519,2025-09-07,Mobile App,Business,Training,5,149
+S-00520,2025-10-28,Mobile App,Consumer,Add-on Support,2,19
+S-00521,2025-07-07,Web,Business,Pro Plan,5,79
+S-00522,2025-12-02,Mobile App,Business,Basic Plan,5,29
+S-00523,2025-08-04,Store,Consumer,Add-on Support,5,19
+S-00524,2025-09-19,Web,Consumer,Basic Plan,4,29
+S-00525,2025-11-19,Store,Consumer,Basic Plan,3,29
+S-00526,2025-11-20,Store,Consumer,Pro Plan,4,79
+S-00527,2025-01-02,Mobile App,Consumer,Basic Plan,3,29
+S-00528,2025-02-20,Store,Consumer,Pro Plan,1,79
+S-00529,2025-09-12,Store,Business,Basic Plan,5,29
+S-00530,2025-03-15,Store,Consumer,Pro Plan,4,79
+S-00531,2025-03-16,Web,Consumer,Pro Plan,1,79
+S-00532,2025-03-29,Store,Business,Basic Plan,4,29
+S-00533,2025-02-01,Store,Consumer,Pro Plan,5,79
+S-00534,2025-05-02,Mobile App,Business,Basic Plan,2,29
+S-00535,2025-11-18,Web,Consumer,Basic Plan,3,29
+S-00536,2025-11-16,Mobile App,Consumer,Basic Plan,1,29
+S-00537,2025-07-22,Store,Consumer,Basic Plan,4,29
+S-00538,2025-05-03,Web,Consumer,Basic Plan,1,29
+S-00539,2025-10-28,Web,Business,Basic Plan,1,29
+S-00540,2025-08-22,Mobile App,Business,Add-on Support,5,19
+S-00541,2025-09-11,Web,Consumer,Basic Plan,4,29
+S-00542,2025-10-27,Web,Business,Enterprise Plan,3,249
+S-00543,2025-12-31,Mobile App,Consumer,Pro Plan,2,79
+S-00544,2025-03-29,Mobile App,Business,Basic Plan,2,29
+S-00545,2025-05-29,Mobile App,Business,Basic Plan,1,29
+S-00546,2025-07-17,Mobile App,Business,Basic Plan,1,29
+S-00547,2025-08-05,Mobile App,Consumer,Training,4,149
+S-00548,2025-05-26,Mobile App,Consumer,Basic Plan,4,29
+S-00549,2025-12-07,Web,Business,Basic Plan,2,29
+S-00550,2025-03-08,Web,Consumer,Basic Plan,3,29
+S-00551,2025-03-07,Store,Business,Pro Plan,4,79
+S-00552,2025-05-03,Web,Business,Add-on Support,3,19
+S-00553,2025-07-27,Mobile App,Consumer,Basic Plan,3,29
+S-00554,2025-09-16,Web,Consumer,Training,4,149
+S-00555,2025-12-28,Mobile App,Business,Enterprise Plan,5,249
+S-00556,2025-10-01,Web,Business,Training,5,149
+S-00557,2025-03-06,Web,Consumer,Pro Plan,5,79
+S-00558,2025-07-17,Web,Consumer,Add-on Support,3,19
+S-00559,2025-12-30,Web,Consumer,Basic Plan,2,29
+S-00560,2025-12-06,Web,Consumer,Basic Plan,5,29
+S-00561,2025-09-14,Mobile App,Consumer,Training,1,149
+S-00562,2025-02-15,Web,Business,Enterprise Plan,2,249
+S-00563,2025-07-24,Mobile App,Business,Add-on Support,4,19
+S-00564,2025-08-26,Store,Consumer,Add-on Support,3,19
+S-00565,2025-07-07,Store,Business,Basic Plan,4,29
+S-00566,2025-12-27,Store,Business,Basic Plan,2,29
+S-00567,2025-07-25,Mobile App,Consumer,Training,2,149
+S-00568,2025-05-19,Store,Consumer,Basic Plan,1,29
+S-00569,2025-11-08,Web,Business,Pro Plan,2,79
+S-00570,2025-03-21,Mobile App,Consumer,Add-on Support,5,19
+S-00571,2025-11-23,Web,Consumer,Basic Plan,5,29
+S-00572,2025-09-24,Mobile App,Business,Pro Plan,5,79
+S-00573,2025-01-01,Web,Business,Basic Plan,1,29
+S-00574,2025-10-27,Store,Consumer,Add-on Support,2,19
+S-00575,2025-01-20,Mobile App,Consumer,Enterprise Plan,3,249
+S-00576,2025-02-14,Mobile App,Business,Enterprise Plan,5,249
+S-00577,2025-05-24,Store,Consumer,Add-on Support,3,19
+S-00578,2025-08-06,Mobile App,Business,Training,5,149
+S-00579,2025-11-18,Store,Business,Enterprise Plan,5,249
+S-00580,2025-12-24,Web,Business,Basic Plan,5,29
+S-00581,2025-03-07,Mobile App,Consumer,Add-on Support,1,19
+S-00582,2025-10-14,Mobile App,Consumer,Training,5,149
+S-00583,2025-11-23,Web,Business,Basic Plan,2,29
+S-00584,2025-03-28,Mobile App,Business,Training,4,149
+S-00585,2025-11-22,Mobile App,Consumer,Basic Plan,2,29
+S-00586,2025-09-07,Store,Business,Enterprise Plan,2,249
+S-00587,2025-01-04,Store,Business,Enterprise Plan,2,249
+S-00588,2025-06-29,Store,Business,Training,2,149
+S-00589,2025-03-14,Store,Consumer,Add-on Support,3,19
+S-00590,2025-03-02,Store,Business,Pro Plan,2,79
+S-00591,2025-03-21,Store,Business,Enterprise Plan,4,249
+S-00592,2025-02-28,Store,Business,Add-on Support,1,19
+S-00593,2025-04-16,Web,Consumer,Pro Plan,3,79
+S-00594,2025-02-26,Store,Business,Basic Plan,4,29
+S-00595,2025-03-24,Mobile App,Business,Training,4,149
+S-00596,2025-05-29,Web,Consumer,Pro Plan,1,79
+S-00597,2025-09-06,Web,Business,Basic Plan,5,29
+S-00598,2025-11-27,Mobile App,Business,Basic Plan,4,29
+S-00599,2025-10-06,Mobile App,Consumer,Basic Plan,3,29
+S-00600,2025-11-26,Mobile App,Business,Training,2,149
+S-00601,2025-01-15,Web,Business,Basic Plan,2,29
+S-00602,2025-04-06,Store,Consumer,Basic Plan,1,29
+S-00603,2025-06-08,Store,Business,Add-on Support,4,19
+S-00604,2025-07-02,Mobile App,Consumer,Basic Plan,3,29
+S-00605,2025-07-09,Mobile App,Consumer,Basic Plan,1,29
+S-00606,2025-10-18,Store,Business,Basic Plan,1,29
+S-00607,2025-09-11,Mobile App,Business,Training,2,149
+S-00608,2025-11-05,Store,Consumer,Training,2,149
+S-00609,2025-03-25,Web,Business,Enterprise Plan,4,249
+S-00610,2025-01-21,Mobile App,Business,Basic Plan,2,29
+S-00611,2025-07-10,Web,Consumer,Basic Plan,5,29
+S-00612,2025-09-19,Mobile App,Consumer,Add-on Support,3,19
+S-00613,2025-01-29,Store,Business,Basic Plan,3,29
+S-00614,2025-01-05,Store,Consumer,Basic Plan,2,29
+S-00615,2025-01-03,Mobile App,Business,Pro Plan,5,79
+S-00616,2025-02-13,Store,Business,Basic Plan,5,29
+S-00617,2025-10-01,Store,Consumer,Pro Plan,4,79
+S-00618,2025-11-14,Web,Consumer,Training,3,149
+S-00619,2025-06-02,Store,Business,Pro Plan,3,79
+S-00620,2025-11-28,Web,Business,Pro Plan,3,79
+S-00621,2025-11-21,Web,Consumer,Pro Plan,2,79
+S-00622,2025-08-18,Store,Consumer,Enterprise Plan,2,249
+S-00623,2025-07-10,Store,Business,Enterprise Plan,3,249
+S-00624,2025-10-17,Mobile App,Business,Pro Plan,3,79
+S-00625,2025-04-03,Web,Consumer,Basic Plan,2,29
+S-00626,2025-05-10,Store,Consumer,Add-on Support,2,19
+S-00627,2025-05-09,Store,Business,Pro Plan,2,79
+S-00628,2025-04-26,Store,Consumer,Pro Plan,5,79
+S-00629,2025-10-18,Web,Business,Training,1,149
+S-00630,2025-03-10,Store,Consumer,Add-on Support,5,19
+S-00631,2025-12-18,Mobile App,Consumer,Basic Plan,2,29
+S-00632,2025-02-17,Web,Business,Pro Plan,5,79
+S-00633,2025-05-02,Web,Business,Basic Plan,1,29
+S-00634,2025-11-01,Web,Business,Basic Plan,3,29
+S-00635,2025-03-11,Mobile App,Consumer,Basic Plan,5,29
+S-00636,2025-04-14,Store,Consumer,Training,3,149
+S-00637,2025-06-24,Store,Consumer,Basic Plan,3,29
+S-00638,2025-07-10,Store,Business,Basic Plan,4,29
+S-00639,2025-11-06,Mobile App,Consumer,Basic Plan,3,29
+S-00640,2025-11-05,Web,Consumer,Pro Plan,2,79
+S-00641,2025-04-09,Store,Business,Basic Plan,1,29
+S-00642,2025-10-25,Mobile App,Consumer,Add-on Support,1,19
+S-00643,2025-02-07,Mobile App,Consumer,Pro Plan,2,79
+S-00644,2025-05-29,Store,Business,Pro Plan,2,79
+S-00645,2025-05-09,Store,Business,Pro Plan,4,79
+S-00646,2025-06-25,Web,Business,Basic Plan,5,29
+S-00647,2025-01-17,Web,Consumer,Pro Plan,2,79
+S-00648,2025-11-27,Store,Business,Pro Plan,4,79
+S-00649,2025-12-21,Mobile App,Business,Training,2,149
+S-00650,2025-11-09,Store,Consumer,Add-on Support,3,19
+S-00651,2025-04-21,Mobile App,Consumer,Basic Plan,5,29
+S-00652,2025-04-19,Web,Business,Pro Plan,4,79
+S-00653,2025-08-28,Mobile App,Business,Basic Plan,3,29
+S-00654,2025-10-24,Mobile App,Business,Basic Plan,2,29
+S-00655,2025-08-24,Store,Consumer,Basic Plan,2,29
+S-00656,2025-03-15,Mobile App,Business,Enterprise Plan,3,249
+S-00657,2025-05-15,Mobile App,Consumer,Basic Plan,1,29
+S-00658,2025-02-18,Web,Business,Training,5,149
+S-00659,2025-07-05,Mobile App,Consumer,Pro Plan,2,79
+S-00660,2025-06-05,Mobile App,Business,Enterprise Plan,5,249
+S-00661,2025-05-06,Mobile App,Business,Add-on Support,3,19
+S-00662,2025-06-22,Store,Business,Basic Plan,4,29
+S-00663,2025-05-05,Web,Business,Pro Plan,2,79
+S-00664,2025-01-04,Store,Business,Basic Plan,4,29
+S-00665,2025-10-19,Mobile App,Consumer,Pro Plan,5,79
+S-00666,2025-06-04,Store,Business,Basic Plan,3,29
+S-00667,2025-10-10,Store,Business,Enterprise Plan,1,249
+S-00668,2025-10-26,Web,Consumer,Training,3,149
+S-00669,2025-08-28,Mobile App,Business,Pro Plan,1,79
+S-00670,2025-06-13,Web,Business,Add-on Support,3,19
+S-00671,2025-03-26,Store,Business,Pro Plan,2,79
+S-00672,2025-04-22,Web,Business,Enterprise Plan,4,249
+S-00673,2025-11-05,Mobile App,Consumer,Basic Plan,2,29
+S-00674,2025-01-30,Web,Consumer,Basic Plan,1,29
+S-00675,2025-10-22,Mobile App,Consumer,Basic Plan,1,29
+S-00676,2025-10-02,Store,Consumer,Basic Plan,3,29
+S-00677,2025-04-19,Mobile App,Business,Training,1,149
+S-00678,2025-07-27,Store,Business,Pro Plan,2,79
+S-00679,2025-08-01,Web,Consumer,Basic Plan,5,29
+S-00680,2025-09-11,Store,Business,Basic Plan,3,29
+S-00681,2025-01-07,Web,Business,Training,5,149
+S-00682,2025-06-10,Web,Business,Enterprise Plan,5,249
+S-00683,2025-06-18,Web,Consumer,Enterprise Plan,1,249
+S-00684,2025-03-15,Store,Consumer,Basic Plan,3,29
+S-00685,2025-08-05,Mobile App,Consumer,Add-on Support,5,19
+S-00686,2025-04-28,Store,Business,Pro Plan,4,79
+S-00687,2025-11-28,Mobile App,Business,Add-on Support,5,19
+S-00688,2025-09-25,Store,Business,Basic Plan,2,29
+S-00689,2025-10-13,Mobile App,Consumer,Basic Plan,3,29
+S-00690,2025-11-18,Web,Business,Basic Plan,1,29
+S-00691,2025-11-16,Web,Consumer,Training,1,149
+S-00692,2025-04-15,Store,Consumer,Pro Plan,3,79
+S-00693,2025-07-07,Store,Consumer,Training,2,149
+S-00694,2025-03-24,Store,Consumer,Add-on Support,3,19
+S-00695,2025-05-05,Mobile App,Business,Add-on Support,2,19
+S-00696,2025-06-26,Mobile App,Business,Pro Plan,2,79
+S-00697,2025-01-14,Web,Consumer,Basic Plan,1,29
+S-00698,2025-07-25,Store,Business,Add-on Support,1,19
+S-00699,2025-07-12,Mobile App,Business,Basic Plan,2,29
+S-00700,2025-01-11,Mobile App,Business,Basic Plan,2,29
+S-00701,2025-04-15,Mobile App,Business,Basic Plan,3,29
+S-00702,2025-09-13,Web,Consumer,Basic Plan,4,29
+S-00703,2025-05-17,Web,Business,Add-on Support,3,19
+S-00704,2025-01-03,Mobile App,Consumer,Basic Plan,2,29
+S-00705,2025-11-09,Store,Business,Basic Plan,2,29
+S-00706,2025-04-18,Store,Business,Pro Plan,1,79
+S-00707,2025-08-13,Web,Business,Add-on Support,2,19
+S-00708,2025-06-02,Store,Consumer,Training,1,149
+S-00709,2025-01-05,Web,Business,Basic Plan,2,29
+S-00710,2025-06-30,Web,Consumer,Pro Plan,4,79
+S-00711,2025-02-16,Mobile App,Business,Enterprise Plan,4,249
+S-00712,2025-01-17,Store,Consumer,Add-on Support,2,19
+S-00713,2025-12-20,Web,Consumer,Add-on Support,2,19
+S-00714,2025-04-29,Store,Business,Pro Plan,1,79
+S-00715,2025-01-25,Mobile App,Consumer,Enterprise Plan,1,249
+S-00716,2025-09-07,Web,Business,Basic Plan,1,29
+S-00717,2025-12-17,Store,Consumer,Basic Plan,5,29
+S-00718,2025-02-27,Store,Business,Pro Plan,4,79
+S-00719,2025-02-09,Mobile App,Consumer,Training,2,149
+S-00720,2025-05-20,Store,Consumer,Enterprise Plan,1,249
+S-00721,2025-02-05,Web,Consumer,Basic Plan,5,29
+S-00722,2025-10-12,Mobile App,Business,Basic Plan,1,29
+S-00723,2025-01-22,Store,Business,Basic Plan,5,29
+S-00724,2025-06-19,Store,Business,Basic Plan,3,29
+S-00725,2025-06-12,Store,Business,Pro Plan,4,79
+S-00726,2025-07-18,Mobile App,Business,Training,2,149
+S-00727,2025-11-22,Web,Consumer,Add-on Support,5,19
+S-00728,2025-05-11,Store,Business,Pro Plan,2,79
+S-00729,2025-12-06,Web,Consumer,Add-on Support,5,19
+S-00730,2025-01-26,Mobile App,Business,Add-on Support,4,19
+S-00731,2025-06-11,Mobile App,Consumer,Pro Plan,4,79
+S-00732,2025-08-29,Store,Business,Enterprise Plan,5,249
+S-00733,2025-07-14,Web,Business,Pro Plan,3,79
+S-00734,2025-07-21,Store,Business,Enterprise Plan,5,249
+S-00735,2025-06-14,Web,Consumer,Enterprise Plan,5,249
+S-00736,2025-05-15,Mobile App,Business,Add-on Support,5,19
+S-00737,2025-10-20,Web,Consumer,Pro Plan,1,79
+S-00738,2025-09-28,Mobile App,Consumer,Training,5,149
+S-00739,2025-07-07,Web,Consumer,Basic Plan,2,29
+S-00740,2025-08-24,Web,Consumer,Add-on Support,3,19
+S-00741,2025-08-08,Web,Business,Pro Plan,2,79
+S-00742,2025-07-12,Web,Business,Enterprise Plan,3,249
+S-00743,2025-09-25,Store,Business,Enterprise Plan,4,249
+S-00744,2025-05-21,Mobile App,Business,Enterprise Plan,4,249
+S-00745,2025-08-19,Store,Business,Enterprise Plan,2,249
+S-00746,2025-03-18,Web,Consumer,Add-on Support,3,19
+S-00747,2025-12-05,Web,Business,Pro Plan,5,79
+S-00748,2025-07-15,Mobile App,Consumer,Basic Plan,5,29
+S-00749,2025-10-20,Mobile App,Consumer,Basic Plan,5,29
+S-00750,2025-10-06,Mobile App,Business,Basic Plan,3,29
+S-00751,2025-08-13,Web,Business,Basic Plan,1,29
+S-00752,2025-08-05,Mobile App,Business,Basic Plan,1,29
+S-00753,2025-07-12,Mobile App,Consumer,Enterprise Plan,3,249
+S-00754,2025-08-09,Store,Business,Training,3,149
+S-00755,2025-10-24,Web,Consumer,Basic Plan,5,29
+S-00756,2025-12-07,Web,Business,Pro Plan,1,79
+S-00757,2025-08-17,Mobile App,Business,Basic Plan,5,29
+S-00758,2025-11-26,Web,Consumer,Pro Plan,5,79
+S-00759,2025-08-25,Store,Business,Pro Plan,4,79
+S-00760,2025-04-01,Web,Business,Training,4,149
+S-00761,2025-09-20,Web,Consumer,Pro Plan,2,79
+S-00762,2025-01-21,Store,Business,Pro Plan,5,79
+S-00763,2025-07-18,Mobile App,Consumer,Basic Plan,1,29
+S-00764,2025-02-09,Store,Consumer,Basic Plan,1,29
+S-00765,2025-04-21,Store,Business,Pro Plan,1,79
+S-00766,2025-04-13,Store,Business,Add-on Support,4,19
+S-00767,2025-10-09,Store,Business,Add-on Support,5,19
+S-00768,2025-07-28,Web,Consumer,Basic Plan,3,29
+S-00769,2025-09-23,Web,Consumer,Basic Plan,5,29
+S-00770,2025-05-15,Web,Business,Basic Plan,4,29
+S-00771,2025-06-02,Store,Business,Basic Plan,5,29
+S-00772,2025-12-15,Web,Business,Add-on Support,3,19
+S-00773,2025-07-14,Mobile App,Business,Basic Plan,3,29
+S-00774,2025-01-27,Web,Business,Basic Plan,4,29
+S-00775,2025-12-30,Store,Consumer,Enterprise Plan,3,249
+S-00776,2025-06-24,Web,Business,Training,5,149
+S-00777,2025-06-10,Web,Consumer,Enterprise Plan,4,249
+S-00778,2025-06-15,Web,Business,Training,2,149
+S-00779,2025-05-30,Web,Consumer,Add-on Support,5,19
+S-00780,2025-07-27,Store,Business,Pro Plan,2,79
+S-00781,2025-01-30,Web,Business,Add-on Support,1,19
+S-00782,2025-02-06,Store,Business,Basic Plan,2,29
+S-00783,2025-10-15,Store,Consumer,Basic Plan,4,29
+S-00784,2025-12-12,Store,Business,Basic Plan,2,29
+S-00785,2025-03-23,Web,Consumer,Pro Plan,5,79
+S-00786,2025-02-18,Web,Consumer,Basic Plan,1,29
+S-00787,2025-12-04,Mobile App,Business,Pro Plan,4,79
+S-00788,2025-01-30,Store,Consumer,Basic Plan,1,29
+S-00789,2025-08-17,Mobile App,Consumer,Basic Plan,5,29
+S-00790,2025-12-28,Store,Consumer,Add-on Support,3,19
+S-00791,2025-06-16,Store,Consumer,Training,2,149
+S-00792,2025-12-07,Web,Business,Training,1,149
+S-00793,2025-03-21,Store,Business,Basic Plan,2,29
+S-00794,2025-12-22,Web,Consumer,Enterprise Plan,4,249
+S-00795,2025-04-05,Mobile App,Business,Basic Plan,4,29
+S-00796,2025-06-30,Web,Consumer,Basic Plan,5,29
+S-00797,2025-05-29,Mobile App,Business,Pro Plan,1,79
+S-00798,2025-09-12,Web,Consumer,Add-on Support,4,19
+S-00799,2025-06-05,Store,Consumer,Basic Plan,2,29
+S-00800,2025-05-19,Web,Business,Basic Plan,1,29
+S-00801,2025-02-21,Web,Business,Pro Plan,2,79
+S-00802,2025-12-03,Mobile App,Consumer,Training,2,149
+S-00803,2025-08-19,Mobile App,Consumer,Basic Plan,3,29
+S-00804,2025-04-02,Web,Business,Enterprise Plan,1,249
+S-00805,2025-08-21,Web,Consumer,Enterprise Plan,2,249
+S-00806,2025-08-25,Web,Consumer,Pro Plan,1,79
+S-00807,2025-02-19,Mobile App,Consumer,Pro Plan,4,79
+S-00808,2025-06-30,Web,Business,Pro Plan,2,79
+S-00809,2025-12-06,Web,Business,Pro Plan,1,79
+S-00810,2025-09-03,Mobile App,Consumer,Add-on Support,3,19
+S-00811,2025-05-03,Web,Consumer,Basic Plan,4,29
+S-00812,2025-10-05,Web,Business,Basic Plan,4,29
+S-00813,2025-10-19,Store,Consumer,Basic Plan,5,29
+S-00814,2025-04-12,Mobile App,Business,Basic Plan,5,29
+S-00815,2025-03-07,Web,Consumer,Basic Plan,1,29
+S-00816,2025-01-28,Mobile App,Consumer,Basic Plan,2,29
+S-00817,2025-03-29,Web,Business,Basic Plan,1,29
+S-00818,2025-11-16,Store,Consumer,Pro Plan,3,79
+S-00819,2025-03-03,Web,Consumer,Pro Plan,2,79
+S-00820,2025-09-20,Store,Consumer,Basic Plan,2,29
+S-00821,2025-06-22,Web,Consumer,Basic Plan,2,29
+S-00822,2025-12-21,Web,Business,Pro Plan,3,79
+S-00823,2025-08-25,Store,Consumer,Basic Plan,1,29
+S-00824,2025-07-30,Mobile App,Consumer,Basic Plan,1,29
+S-00825,2025-03-17,Store,Consumer,Add-on Support,2,19
+S-00826,2025-03-13,Web,Consumer,Add-on Support,2,19
+S-00827,2025-12-29,Web,Consumer,Enterprise Plan,4,249
+S-00828,2025-09-27,Mobile App,Consumer,Basic Plan,5,29
+S-00829,2025-04-12,Store,Consumer,Pro Plan,3,79
+S-00830,2025-02-17,Store,Business,Add-on Support,5,19
+S-00831,2025-09-10,Store,Business,Basic Plan,2,29
+S-00832,2025-12-22,Mobile App,Consumer,Basic Plan,4,29
+S-00833,2025-12-15,Store,Consumer,Add-on Support,4,19
+S-00834,2025-11-24,Store,Business,Pro Plan,5,79
+S-00835,2025-11-20,Web,Consumer,Pro Plan,3,79
+S-00836,2025-04-29,Web,Consumer,Add-on Support,5,19
+S-00837,2025-05-02,Mobile App,Consumer,Pro Plan,4,79
+S-00838,2025-07-22,Store,Business,Enterprise Plan,4,249
+S-00839,2025-02-14,Web,Business,Pro Plan,5,79
+S-00840,2025-08-07,Mobile App,Consumer,Training,3,149
+S-00841,2025-01-09,Web,Business,Pro Plan,4,79
+S-00842,2025-06-03,Mobile App,Consumer,Pro Plan,3,79
+S-00843,2025-02-12,Mobile App,Business,Pro Plan,4,79
+S-00844,2025-05-30,Mobile App,Consumer,Pro Plan,3,79
+S-00845,2025-08-15,Mobile App,Consumer,Basic Plan,1,29
+S-00846,2025-11-18,Web,Business,Basic Plan,2,29
+S-00847,2025-06-20,Web,Business,Pro Plan,2,79
+S-00848,2025-11-09,Mobile App,Business,Basic Plan,4,29
+S-00849,2025-09-17,Store,Consumer,Basic Plan,2,29
+S-00850,2025-01-05,Web,Consumer,Pro Plan,1,79
+S-00851,2025-08-21,Store,Business,Training,3,149
+S-00852,2025-10-10,Store,Business,Enterprise Plan,2,249
+S-00853,2025-05-10,Store,Business,Training,1,149
+S-00854,2025-06-19,Mobile App,Business,Pro Plan,3,79
+S-00855,2025-12-05,Store,Business,Pro Plan,5,79
+S-00856,2025-01-31,Store,Business,Add-on Support,4,19
+S-00857,2025-01-10,Web,Consumer,Pro Plan,5,79
+S-00858,2025-06-09,Store,Consumer,Pro Plan,5,79
+S-00859,2025-01-18,Mobile App,Business,Enterprise Plan,2,249
+S-00860,2025-05-19,Web,Consumer,Basic Plan,5,29
+S-00861,2025-09-18,Web,Business,Training,2,149
+S-00862,2025-11-25,Mobile App,Consumer,Enterprise Plan,3,249
+S-00863,2025-01-14,Mobile App,Business,Add-on Support,1,19
+S-00864,2025-12-13,Store,Business,Add-on Support,4,19
+S-00865,2025-12-30,Mobile App,Business,Training,3,149
+S-00866,2025-10-22,Mobile App,Consumer,Basic Plan,5,29
+S-00867,2025-03-13,Web,Consumer,Basic Plan,2,29
+S-00868,2025-09-24,Web,Business,Basic Plan,1,29
+S-00869,2025-07-16,Mobile App,Consumer,Pro Plan,3,79
+S-00870,2025-09-01,Web,Business,Basic Plan,4,29
+S-00871,2025-12-15,Mobile App,Business,Pro Plan,4,79
+S-00872,2025-08-30,Mobile App,Consumer,Basic Plan,2,29
+S-00873,2025-11-15,Mobile App,Business,Training,2,149
+S-00874,2025-06-11,Web,Consumer,Add-on Support,3,19
+S-00875,2025-08-29,Store,Business,Add-on Support,1,19
+S-00876,2025-07-05,Store,Business,Basic Plan,5,29
+S-00877,2025-11-19,Web,Business,Add-on Support,4,19
+S-00878,2025-01-22,Store,Business,Add-on Support,3,19
+S-00879,2025-07-04,Mobile App,Consumer,Pro Plan,1,79
+S-00880,2025-02-19,Store,Business,Add-on Support,1,19
+S-00881,2025-03-26,Store,Consumer,Training,1,149
+S-00882,2025-07-21,Store,Business,Add-on Support,4,19
+S-00883,2025-06-22,Mobile App,Consumer,Pro Plan,2,79
+S-00884,2025-09-24,Mobile App,Business,Pro Plan,2,79
+S-00885,2025-12-16,Web,Business,Basic Plan,1,29
+S-00886,2025-10-21,Store,Consumer,Pro Plan,5,79
+S-00887,2025-04-20,Store,Business,Pro Plan,2,79
+S-00888,2025-12-10,Web,Consumer,Basic Plan,3,29
+S-00889,2025-11-29,Mobile App,Business,Add-on Support,2,19
+S-00890,2025-12-27,Mobile App,Business,Pro Plan,1,79
+S-00891,2025-11-06,Store,Business,Add-on Support,5,19
+S-00892,2025-04-25,Mobile App,Consumer,Basic Plan,3,29
+S-00893,2025-02-10,Mobile App,Consumer,Enterprise Plan,5,249
+S-00894,2025-06-16,Web,Consumer,Basic Plan,4,29
+S-00895,2025-03-13,Mobile App,Business,Pro Plan,5,79
+S-00896,2025-08-17,Store,Consumer,Basic Plan,1,29
+S-00897,2025-08-28,Web,Business,Pro Plan,2,79
+S-00898,2025-06-24,Mobile App,Consumer,Basic Plan,2,29
+S-00899,2025-04-17,Mobile App,Consumer,Pro Plan,2,79
+S-00900,2025-01-15,Store,Business,Add-on Support,4,19
+S-00901,2025-11-19,Mobile App,Consumer,Pro Plan,5,79
+S-00902,2025-07-19,Store,Business,Basic Plan,2,29
+S-00903,2025-01-29,Mobile App,Business,Enterprise Plan,3,249
+S-00904,2025-09-02,Store,Consumer,Basic Plan,4,29
+S-00905,2025-12-16,Store,Business,Pro Plan,2,79
+S-00906,2025-04-08,Web,Business,Basic Plan,2,29
+S-00907,2025-04-10,Web,Consumer,Basic Plan,4,29
+S-00908,2025-12-27,Store,Consumer,Add-on Support,3,19
+S-00909,2025-12-26,Mobile App,Consumer,Basic Plan,5,29
+S-00910,2025-02-02,Mobile App,Consumer,Enterprise Plan,4,249
+S-00911,2025-11-25,Store,Business,Basic Plan,5,29
+S-00912,2025-03-25,Store,Business,Pro Plan,3,79
+S-00913,2025-01-23,Store,Consumer,Basic Plan,3,29
+S-00914,2025-01-16,Store,Business,Pro Plan,1,79
+S-00915,2025-03-20,Mobile App,Business,Basic Plan,4,29
+S-00916,2025-06-22,Mobile App,Business,Training,2,149
+S-00917,2025-09-28,Store,Business,Add-on Support,5,19
+S-00918,2025-07-01,Mobile App,Consumer,Pro Plan,2,79
+S-00919,2025-09-23,Mobile App,Business,Enterprise Plan,2,249
+S-00920,2025-08-12,Web,Consumer,Add-on Support,1,19
+S-00921,2025-10-27,Store,Business,Basic Plan,1,29
+S-00922,2025-02-14,Mobile App,Consumer,Basic Plan,2,29
+S-00923,2025-10-01,Web,Business,Add-on Support,3,19
+S-00924,2025-08-25,Mobile App,Consumer,Pro Plan,1,79
+S-00925,2025-07-01,Mobile App,Consumer,Basic Plan,1,29
+S-00926,2025-03-06,Web,Business,Pro Plan,4,79
+S-00927,2025-11-22,Store,Business,Pro Plan,1,79
+S-00928,2025-01-28,Mobile App,Consumer,Pro Plan,4,79
+S-00929,2025-05-03,Store,Business,Enterprise Plan,4,249
+S-00930,2025-03-02,Mobile App,Business,Pro Plan,1,79
+S-00931,2025-04-28,Web,Business,Enterprise Plan,5,249
+S-00932,2025-04-25,Store,Consumer,Add-on Support,2,19
+S-00933,2025-04-13,Web,Consumer,Basic Plan,4,29
+S-00934,2025-05-04,Web,Consumer,Basic Plan,5,29
+S-00935,2025-07-31,Mobile App,Consumer,Pro Plan,2,79
+S-00936,2025-09-03,Web,Consumer,Pro Plan,2,79
+S-00937,2025-09-28,Web,Business,Basic Plan,1,29
+S-00938,2025-07-15,Web,Consumer,Pro Plan,1,79
+S-00939,2025-02-13,Store,Consumer,Pro Plan,1,79
+S-00940,2025-11-11,Mobile App,Business,Enterprise Plan,4,249
+S-00941,2025-10-14,Store,Consumer,Enterprise Plan,1,249
+S-00942,2025-09-17,Mobile App,Consumer,Basic Plan,1,29
+S-00943,2025-04-17,Store,Business,Enterprise Plan,1,249
+S-00944,2025-02-14,Store,Business,Pro Plan,1,79
+S-00945,2025-05-03,Web,Consumer,Basic Plan,3,29
+S-00946,2025-06-08,Mobile App,Consumer,Basic Plan,4,29
+S-00947,2025-06-21,Web,Consumer,Pro Plan,1,79
+S-00948,2025-02-28,Store,Consumer,Basic Plan,5,29
+S-00949,2025-07-28,Store,Consumer,Pro Plan,1,79
+S-00950,2025-01-31,Store,Consumer,Training,2,149
+S-00951,2025-08-09,Web,Consumer,Add-on Support,5,19
+S-00952,2025-08-15,Mobile App,Consumer,Training,3,149
+S-00953,2025-06-28,Web,Business,Add-on Support,4,19
+S-00954,2025-08-15,Web,Business,Basic Plan,5,29
+S-00955,2025-06-16,Mobile App,Consumer,Add-on Support,1,19
+S-00956,2025-01-11,Mobile App,Consumer,Pro Plan,5,79
+S-00957,2025-06-18,Web,Consumer,Add-on Support,3,19
+S-00958,2025-09-30,Web,Consumer,Add-on Support,1,19
+S-00959,2025-06-10,Mobile App,Business,Add-on Support,3,19
+S-00960,2025-03-04,Mobile App,Consumer,Basic Plan,2,29
+S-00961,2025-11-29,Store,Consumer,Pro Plan,4,79
+S-00962,2025-09-23,Store,Consumer,Training,2,149
+S-00963,2025-01-07,Store,Business,Basic Plan,4,29
+S-00964,2025-04-01,Store,Business,Enterprise Plan,5,249
+S-00965,2025-12-20,Store,Business,Enterprise Plan,4,249
+S-00966,2025-05-12,Web,Consumer,Basic Plan,2,29
+S-00967,2025-11-13,Store,Consumer,Pro Plan,1,79
+S-00968,2025-12-22,Mobile App,Business,Pro Plan,1,79
+S-00969,2025-02-04,Store,Consumer,Basic Plan,1,29
+S-00970,2025-03-14,Store,Consumer,Pro Plan,4,79
+S-00971,2025-09-19,Store,Business,Pro Plan,4,79
+S-00972,2025-02-21,Mobile App,Business,Basic Plan,4,29
+S-00973,2025-12-20,Web,Business,Pro Plan,1,79
+S-00974,2025-08-24,Mobile App,Business,Add-on Support,2,19
+S-00975,2025-04-26,Web,Consumer,Basic Plan,3,29
+S-00976,2025-05-23,Store,Consumer,Enterprise Plan,2,249
+S-00977,2025-02-15,Web,Business,Basic Plan,3,29
+S-00978,2025-03-15,Mobile App,Consumer,Basic Plan,1,29
+S-00979,2025-11-30,Web,Consumer,Pro Plan,1,79
+S-00980,2025-01-08,Mobile App,Consumer,Basic Plan,3,29
+S-00981,2025-04-01,Web,Business,Pro Plan,3,79
+S-00982,2025-03-27,Store,Consumer,Pro Plan,2,79
+S-00983,2025-03-26,Mobile App,Business,Training,1,149
+S-00984,2025-04-10,Web,Business,Basic Plan,3,29
+S-00985,2025-08-30,Mobile App,Consumer,Basic Plan,1,29
+S-00986,2025-07-13,Mobile App,Consumer,Basic Plan,3,29
+S-00987,2025-08-13,Mobile App,Consumer,Basic Plan,1,29
+S-00988,2025-12-31,Mobile App,Consumer,Pro Plan,4,79
+S-00989,2025-09-03,Web,Consumer,Basic Plan,4,29
+S-00990,2025-03-02,Web,Consumer,Pro Plan,3,79
+S-00991,2025-08-29,Web,Business,Pro Plan,5,79
+S-00992,2025-09-18,Web,Business,Basic Plan,2,29
+S-00993,2025-07-12,Web,Consumer,Pro Plan,4,79
+S-00994,2025-05-03,Store,Consumer,Pro Plan,5,79
+S-00995,2025-04-19,Web,Consumer,Add-on Support,4,19
+S-00996,2025-08-24,Store,Consumer,Basic Plan,1,29
+S-00997,2025-11-20,Mobile App,Consumer,Add-on Support,2,19
+S-00998,2025-07-04,Web,Consumer,Basic Plan,4,29
+S-00999,2025-04-03,Store,Consumer,Pro Plan,5,79
+S-01000,2025-11-26,Mobile App,Consumer,Training,5,149
+S-01001,2025-09-13,Store,Consumer,Pro Plan,3,79
+S-01002,2025-06-14,Store,Consumer,Basic Plan,3,29
+S-01003,2025-11-30,Web,Consumer,Enterprise Plan,1,249
+S-01004,2025-02-11,Mobile App,Consumer,Pro Plan,1,79
+S-01005,2025-03-13,Web,Business,Basic Plan,3,29
+S-01006,2025-02-03,Mobile App,Consumer,Pro Plan,2,79
+S-01007,2025-09-05,Web,Consumer,Basic Plan,4,29
+S-01008,2025-09-09,Store,Consumer,Pro Plan,5,79
+S-01009,2025-04-09,Mobile App,Consumer,Training,3,149
+S-01010,2025-08-22,Mobile App,Consumer,Training,3,149
+S-01011,2025-04-01,Mobile App,Business,Basic Plan,1,29
+S-01012,2025-03-24,Web,Consumer,Pro Plan,2,79
+S-01013,2025-05-13,Store,Business,Pro Plan,4,79
+S-01014,2025-12-31,Mobile App,Consumer,Pro Plan,3,79
+S-01015,2025-03-03,Mobile App,Business,Basic Plan,2,29
+S-01016,2025-09-25,Web,Business,Training,1,149
+S-01017,2025-08-05,Web,Consumer,Basic Plan,5,29
+S-01018,2025-07-29,Mobile App,Consumer,Add-on Support,2,19
+S-01019,2025-05-18,Store,Business,Training,1,149
+S-01020,2025-02-23,Web,Business,Basic Plan,1,29
+S-01021,2025-03-31,Web,Business,Basic Plan,1,29
+S-01022,2025-06-03,Store,Consumer,Pro Plan,4,79
+S-01023,2025-12-03,Store,Business,Basic Plan,5,29
+S-01024,2025-04-09,Mobile App,Consumer,Training,5,149
+S-01025,2025-10-20,Mobile App,Consumer,Add-on Support,3,19
+S-01026,2025-07-30,Mobile App,Business,Pro Plan,1,79
+S-01027,2025-01-30,Store,Business,Enterprise Plan,2,249
+S-01028,2025-01-05,Mobile App,Business,Enterprise Plan,3,249
+S-01029,2025-12-30,Store,Consumer,Enterprise Plan,4,249
+S-01030,2025-04-30,Mobile App,Consumer,Training,2,149
+S-01031,2025-07-25,Web,Consumer,Pro Plan,3,79
+S-01032,2025-07-04,Mobile App,Business,Enterprise Plan,3,249
+S-01033,2025-04-24,Store,Consumer,Basic Plan,3,29
+S-01034,2025-09-19,Web,Business,Basic Plan,5,29
+S-01035,2025-02-09,Mobile App,Business,Pro Plan,3,79
+S-01036,2025-07-02,Mobile App,Business,Pro Plan,3,79
+S-01037,2025-09-04,Store,Consumer,Basic Plan,2,29
+S-01038,2025-03-01,Store,Business,Pro Plan,5,79
+S-01039,2025-11-21,Web,Consumer,Pro Plan,3,79
+S-01040,2025-06-04,Store,Business,Add-on Support,2,19
+S-01041,2025-11-04,Mobile App,Consumer,Add-on Support,2,19
+S-01042,2025-11-01,Store,Business,Add-on Support,5,19
+S-01043,2025-02-05,Web,Consumer,Basic Plan,1,29
+S-01044,2025-01-03,Web,Consumer,Enterprise Plan,2,249
+S-01045,2025-12-31,Web,Consumer,Basic Plan,1,29
+S-01046,2025-02-15,Web,Consumer,Basic Plan,4,29
+S-01047,2025-09-25,Mobile App,Business,Basic Plan,3,29
+S-01048,2025-09-03,Mobile App,Business,Pro Plan,1,79
+S-01049,2025-05-16,Web,Business,Training,1,149
+S-01050,2025-01-27,Store,Business,Basic Plan,2,29
+S-01051,2025-06-18,Mobile App,Business,Add-on Support,2,19
+S-01052,2025-10-14,Web,Consumer,Basic Plan,4,29
+S-01053,2025-01-09,Web,Business,Pro Plan,1,79
+S-01054,2025-02-18,Web,Consumer,Add-on Support,2,19
+S-01055,2025-08-20,Mobile App,Consumer,Add-on Support,5,19
+S-01056,2025-12-06,Mobile App,Business,Basic Plan,2,29
+S-01057,2025-10-26,Web,Consumer,Basic Plan,4,29
+S-01058,2025-05-13,Store,Business,Basic Plan,5,29
+S-01059,2025-01-30,Web,Consumer,Pro Plan,1,79
+S-01060,2025-05-29,Web,Business,Basic Plan,5,29
+S-01061,2025-04-05,Web,Business,Basic Plan,3,29
+S-01062,2025-02-01,Web,Business,Basic Plan,3,29
+S-01063,2025-12-15,Store,Business,Add-on Support,4,19
+S-01064,2025-06-06,Web,Business,Basic Plan,1,29
+S-01065,2025-06-16,Store,Consumer,Basic Plan,2,29
+S-01066,2025-11-19,Web,Business,Basic Plan,1,29
+S-01067,2025-03-03,Store,Business,Basic Plan,4,29
+S-01068,2025-02-08,Web,Consumer,Pro Plan,5,79
+S-01069,2025-09-05,Web,Business,Pro Plan,5,79
+S-01070,2025-06-12,Mobile App,Business,Basic Plan,3,29
+S-01071,2025-06-11,Store,Consumer,Pro Plan,1,79
+S-01072,2025-02-14,Store,Business,Add-on Support,2,19
+S-01073,2025-10-13,Web,Consumer,Basic Plan,4,29
+S-01074,2025-01-18,Mobile App,Consumer,Enterprise Plan,3,249
+S-01075,2025-02-13,Web,Business,Pro Plan,1,79
+S-01076,2025-01-27,Web,Business,Enterprise Plan,2,249
+S-01077,2025-12-25,Web,Business,Pro Plan,2,79
+S-01078,2025-11-06,Mobile App,Consumer,Add-on Support,2,19
+S-01079,2025-08-07,Store,Business,Basic Plan,3,29
+S-01080,2025-05-05,Mobile App,Consumer,Basic Plan,1,29
+S-01081,2025-07-17,Mobile App,Consumer,Basic Plan,2,29
+S-01082,2025-05-28,Mobile App,Business,Pro Plan,2,79
+S-01083,2025-03-08,Store,Consumer,Enterprise Plan,4,249
+S-01084,2025-09-20,Mobile App,Consumer,Basic Plan,1,29
+S-01085,2025-08-29,Store,Consumer,Basic Plan,5,29
+S-01086,2025-03-30,Store,Business,Basic Plan,2,29
+S-01087,2025-01-29,Web,Consumer,Enterprise Plan,5,249
+S-01088,2025-05-11,Store,Consumer,Basic Plan,1,29
+S-01089,2025-06-17,Web,Business,Training,3,149
+S-01090,2025-06-04,Mobile App,Business,Training,4,149
+S-01091,2025-02-26,Web,Consumer,Pro Plan,4,79
+S-01092,2025-10-18,Web,Consumer,Add-on Support,2,19
+S-01093,2025-06-07,Mobile App,Business,Add-on Support,4,19
+S-01094,2025-06-07,Web,Consumer,Pro Plan,5,79
+S-01095,2025-12-10,Web,Business,Enterprise Plan,2,249
+S-01096,2025-03-13,Store,Consumer,Add-on Support,5,19
+S-01097,2025-06-23,Mobile App,Business,Training,2,149
+S-01098,2025-07-04,Web,Consumer,Enterprise Plan,1,249
+S-01099,2025-01-14,Web,Consumer,Basic Plan,3,29
+S-01100,2025-02-04,Mobile App,Consumer,Basic Plan,2,29
+S-01101,2025-11-24,Mobile App,Business,Add-on Support,4,19
+S-01102,2025-06-08,Store,Business,Training,3,149
+S-01103,2025-06-09,Store,Business,Add-on Support,5,19
+S-01104,2025-11-04,Store,Consumer,Training,4,149
+S-01105,2025-01-07,Store,Consumer,Pro Plan,2,79
+S-01106,2025-10-05,Mobile App,Consumer,Basic Plan,5,29
+S-01107,2025-10-30,Store,Business,Basic Plan,1,29
+S-01108,2025-08-08,Web,Consumer,Enterprise Plan,5,249
+S-01109,2025-09-21,Store,Business,Basic Plan,1,29
+S-01110,2025-11-06,Web,Consumer,Basic Plan,3,29
+S-01111,2025-08-10,Web,Business,Add-on Support,1,19
+S-01112,2025-04-14,Mobile App,Business,Training,3,149
+S-01113,2025-04-06,Mobile App,Consumer,Pro Plan,2,79
+S-01114,2025-07-13,Store,Consumer,Pro Plan,2,79
+S-01115,2025-11-29,Store,Consumer,Basic Plan,5,29
+S-01116,2025-01-29,Web,Consumer,Pro Plan,5,79
+S-01117,2025-12-31,Web,Business,Add-on Support,2,19
+S-01118,2025-03-15,Web,Business,Pro Plan,1,79
+S-01119,2025-11-05,Store,Business,Pro Plan,5,79
+S-01120,2025-08-04,Web,Business,Basic Plan,1,29
+S-01121,2025-01-03,Mobile App,Consumer,Basic Plan,2,29
+S-01122,2025-04-29,Store,Consumer,Pro Plan,2,79
+S-01123,2025-04-14,Store,Consumer,Pro Plan,4,79
+S-01124,2025-12-30,Web,Business,Enterprise Plan,4,249
+S-01125,2025-01-27,Mobile App,Consumer,Training,4,149
+S-01126,2025-02-05,Store,Business,Add-on Support,2,19
+S-01127,2025-03-29,Store,Consumer,Basic Plan,5,29
+S-01128,2025-05-06,Web,Consumer,Basic Plan,2,29
+S-01129,2025-07-02,Store,Business,Add-on Support,3,19
+S-01130,2025-11-22,Web,Business,Basic Plan,1,29
+S-01131,2025-10-29,Mobile App,Consumer,Basic Plan,5,29
+S-01132,2025-08-02,Mobile App,Business,Basic Plan,5,29
+S-01133,2025-05-22,Mobile App,Consumer,Pro Plan,4,79
+S-01134,2025-03-16,Store,Consumer,Pro Plan,2,79
+S-01135,2025-12-26,Mobile App,Consumer,Basic Plan,4,29
+S-01136,2025-08-06,Mobile App,Business,Basic Plan,4,29
+S-01137,2025-08-27,Store,Consumer,Pro Plan,1,79
+S-01138,2025-09-02,Mobile App,Business,Add-on Support,4,19
+S-01139,2025-03-22,Store,Consumer,Pro Plan,2,79
+S-01140,2025-12-14,Mobile App,Business,Pro Plan,5,79
+S-01141,2025-04-23,Mobile App,Consumer,Pro Plan,5,79
+S-01142,2025-11-30,Web,Business,Pro Plan,1,79
+S-01143,2025-01-14,Store,Business,Basic Plan,4,29
+S-01144,2025-05-21,Mobile App,Consumer,Pro Plan,3,79
+S-01145,2025-06-16,Store,Business,Pro Plan,1,79
+S-01146,2025-07-18,Store,Business,Basic Plan,1,29
+S-01147,2025-07-18,Web,Business,Pro Plan,5,79
+S-01148,2025-06-20,Mobile App,Business,Basic Plan,2,29
+S-01149,2025-07-13,Web,Consumer,Training,2,149
+S-01150,2025-03-13,Web,Business,Basic Plan,2,29
+S-01151,2025-08-12,Mobile App,Consumer,Basic Plan,1,29
+S-01152,2025-10-10,Store,Consumer,Training,2,149
+S-01153,2025-04-09,Web,Business,Pro Plan,4,79
+S-01154,2025-11-19,Store,Consumer,Pro Plan,5,79
+S-01155,2025-06-04,Web,Consumer,Basic Plan,1,29
+S-01156,2025-01-20,Web,Business,Basic Plan,2,29
+S-01157,2025-03-24,Web,Consumer,Basic Plan,2,29
+S-01158,2025-12-11,Web,Business,Pro Plan,1,79
+S-01159,2025-08-11,Mobile App,Business,Training,4,149
+S-01160,2025-04-30,Mobile App,Consumer,Basic Plan,2,29
+S-01161,2025-03-19,Mobile App,Consumer,Basic Plan,4,29
+S-01162,2025-12-15,Web,Business,Pro Plan,5,79
+S-01163,2025-10-22,Web,Business,Add-on Support,4,19
+S-01164,2025-11-04,Store,Business,Add-on Support,4,19
+S-01165,2025-03-17,Web,Consumer,Pro Plan,4,79
+S-01166,2025-07-16,Web,Consumer,Basic Plan,5,29
+S-01167,2025-12-26,Store,Consumer,Add-on Support,3,19
+S-01168,2025-12-09,Web,Business,Pro Plan,4,79
+S-01169,2025-09-03,Store,Consumer,Basic Plan,3,29
+S-01170,2025-04-08,Mobile App,Consumer,Add-on Support,5,19
+S-01171,2025-10-24,Store,Business,Add-on Support,3,19
+S-01172,2025-10-14,Mobile App,Business,Pro Plan,2,79
+S-01173,2025-10-07,Mobile App,Business,Pro Plan,1,79
+S-01174,2025-01-24,Web,Business,Pro Plan,1,79
+S-01175,2025-05-31,Store,Business,Pro Plan,1,79
+S-01176,2025-03-10,Web,Business,Basic Plan,3,29
+S-01177,2025-11-07,Mobile App,Business,Add-on Support,3,19
+S-01178,2025-08-18,Store,Business,Basic Plan,1,29
+S-01179,2025-06-03,Web,Consumer,Basic Plan,3,29
+S-01180,2025-07-09,Web,Business,Basic Plan,5,29
+S-01181,2025-11-28,Mobile App,Business,Enterprise Plan,3,249
+S-01182,2025-12-24,Mobile App,Consumer,Pro Plan,1,79
+S-01183,2025-03-16,Store,Business,Enterprise Plan,1,249
+S-01184,2025-10-04,Store,Consumer,Pro Plan,3,79
+S-01185,2025-07-12,Web,Business,Pro Plan,5,79
+S-01186,2025-09-02,Web,Consumer,Basic Plan,1,29
+S-01187,2025-01-18,Web,Business,Add-on Support,5,19
+S-01188,2025-02-11,Store,Business,Pro Plan,3,79
+S-01189,2025-11-08,Web,Consumer,Add-on Support,1,19
+S-01190,2025-09-14,Mobile App,Business,Pro Plan,2,79
+S-01191,2025-04-25,Mobile App,Consumer,Basic Plan,3,29
+S-01192,2025-02-01,Web,Consumer,Basic Plan,5,29
+S-01193,2025-02-02,Store,Business,Basic Plan,5,29
+S-01194,2025-08-16,Web,Consumer,Pro Plan,4,79
+S-01195,2025-06-10,Store,Consumer,Training,4,149
+S-01196,2025-08-26,Mobile App,Consumer,Basic Plan,3,29
+S-01197,2025-12-17,Web,Business,Basic Plan,4,29
+S-01198,2025-03-12,Mobile App,Business,Add-on Support,4,19
+S-01199,2025-10-16,Mobile App,Consumer,Training,5,149
+S-01200,2025-10-29,Mobile App,Consumer,Pro Plan,3,79
+S-01201,2025-07-08,Mobile App,Consumer,Add-on Support,2,19
+S-01202,2025-05-25,Mobile App,Business,Pro Plan,5,79
+S-01203,2025-06-10,Web,Business,Pro Plan,2,79
+S-01204,2025-05-26,Mobile App,Business,Pro Plan,5,79
+S-01205,2025-12-17,Store,Business,Add-on Support,4,19
+S-01206,2025-11-21,Web,Consumer,Training,3,149
+S-01207,2025-04-08,Mobile App,Business,Basic Plan,2,29
+S-01208,2025-10-28,Web,Business,Enterprise Plan,1,249
+S-01209,2025-02-06,Web,Consumer,Basic Plan,2,29
+S-01210,2025-12-17,Mobile App,Consumer,Enterprise Plan,2,249
+S-01211,2025-12-08,Web,Business,Enterprise Plan,1,249
+S-01212,2025-02-14,Mobile App,Business,Training,5,149
+S-01213,2025-09-21,Mobile App,Business,Enterprise Plan,5,249
+S-01214,2025-04-03,Web,Consumer,Pro Plan,2,79
+S-01215,2025-04-25,Web,Consumer,Training,1,149
+S-01216,2025-09-21,Mobile App,Business,Basic Plan,4,29
+S-01217,2025-01-14,Web,Business,Training,1,149
+S-01218,2025-05-19,Store,Consumer,Add-on Support,4,19
+S-01219,2025-12-05,Web,Consumer,Pro Plan,1,79
+S-01220,2025-11-16,Store,Business,Training,2,149
+S-01221,2025-07-07,Store,Consumer,Pro Plan,3,79
+S-01222,2025-07-09,Mobile App,Consumer,Training,2,149
+S-01223,2025-03-18,Web,Consumer,Basic Plan,2,29
+S-01224,2025-10-18,Store,Consumer,Basic Plan,5,29
+S-01225,2025-08-26,Store,Consumer,Pro Plan,1,79
+S-01226,2025-03-13,Web,Consumer,Basic Plan,2,29
+S-01227,2025-07-02,Web,Consumer,Add-on Support,4,19
+S-01228,2025-08-08,Mobile App,Business,Pro Plan,1,79
+S-01229,2025-12-10,Web,Business,Basic Plan,5,29
+S-01230,2025-01-20,Store,Consumer,Basic Plan,2,29
+S-01231,2025-02-12,Mobile App,Consumer,Basic Plan,3,29
+S-01232,2025-08-05,Mobile App,Consumer,Pro Plan,5,79
+S-01233,2025-08-17,Web,Consumer,Add-on Support,2,19
+S-01234,2025-06-16,Web,Business,Basic Plan,2,29
+S-01235,2025-09-12,Web,Consumer,Pro Plan,1,79
+S-01236,2025-01-21,Mobile App,Consumer,Basic Plan,1,29
+S-01237,2025-04-08,Store,Business,Pro Plan,2,79
+S-01238,2025-04-18,Mobile App,Business,Basic Plan,4,29
+S-01239,2025-08-28,Web,Consumer,Basic Plan,4,29
+S-01240,2025-07-28,Web,Business,Basic Plan,3,29
+S-01241,2025-05-17,Store,Business,Basic Plan,2,29
+S-01242,2025-08-02,Store,Business,Basic Plan,1,29
+S-01243,2025-02-06,Web,Consumer,Basic Plan,3,29
+S-01244,2025-02-21,Mobile App,Business,Training,3,149
+S-01245,2025-12-09,Mobile App,Business,Basic Plan,3,29
+S-01246,2025-10-29,Mobile App,Consumer,Basic Plan,2,29
+S-01247,2025-08-12,Web,Consumer,Basic Plan,2,29
+S-01248,2025-01-24,Store,Consumer,Pro Plan,1,79
+S-01249,2025-05-03,Web,Consumer,Add-on Support,5,19
+S-01250,2025-05-18,Mobile App,Consumer,Training,3,149
+S-01251,2025-05-22,Web,Business,Pro Plan,4,79
+S-01252,2025-03-09,Web,Business,Basic Plan,2,29
+S-01253,2025-03-21,Store,Business,Pro Plan,1,79
+S-01254,2025-07-14,Web,Consumer,Basic Plan,1,29
+S-01255,2025-07-01,Web,Business,Basic Plan,5,29
+S-01256,2025-10-14,Store,Business,Basic Plan,5,29
+S-01257,2025-06-09,Store,Consumer,Pro Plan,4,79
+S-01258,2025-03-06,Mobile App,Business,Enterprise Plan,5,249
+S-01259,2025-04-24,Store,Business,Pro Plan,5,79
+S-01260,2025-01-12,Mobile App,Business,Basic Plan,5,29
+S-01261,2025-09-30,Mobile App,Business,Basic Plan,1,29
+S-01262,2025-12-27,Mobile App,Business,Add-on Support,5,19
+S-01263,2025-12-27,Store,Business,Pro Plan,5,79
+S-01264,2025-07-25,Store,Consumer,Basic Plan,3,29
+S-01265,2025-12-16,Web,Business,Pro Plan,3,79
+S-01266,2025-08-21,Mobile App,Consumer,Enterprise Plan,3,249
+S-01267,2025-04-17,Web,Business,Enterprise Plan,3,249
+S-01268,2025-12-22,Web,Business,Pro Plan,5,79
+S-01269,2025-07-04,Mobile App,Consumer,Basic Plan,4,29
+S-01270,2025-09-26,Store,Business,Training,2,149
+S-01271,2025-08-30,Web,Consumer,Basic Plan,4,29
+S-01272,2025-04-11,Mobile App,Business,Basic Plan,1,29
+S-01273,2025-06-23,Mobile App,Business,Enterprise Plan,3,249
+S-01274,2025-06-10,Web,Consumer,Pro Plan,2,79
+S-01275,2025-02-01,Store,Consumer,Pro Plan,3,79
+S-01276,2025-03-30,Web,Business,Basic Plan,4,29
+S-01277,2025-07-11,Store,Consumer,Basic Plan,1,29
+S-01278,2025-08-14,Store,Business,Training,5,149
+S-01279,2025-01-11,Mobile App,Business,Training,2,149
+S-01280,2025-01-06,Store,Business,Pro Plan,1,79
+S-01281,2025-06-20,Web,Consumer,Add-on Support,5,19
+S-01282,2025-04-16,Web,Consumer,Enterprise Plan,3,249
+S-01283,2025-12-29,Web,Consumer,Basic Plan,4,29
+S-01284,2025-10-22,Mobile App,Consumer,Pro Plan,1,79
+S-01285,2025-09-22,Store,Consumer,Pro Plan,5,79
+S-01286,2025-05-02,Web,Business,Pro Plan,3,79
+S-01287,2025-07-05,Web,Consumer,Training,1,149
+S-01288,2025-07-24,Web,Business,Basic Plan,2,29
+S-01289,2025-05-04,Mobile App,Consumer,Basic Plan,5,29
+S-01290,2025-06-05,Mobile App,Business,Add-on Support,4,19
+S-01291,2025-01-07,Web,Business,Pro Plan,4,79
+S-01292,2025-11-16,Web,Business,Basic Plan,5,29
+S-01293,2025-03-23,Web,Business,Training,4,149
+S-01294,2025-02-16,Mobile App,Business,Training,2,149
+S-01295,2025-02-04,Web,Consumer,Enterprise Plan,2,249
+S-01296,2025-08-10,Mobile App,Business,Pro Plan,3,79
+S-01297,2025-06-28,Store,Business,Training,2,149
+S-01298,2025-09-28,Mobile App,Consumer,Basic Plan,3,29
+S-01299,2025-10-05,Web,Consumer,Basic Plan,4,29
+S-01300,2025-06-21,Store,Business,Pro Plan,3,79
+S-01301,2025-11-13,Store,Business,Add-on Support,1,19
+S-01302,2025-09-30,Store,Business,Pro Plan,2,79
+S-01303,2025-02-28,Mobile App,Consumer,Basic Plan,4,29
+S-01304,2025-07-04,Web,Business,Basic Plan,1,29
+S-01305,2025-12-06,Web,Business,Basic Plan,3,29
+S-01306,2025-04-30,Web,Business,Pro Plan,2,79
+S-01307,2025-07-11,Store,Consumer,Add-on Support,1,19
+S-01308,2025-06-14,Store,Business,Pro Plan,1,79
+S-01309,2025-08-30,Web,Consumer,Pro Plan,1,79
+S-01310,2025-12-22,Web,Business,Pro Plan,5,79
+S-01311,2025-11-10,Web,Business,Basic Plan,3,29
+S-01312,2025-03-10,Store,Business,Pro Plan,5,79
+S-01313,2025-05-21,Mobile App,Business,Basic Plan,2,29
+S-01314,2025-11-12,Store,Consumer,Pro Plan,4,79
+S-01315,2025-06-13,Store,Consumer,Enterprise Plan,3,249
+S-01316,2025-10-09,Web,Consumer,Pro Plan,1,79
+S-01317,2025-11-16,Web,Consumer,Basic Plan,3,29
+S-01318,2025-02-05,Web,Consumer,Add-on Support,1,19
+S-01319,2025-04-28,Mobile App,Consumer,Pro Plan,4,79
+S-01320,2025-04-04,Web,Business,Pro Plan,3,79
+S-01321,2025-03-09,Mobile App,Business,Pro Plan,1,79
+S-01322,2025-01-12,Store,Consumer,Training,1,149
+S-01323,2025-05-30,Store,Business,Basic Plan,3,29
+S-01324,2025-02-14,Web,Business,Training,5,149
+S-01325,2025-05-24,Store,Consumer,Add-on Support,1,19
+S-01326,2025-04-27,Mobile App,Consumer,Enterprise Plan,5,249
+S-01327,2025-11-04,Web,Business,Pro Plan,5,79
+S-01328,2025-08-22,Web,Consumer,Pro Plan,3,79
+S-01329,2025-09-19,Web,Consumer,Basic Plan,3,29
+S-01330,2025-04-25,Web,Consumer,Pro Plan,4,79
+S-01331,2025-07-08,Mobile App,Business,Training,5,149
+S-01332,2025-11-16,Store,Business,Pro Plan,4,79
+S-01333,2025-06-27,Mobile App,Business,Basic Plan,2,29
+S-01334,2025-03-20,Mobile App,Consumer,Pro Plan,4,79
+S-01335,2025-04-18,Web,Consumer,Training,3,149
+S-01336,2025-02-18,Mobile App,Business,Pro Plan,3,79
+S-01337,2025-09-04,Mobile App,Business,Pro Plan,5,79
+S-01338,2025-04-22,Mobile App,Business,Pro Plan,1,79
+S-01339,2025-06-04,Mobile App,Consumer,Add-on Support,5,19
+S-01340,2025-10-16,Store,Consumer,Pro Plan,2,79
+S-01341,2025-02-18,Store,Business,Basic Plan,4,29
+S-01342,2025-12-11,Store,Business,Pro Plan,2,79
+S-01343,2025-03-21,Mobile App,Consumer,Add-on Support,5,19
+S-01344,2025-06-12,Web,Business,Add-on Support,4,19
+S-01345,2025-02-21,Web,Consumer,Basic Plan,2,29
+S-01346,2025-10-03,Web,Business,Pro Plan,5,79
+S-01347,2025-02-20,Web,Consumer,Pro Plan,4,79
+S-01348,2025-11-27,Store,Consumer,Basic Plan,5,29
+S-01349,2025-06-06,Store,Consumer,Pro Plan,5,79
+S-01350,2025-06-27,Mobile App,Consumer,Basic Plan,4,29
+S-01351,2025-11-26,Web,Business,Add-on Support,2,19
+S-01352,2025-02-21,Web,Consumer,Basic Plan,2,29
+S-01353,2025-02-13,Mobile App,Business,Basic Plan,1,29
+S-01354,2025-04-04,Mobile App,Consumer,Basic Plan,3,29
+S-01355,2025-04-25,Mobile App,Consumer,Training,4,149
+S-01356,2025-04-25,Web,Consumer,Basic Plan,3,29
+S-01357,2025-08-20,Store,Business,Enterprise Plan,1,249
+S-01358,2025-04-18,Mobile App,Consumer,Training,3,149
+S-01359,2025-07-30,Store,Business,Add-on Support,2,19
+S-01360,2025-02-07,Store,Business,Basic Plan,4,29
+S-01361,2025-09-29,Mobile App,Business,Pro Plan,2,79
+S-01362,2025-07-28,Web,Consumer,Add-on Support,5,19
+S-01363,2025-10-22,Web,Consumer,Basic Plan,1,29
+S-01364,2025-08-09,Web,Consumer,Enterprise Plan,3,249
+S-01365,2025-11-20,Web,Consumer,Pro Plan,4,79
+S-01366,2025-06-03,Mobile App,Consumer,Add-on Support,2,19
+S-01367,2025-12-03,Web,Business,Pro Plan,1,79
+S-01368,2025-06-16,Store,Consumer,Pro Plan,3,79
+S-01369,2025-01-25,Store,Consumer,Basic Plan,3,29
+S-01370,2025-06-01,Mobile App,Consumer,Basic Plan,1,29
+S-01371,2025-11-25,Web,Business,Basic Plan,1,29
+S-01372,2025-07-08,Store,Consumer,Add-on Support,5,19
+S-01373,2025-09-14,Store,Business,Pro Plan,1,79
+S-01374,2025-08-26,Mobile App,Business,Basic Plan,4,29
+S-01375,2025-08-11,Web,Business,Pro Plan,2,79
+S-01376,2025-11-27,Store,Business,Basic Plan,4,29
+S-01377,2025-10-12,Mobile App,Consumer,Pro Plan,5,79
+S-01378,2025-08-18,Mobile App,Consumer,Basic Plan,2,29
+S-01379,2025-11-09,Mobile App,Business,Pro Plan,2,79
+S-01380,2025-03-29,Mobile App,Consumer,Pro Plan,3,79
+S-01381,2025-05-02,Web,Consumer,Add-on Support,4,19
+S-01382,2025-11-11,Mobile App,Business,Basic Plan,5,29
+S-01383,2025-02-02,Web,Consumer,Pro Plan,4,79
+S-01384,2025-01-10,Mobile App,Business,Basic Plan,2,29
+S-01385,2025-02-15,Web,Consumer,Add-on Support,2,19
+S-01386,2025-11-23,Web,Consumer,Pro Plan,5,79
+S-01387,2025-09-23,Web,Consumer,Basic Plan,3,29
+S-01388,2025-08-02,Mobile App,Business,Add-on Support,5,19
+S-01389,2025-01-25,Store,Consumer,Basic Plan,5,29
+S-01390,2025-07-29,Mobile App,Consumer,Training,1,149
+S-01391,2025-02-02,Store,Consumer,Basic Plan,5,29
+S-01392,2025-05-23,Store,Business,Add-on Support,3,19
+S-01393,2025-08-12,Web,Business,Basic Plan,4,29
+S-01394,2025-06-03,Store,Business,Pro Plan,5,79
+S-01395,2025-09-22,Mobile App,Business,Basic Plan,2,29
+S-01396,2025-06-12,Store,Business,Pro Plan,3,79
+S-01397,2025-07-31,Store,Business,Pro Plan,5,79
+S-01398,2025-05-04,Mobile App,Business,Training,3,149
+S-01399,2025-11-10,Web,Consumer,Training,5,149
+S-01400,2025-10-13,Web,Consumer,Pro Plan,3,79
+S-01401,2025-03-31,Mobile App,Business,Add-on Support,5,19
+S-01402,2025-07-24,Mobile App,Consumer,Training,1,149
+S-01403,2025-02-23,Web,Business,Basic Plan,5,29
+S-01404,2025-01-23,Web,Business,Enterprise Plan,4,249
+S-01405,2025-04-11,Mobile App,Business,Enterprise Plan,4,249
+S-01406,2025-07-24,Store,Business,Enterprise Plan,2,249
+S-01407,2025-03-14,Store,Business,Pro Plan,5,79
+S-01408,2025-02-11,Web,Consumer,Pro Plan,5,79
+S-01409,2025-07-04,Mobile App,Business,Training,4,149
+S-01410,2025-11-04,Mobile App,Consumer,Basic Plan,5,29
+S-01411,2025-03-29,Web,Consumer,Enterprise Plan,5,249
+S-01412,2025-09-02,Mobile App,Consumer,Pro Plan,5,79
+S-01413,2025-10-10,Web,Business,Basic Plan,3,29
+S-01414,2025-05-17,Web,Business,Basic Plan,1,29
+S-01415,2025-04-23,Mobile App,Business,Training,1,149
+S-01416,2025-11-20,Mobile App,Consumer,Pro Plan,1,79
+S-01417,2025-04-27,Mobile App,Business,Training,2,149
+S-01418,2025-02-20,Mobile App,Business,Basic Plan,5,29
+S-01419,2025-02-16,Web,Business,Enterprise Plan,3,249
+S-01420,2025-01-30,Mobile App,Consumer,Basic Plan,1,29
+S-01421,2025-10-30,Web,Business,Add-on Support,5,19
+S-01422,2025-07-24,Web,Business,Basic Plan,3,29
+S-01423,2025-03-24,Web,Consumer,Basic Plan,5,29
+S-01424,2025-12-06,Store,Business,Add-on Support,5,19
+S-01425,2025-04-10,Mobile App,Business,Pro Plan,1,79
+S-01426,2025-07-10,Store,Consumer,Training,1,149
+S-01427,2025-12-28,Store,Business,Basic Plan,3,29
+S-01428,2025-09-26,Mobile App,Business,Training,4,149
+S-01429,2025-10-18,Mobile App,Consumer,Pro Plan,5,79
+S-01430,2025-02-28,Web,Consumer,Basic Plan,2,29
+S-01431,2025-09-10,Store,Business,Basic Plan,2,29
+S-01432,2025-08-17,Mobile App,Consumer,Training,2,149
+S-01433,2025-01-30,Web,Business,Add-on Support,1,19
+S-01434,2025-01-16,Web,Business,Basic Plan,4,29
+S-01435,2025-02-14,Mobile App,Consumer,Pro Plan,2,79
+S-01436,2025-10-28,Mobile App,Consumer,Add-on Support,3,19
+S-01437,2025-09-09,Mobile App,Business,Basic Plan,1,29
+S-01438,2025-09-16,Web,Business,Pro Plan,1,79
+S-01439,2025-08-09,Web,Consumer,Pro Plan,3,79
+S-01440,2025-01-14,Web,Consumer,Training,4,149
+S-01441,2025-09-08,Store,Business,Add-on Support,3,19
+S-01442,2025-10-27,Mobile App,Business,Add-on Support,1,19
+S-01443,2025-11-18,Mobile App,Business,Training,5,149
+S-01444,2025-09-13,Store,Business,Training,1,149
+S-01445,2025-07-27,Store,Consumer,Pro Plan,4,79
+S-01446,2025-09-16,Store,Consumer,Enterprise Plan,1,249
+S-01447,2025-08-29,Mobile App,Consumer,Enterprise Plan,5,249
+S-01448,2025-12-07,Store,Business,Add-on Support,1,19
+S-01449,2025-05-07,Mobile App,Business,Add-on Support,4,19
+S-01450,2025-11-18,Store,Consumer,Basic Plan,3,29
+S-01451,2025-05-01,Store,Business,Basic Plan,5,29
+S-01452,2025-12-04,Web,Business,Add-on Support,4,19
+S-01453,2025-11-21,Store,Consumer,Add-on Support,5,19
+S-01454,2025-06-05,Store,Consumer,Enterprise Plan,3,249
+S-01455,2025-01-08,Web,Business,Training,1,149
+S-01456,2025-05-06,Web,Consumer,Add-on Support,3,19
+S-01457,2025-07-15,Web,Business,Basic Plan,5,29
+S-01458,2025-02-21,Web,Business,Pro Plan,5,79
+S-01459,2025-06-27,Web,Business,Add-on Support,2,19
+S-01460,2025-05-28,Mobile App,Consumer,Add-on Support,5,19
+S-01461,2025-09-10,Web,Consumer,Basic Plan,2,29
+S-01462,2025-01-01,Mobile App,Consumer,Add-on Support,3,19
+S-01463,2025-03-21,Mobile App,Consumer,Basic Plan,3,29
+S-01464,2025-01-21,Store,Consumer,Pro Plan,4,79
+S-01465,2025-03-15,Mobile App,Consumer,Pro Plan,2,79
+S-01466,2025-03-20,Mobile App,Consumer,Add-on Support,1,19
+S-01467,2025-05-13,Web,Consumer,Basic Plan,4,29
+S-01468,2025-06-17,Web,Consumer,Pro Plan,3,79
+S-01469,2025-07-21,Store,Consumer,Enterprise Plan,5,249
+S-01470,2025-05-09,Store,Consumer,Pro Plan,2,79
+S-01471,2025-07-10,Web,Consumer,Pro Plan,1,79
+S-01472,2025-03-04,Web,Business,Enterprise Plan,1,249
+S-01473,2025-02-20,Store,Business,Basic Plan,4,29
+S-01474,2025-10-04,Web,Business,Add-on Support,1,19
+S-01475,2025-07-25,Web,Consumer,Basic Plan,2,29
+S-01476,2025-01-04,Web,Business,Basic Plan,1,29
+S-01477,2025-08-21,Store,Consumer,Basic Plan,4,29
+S-01478,2025-03-01,Web,Business,Pro Plan,3,79
+S-01479,2025-10-28,Mobile App,Business,Basic Plan,4,29
+S-01480,2025-12-25,Web,Business,Pro Plan,1,79
+S-01481,2025-05-25,Mobile App,Consumer,Basic Plan,2,29
+S-01482,2025-08-16,Mobile App,Consumer,Pro Plan,4,79
+S-01483,2025-11-15,Web,Consumer,Basic Plan,4,29
+S-01484,2025-08-16,Mobile App,Business,Basic Plan,4,29
+S-01485,2025-02-22,Web,Consumer,Basic Plan,5,29
+S-01486,2025-01-04,Mobile App,Business,Pro Plan,3,79
+S-01487,2025-03-05,Store,Consumer,Pro Plan,4,79
+S-01488,2025-06-07,Mobile App,Consumer,Enterprise Plan,3,249
+S-01489,2025-08-28,Mobile App,Business,Basic Plan,5,29
+S-01490,2025-03-13,Web,Business,Training,5,149
+S-01491,2025-07-31,Store,Consumer,Add-on Support,3,19
+S-01492,2025-09-12,Mobile App,Consumer,Add-on Support,4,19
+S-01493,2025-08-28,Mobile App,Consumer,Add-on Support,1,19
+S-01494,2025-04-24,Mobile App,Business,Basic Plan,2,29
+S-01495,2025-10-23,Store,Business,Pro Plan,4,79
+S-01496,2025-02-25,Web,Consumer,Pro Plan,3,79
+S-01497,2025-10-26,Store,Business,Pro Plan,4,79
+S-01498,2025-10-20,Mobile App,Consumer,Enterprise Plan,2,249
+S-01499,2025-10-30,Store,Business,Training,3,149
+S-01500,2025-06-11,Mobile App,Business,Basic Plan,1,29
+S-01501,2025-10-16,Store,Consumer,Training,1,149
+S-01502,2025-01-29,Mobile App,Business,Add-on Support,1,19
+S-01503,2025-05-02,Mobile App,Business,Add-on Support,4,19
+S-01504,2025-07-29,Store,Consumer,Training,1,149
+S-01505,2025-03-30,Store,Consumer,Enterprise Plan,1,249
+S-01506,2025-09-28,Store,Business,Pro Plan,3,79
+S-01507,2025-10-11,Mobile App,Business,Basic Plan,2,29
+S-01508,2025-02-10,Mobile App,Business,Basic Plan,1,29
+S-01509,2025-07-26,Store,Business,Add-on Support,3,19
+S-01510,2025-04-30,Mobile App,Consumer,Pro Plan,4,79
+S-01511,2025-08-21,Store,Business,Basic Plan,2,29
+S-01512,2025-12-01,Mobile App,Consumer,Pro Plan,2,79
+S-01513,2025-07-05,Store,Business,Basic Plan,5,29
+S-01514,2025-02-21,Store,Business,Basic Plan,4,29
+S-01515,2025-06-13,Web,Consumer,Basic Plan,4,29
+S-01516,2025-08-09,Store,Business,Enterprise Plan,3,249
+S-01517,2025-10-21,Store,Consumer,Pro Plan,3,79
+S-01518,2025-11-21,Mobile App,Business,Basic Plan,5,29
+S-01519,2025-12-23,Mobile App,Consumer,Pro Plan,1,79
+S-01520,2025-01-16,Store,Business,Pro Plan,3,79
+S-01521,2025-08-11,Store,Consumer,Pro Plan,4,79
+S-01522,2025-08-29,Web,Business,Training,4,149
+S-01523,2025-12-22,Mobile App,Business,Add-on Support,2,19
+S-01524,2025-08-15,Store,Consumer,Pro Plan,3,79
+S-01525,2025-11-03,Web,Consumer,Pro Plan,3,79
+S-01526,2025-01-12,Web,Business,Pro Plan,3,79
+S-01527,2025-04-09,Store,Consumer,Training,2,149
+S-01528,2025-05-27,Web,Business,Pro Plan,5,79
+S-01529,2025-02-19,Mobile App,Business,Basic Plan,5,29
+S-01530,2025-11-25,Mobile App,Business,Pro Plan,5,79
+S-01531,2025-12-04,Store,Consumer,Basic Plan,2,29
+S-01532,2025-06-14,Web,Business,Basic Plan,3,29
+S-01533,2025-01-13,Store,Business,Add-on Support,3,19
+S-01534,2025-05-20,Web,Consumer,Basic Plan,3,29
+S-01535,2025-07-08,Mobile App,Consumer,Basic Plan,5,29
+S-01536,2025-05-09,Web,Business,Basic Plan,4,29
+S-01537,2025-09-27,Store,Consumer,Basic Plan,3,29
+S-01538,2025-11-15,Mobile App,Consumer,Pro Plan,4,79
+S-01539,2025-03-10,Web,Business,Pro Plan,5,79
+S-01540,2025-05-01,Web,Consumer,Enterprise Plan,1,249
+S-01541,2025-09-26,Web,Consumer,Basic Plan,5,29
+S-01542,2025-09-11,Mobile App,Business,Enterprise Plan,3,249
+S-01543,2025-04-09,Store,Consumer,Enterprise Plan,4,249
+S-01544,2025-09-01,Web,Consumer,Pro Plan,3,79
+S-01545,2025-05-21,Mobile App,Consumer,Basic Plan,4,29
+S-01546,2025-09-28,Web,Consumer,Basic Plan,5,29
+S-01547,2025-07-12,Web,Business,Pro Plan,2,79
+S-01548,2025-06-21,Mobile App,Consumer,Pro Plan,4,79
+S-01549,2025-07-23,Web,Business,Basic Plan,1,29
+S-01550,2025-09-08,Web,Consumer,Training,5,149
+S-01551,2025-03-02,Store,Business,Pro Plan,2,79
+S-01552,2025-02-21,Mobile App,Consumer,Pro Plan,1,79
+S-01553,2025-10-14,Store,Business,Basic Plan,3,29
+S-01554,2025-07-30,Web,Consumer,Enterprise Plan,3,249
+S-01555,2025-07-16,Mobile App,Business,Training,3,149
+S-01556,2025-06-04,Store,Consumer,Add-on Support,2,19
+S-01557,2025-02-10,Web,Business,Pro Plan,5,79
+S-01558,2025-02-02,Store,Consumer,Pro Plan,5,79
+S-01559,2025-01-23,Store,Consumer,Enterprise Plan,1,249
+S-01560,2025-09-07,Mobile App,Business,Pro Plan,3,79
+S-01561,2025-07-30,Store,Business,Training,5,149
+S-01562,2025-03-11,Mobile App,Consumer,Basic Plan,2,29
+S-01563,2025-01-15,Store,Business,Basic Plan,2,29
+S-01564,2025-07-05,Web,Business,Pro Plan,4,79
+S-01565,2025-09-17,Web,Business,Enterprise Plan,5,249
+S-01566,2025-01-22,Mobile App,Consumer,Add-on Support,4,19
+S-01567,2025-03-31,Web,Business,Add-on Support,2,19
+S-01568,2025-08-04,Mobile App,Business,Pro Plan,1,79
+S-01569,2025-08-24,Store,Business,Basic Plan,5,29
+S-01570,2025-09-19,Store,Consumer,Basic Plan,5,29
+S-01571,2025-01-09,Web,Business,Basic Plan,2,29
+S-01572,2025-03-05,Web,Business,Basic Plan,2,29
+S-01573,2025-09-02,Mobile App,Consumer,Basic Plan,4,29
+S-01574,2025-11-21,Web,Consumer,Basic Plan,5,29
+S-01575,2025-08-26,Mobile App,Consumer,Enterprise Plan,1,249
+S-01576,2025-04-17,Mobile App,Consumer,Basic Plan,2,29
+S-01577,2025-03-02,Store,Business,Pro Plan,5,79
+S-01578,2025-09-22,Store,Consumer,Add-on Support,1,19
+S-01579,2025-10-29,Web,Business,Enterprise Plan,5,249
+S-01580,2025-10-21,Web,Consumer,Add-on Support,3,19
+S-01581,2025-08-04,Web,Business,Pro Plan,2,79
+S-01582,2025-07-05,Store,Business,Pro Plan,2,79
+S-01583,2025-07-10,Mobile App,Consumer,Pro Plan,4,79
+S-01584,2025-02-28,Mobile App,Business,Basic Plan,4,29
+S-01585,2025-03-03,Mobile App,Consumer,Basic Plan,2,29
+S-01586,2025-03-19,Web,Business,Pro Plan,4,79
+S-01587,2025-01-30,Web,Consumer,Enterprise Plan,4,249
+S-01588,2025-12-24,Mobile App,Business,Basic Plan,4,29
+S-01589,2025-04-06,Mobile App,Consumer,Basic Plan,3,29
+S-01590,2025-12-28,Store,Business,Pro Plan,2,79
+S-01591,2025-08-06,Store,Consumer,Training,1,149
+S-01592,2025-08-16,Store,Business,Enterprise Plan,5,249
+S-01593,2025-12-23,Store,Consumer,Basic Plan,4,29
+S-01594,2025-09-15,Store,Consumer,Pro Plan,5,79
+S-01595,2025-06-25,Web,Business,Basic Plan,1,29
+S-01596,2025-04-04,Store,Business,Pro Plan,1,79
+S-01597,2025-11-07,Web,Consumer,Basic Plan,3,29
+S-01598,2025-11-16,Web,Business,Pro Plan,1,79
+S-01599,2025-06-14,Store,Consumer,Pro Plan,2,79
+S-01600,2025-10-02,Store,Consumer,Add-on Support,5,19
+S-01601,2025-10-27,Store,Business,Basic Plan,4,29
+S-01602,2025-03-21,Mobile App,Business,Add-on Support,4,19
+S-01603,2025-11-08,Web,Consumer,Basic Plan,4,29
+S-01604,2025-04-20,Store,Business,Basic Plan,2,29
+S-01605,2025-06-06,Mobile App,Business,Pro Plan,4,79
+S-01606,2025-07-06,Web,Business,Basic Plan,3,29
+S-01607,2025-09-26,Mobile App,Consumer,Basic Plan,4,29
+S-01608,2025-03-11,Web,Business,Training,4,149
+S-01609,2025-11-02,Web,Consumer,Pro Plan,2,79
+S-01610,2025-12-15,Store,Business,Pro Plan,1,79
+S-01611,2025-08-10,Web,Consumer,Enterprise Plan,3,249
+S-01612,2025-02-25,Mobile App,Business,Basic Plan,3,29
+S-01613,2025-05-30,Mobile App,Business,Pro Plan,1,79
+S-01614,2025-10-17,Store,Consumer,Enterprise Plan,5,249
+S-01615,2025-03-26,Store,Business,Basic Plan,5,29
+S-01616,2025-11-19,Store,Business,Basic Plan,2,29
+S-01617,2025-10-06,Mobile App,Business,Basic Plan,1,29
+S-01618,2025-06-06,Mobile App,Consumer,Add-on Support,4,19
+S-01619,2025-07-02,Store,Business,Enterprise Plan,1,249
+S-01620,2025-11-06,Store,Business,Enterprise Plan,3,249
+S-01621,2025-11-09,Web,Consumer,Basic Plan,1,29
+S-01622,2025-07-15,Mobile App,Consumer,Basic Plan,4,29
+S-01623,2025-05-18,Web,Consumer,Basic Plan,5,29
+S-01624,2025-04-02,Store,Consumer,Pro Plan,5,79
+S-01625,2025-05-04,Mobile App,Business,Basic Plan,2,29
+S-01626,2025-08-03,Store,Business,Pro Plan,2,79
+S-01627,2025-02-14,Web,Business,Basic Plan,2,29
+S-01628,2025-01-31,Web,Consumer,Basic Plan,3,29
+S-01629,2025-12-19,Web,Consumer,Basic Plan,4,29
+S-01630,2025-10-05,Store,Business,Pro Plan,3,79
+S-01631,2025-08-18,Web,Business,Basic Plan,4,29
+S-01632,2025-06-05,Mobile App,Consumer,Basic Plan,5,29
+S-01633,2025-05-03,Mobile App,Business,Basic Plan,1,29
+S-01634,2025-11-07,Mobile App,Consumer,Pro Plan,5,79
+S-01635,2025-11-18,Store,Consumer,Pro Plan,5,79
+S-01636,2025-02-19,Web,Business,Basic Plan,3,29
+S-01637,2025-01-10,Store,Consumer,Add-on Support,1,19
+S-01638,2025-08-04,Mobile App,Business,Basic Plan,1,29
+S-01639,2025-05-21,Store,Consumer,Basic Plan,3,29
+S-01640,2025-11-30,Web,Business,Basic Plan,4,29
+S-01641,2025-01-23,Mobile App,Business,Enterprise Plan,3,249
+S-01642,2025-02-21,Store,Business,Enterprise Plan,1,249
+S-01643,2025-12-22,Store,Business,Pro Plan,3,79
+S-01644,2025-10-12,Store,Business,Add-on Support,4,19
+S-01645,2025-02-06,Mobile App,Consumer,Basic Plan,2,29
+S-01646,2025-08-09,Web,Consumer,Enterprise Plan,5,249
+S-01647,2025-10-04,Web,Business,Basic Plan,5,29
+S-01648,2025-03-10,Web,Consumer,Pro Plan,2,79
+S-01649,2025-08-15,Store,Consumer,Training,2,149
+S-01650,2025-01-06,Store,Consumer,Basic Plan,2,29
+S-01651,2025-03-18,Web,Business,Pro Plan,4,79
+S-01652,2025-01-03,Web,Business,Add-on Support,3,19
+S-01653,2025-09-07,Web,Business,Pro Plan,4,79
+S-01654,2025-12-17,Store,Business,Add-on Support,2,19
+S-01655,2025-12-05,Store,Business,Pro Plan,1,79
+S-01656,2025-12-28,Mobile App,Consumer,Enterprise Plan,1,249
+S-01657,2025-07-23,Mobile App,Consumer,Basic Plan,4,29
+S-01658,2025-03-05,Mobile App,Consumer,Basic Plan,1,29
+S-01659,2025-06-14,Web,Business,Pro Plan,4,79
+S-01660,2025-08-16,Store,Business,Pro Plan,5,79
+S-01661,2025-11-05,Store,Business,Basic Plan,4,29
+S-01662,2025-04-22,Mobile App,Consumer,Training,4,149
+S-01663,2025-06-26,Store,Consumer,Basic Plan,5,29
+S-01664,2025-12-08,Web,Consumer,Pro Plan,2,79
+S-01665,2025-06-24,Web,Business,Basic Plan,3,29
+S-01666,2025-01-08,Store,Business,Basic Plan,3,29
+S-01667,2025-10-15,Mobile App,Business,Training,5,149
+S-01668,2025-03-28,Mobile App,Business,Enterprise Plan,4,249
+S-01669,2025-07-25,Web,Consumer,Add-on Support,4,19
+S-01670,2025-06-15,Web,Consumer,Training,4,149
+S-01671,2025-04-29,Mobile App,Business,Add-on Support,5,19
+S-01672,2025-02-26,Mobile App,Consumer,Training,5,149
+S-01673,2025-06-28,Mobile App,Consumer,Pro Plan,3,79
+S-01674,2025-06-18,Mobile App,Consumer,Basic Plan,2,29
+S-01675,2025-01-12,Store,Consumer,Add-on Support,4,19
+S-01676,2025-06-10,Web,Consumer,Pro Plan,1,79
+S-01677,2025-07-29,Store,Business,Pro Plan,3,79
+S-01678,2025-01-14,Web,Business,Basic Plan,5,29
+S-01679,2025-02-07,Store,Business,Pro Plan,5,79
+S-01680,2025-01-10,Mobile App,Business,Basic Plan,1,29
+S-01681,2025-05-11,Web,Business,Training,1,149
+S-01682,2025-05-02,Store,Business,Pro Plan,1,79
+S-01683,2025-06-23,Web,Business,Pro Plan,3,79
+S-01684,2025-02-09,Store,Business,Basic Plan,4,29
+S-01685,2025-04-02,Store,Business,Add-on Support,5,19
+S-01686,2025-08-31,Store,Business,Basic Plan,4,29
+S-01687,2025-10-21,Web,Consumer,Pro Plan,1,79
+S-01688,2025-10-22,Web,Consumer,Pro Plan,4,79
+S-01689,2025-07-29,Mobile App,Business,Basic Plan,4,29
+S-01690,2025-12-16,Web,Consumer,Basic Plan,2,29
+S-01691,2025-10-31,Store,Consumer,Basic Plan,1,29
+S-01692,2025-01-14,Store,Business,Training,3,149
+S-01693,2025-08-09,Mobile App,Consumer,Basic Plan,2,29
+S-01694,2025-08-19,Web,Consumer,Pro Plan,2,79
+S-01695,2025-04-25,Web,Business,Basic Plan,5,29
+S-01696,2025-06-16,Mobile App,Business,Training,4,149
+S-01697,2025-07-25,Mobile App,Consumer,Training,3,149
+S-01698,2025-08-18,Web,Consumer,Pro Plan,1,79
+S-01699,2025-09-10,Web,Consumer,Pro Plan,2,79
+S-01700,2025-07-09,Web,Consumer,Enterprise Plan,5,249
+S-01701,2025-07-31,Mobile App,Business,Enterprise Plan,4,249
+S-01702,2025-11-09,Mobile App,Business,Enterprise Plan,2,249
+S-01703,2025-05-28,Store,Consumer,Training,5,149
+S-01704,2025-10-13,Web,Business,Training,3,149
+S-01705,2025-11-19,Store,Consumer,Basic Plan,2,29
+S-01706,2025-07-20,Store,Business,Pro Plan,4,79
+S-01707,2025-03-15,Web,Consumer,Pro Plan,3,79
+S-01708,2025-06-19,Web,Consumer,Add-on Support,3,19
+S-01709,2025-04-03,Store,Business,Basic Plan,4,29
+S-01710,2025-02-06,Store,Consumer,Basic Plan,5,29
+S-01711,2025-01-14,Store,Consumer,Pro Plan,2,79
+S-01712,2025-06-26,Mobile App,Business,Add-on Support,2,19
+S-01713,2025-11-14,Web,Business,Pro Plan,2,79
+S-01714,2025-01-03,Web,Business,Add-on Support,5,19
+S-01715,2025-12-08,Mobile App,Consumer,Basic Plan,5,29
+S-01716,2025-02-25,Web,Business,Enterprise Plan,5,249
+S-01717,2025-08-13,Mobile App,Consumer,Add-on Support,5,19
+S-01718,2025-03-14,Store,Consumer,Enterprise Plan,2,249
+S-01719,2025-12-11,Store,Business,Add-on Support,3,19
+S-01720,2025-09-30,Mobile App,Consumer,Pro Plan,3,79
+S-01721,2025-06-28,Web,Consumer,Basic Plan,1,29
+S-01722,2025-01-03,Store,Business,Training,1,149
+S-01723,2025-09-03,Web,Consumer,Add-on Support,3,19
+S-01724,2025-02-17,Store,Consumer,Basic Plan,4,29
+S-01725,2025-03-03,Store,Business,Add-on Support,5,19
+S-01726,2025-09-23,Mobile App,Consumer,Basic Plan,5,29
+S-01727,2025-11-21,Web,Consumer,Add-on Support,2,19
+S-01728,2025-04-26,Web,Business,Add-on Support,3,19
+S-01729,2025-01-31,Mobile App,Business,Pro Plan,2,79
+S-01730,2025-09-12,Web,Business,Pro Plan,5,79
+S-01731,2025-04-14,Mobile App,Business,Basic Plan,2,29
+S-01732,2025-12-26,Web,Business,Enterprise Plan,1,249
+S-01733,2025-07-18,Store,Consumer,Add-on Support,4,19
+S-01734,2025-07-17,Web,Consumer,Training,1,149
+S-01735,2025-10-05,Web,Business,Basic Plan,1,29
+S-01736,2025-02-14,Store,Consumer,Add-on Support,2,19
+S-01737,2025-03-06,Store,Consumer,Basic Plan,5,29
+S-01738,2025-07-22,Web,Business,Pro Plan,3,79
+S-01739,2025-06-23,Store,Business,Basic Plan,2,29
+S-01740,2025-09-18,Mobile App,Consumer,Pro Plan,3,79
+S-01741,2025-04-27,Mobile App,Business,Basic Plan,5,29
+S-01742,2025-10-24,Store,Business,Enterprise Plan,1,249
+S-01743,2025-10-05,Store,Consumer,Enterprise Plan,1,249
+S-01744,2025-04-24,Store,Consumer,Basic Plan,1,29
+S-01745,2025-03-24,Web,Business,Basic Plan,3,29
+S-01746,2025-04-16,Mobile App,Consumer,Pro Plan,3,79
+S-01747,2025-06-16,Web,Business,Enterprise Plan,3,249
+S-01748,2025-06-15,Web,Consumer,Pro Plan,5,79
+S-01749,2025-11-01,Mobile App,Consumer,Add-on Support,2,19
+S-01750,2025-08-30,Mobile App,Consumer,Basic Plan,4,29
+S-01751,2025-03-04,Store,Business,Add-on Support,5,19
+S-01752,2025-01-03,Mobile App,Consumer,Training,5,149
+S-01753,2025-04-08,Store,Business,Pro Plan,5,79
+S-01754,2025-01-09,Web,Business,Basic Plan,1,29
+S-01755,2025-03-01,Web,Business,Add-on Support,3,19
+S-01756,2025-10-16,Mobile App,Business,Basic Plan,2,29
+S-01757,2025-10-21,Web,Business,Basic Plan,2,29
+S-01758,2025-07-30,Web,Business,Basic Plan,5,29
+S-01759,2025-03-11,Mobile App,Consumer,Basic Plan,2,29
+S-01760,2025-12-23,Web,Business,Pro Plan,5,79
+S-01761,2025-04-16,Web,Consumer,Training,2,149
+S-01762,2025-08-29,Mobile App,Business,Pro Plan,1,79
+S-01763,2025-02-02,Store,Consumer,Training,1,149
+S-01764,2025-10-22,Store,Consumer,Enterprise Plan,1,249
+S-01765,2025-05-04,Store,Business,Add-on Support,5,19
+S-01766,2025-07-11,Store,Business,Training,5,149
+S-01767,2025-10-04,Store,Consumer,Pro Plan,5,79
+S-01768,2025-11-23,Web,Business,Training,2,149
+S-01769,2025-10-19,Mobile App,Business,Basic Plan,2,29
+S-01770,2025-08-29,Web,Consumer,Pro Plan,4,79
+S-01771,2025-07-31,Store,Business,Add-on Support,3,19
+S-01772,2025-08-12,Store,Business,Training,4,149
+S-01773,2025-01-23,Mobile App,Business,Enterprise Plan,3,249
+S-01774,2025-12-01,Mobile App,Consumer,Pro Plan,5,79
+S-01775,2025-06-02,Web,Business,Add-on Support,4,19
+S-01776,2025-03-29,Mobile App,Business,Basic Plan,3,29
+S-01777,2025-05-22,Store,Business,Pro Plan,4,79
+S-01778,2025-08-23,Web,Consumer,Pro Plan,3,79
+S-01779,2025-06-30,Mobile App,Business,Basic Plan,4,29
+S-01780,2025-01-03,Web,Consumer,Pro Plan,2,79
+S-01781,2025-04-26,Mobile App,Business,Training,4,149
+S-01782,2025-10-16,Mobile App,Consumer,Basic Plan,5,29
+S-01783,2025-05-01,Mobile App,Consumer,Pro Plan,2,79
+S-01784,2025-10-26,Store,Consumer,Pro Plan,3,79
+S-01785,2025-11-26,Mobile App,Business,Pro Plan,4,79
+S-01786,2025-07-08,Web,Business,Training,5,149
+S-01787,2025-04-24,Mobile App,Business,Add-on Support,2,19
+S-01788,2025-10-08,Web,Consumer,Pro Plan,4,79
+S-01789,2025-02-08,Mobile App,Business,Add-on Support,1,19
+S-01790,2025-02-21,Mobile App,Business,Basic Plan,2,29
+S-01791,2025-09-02,Mobile App,Business,Pro Plan,2,79
+S-01792,2025-03-06,Web,Consumer,Training,2,149
+S-01793,2025-11-05,Web,Consumer,Pro Plan,4,79
+S-01794,2025-01-04,Web,Business,Basic Plan,3,29
+S-01795,2025-05-01,Store,Business,Enterprise Plan,1,249
+S-01796,2025-11-01,Web,Business,Training,2,149
+S-01797,2025-11-26,Web,Business,Training,2,149
+S-01798,2025-03-14,Web,Business,Pro Plan,3,79
+S-01799,2025-01-27,Mobile App,Business,Basic Plan,1,29
+S-01800,2025-05-11,Mobile App,Consumer,Basic Plan,3,29
+S-01801,2025-02-28,Web,Consumer,Add-on Support,5,19
+S-01802,2025-04-21,Mobile App,Consumer,Training,1,149
+S-01803,2025-06-15,Store,Business,Basic Plan,2,29
+S-01804,2025-05-24,Mobile App,Consumer,Basic Plan,5,29
+S-01805,2025-02-03,Web,Business,Pro Plan,2,79
+S-01806,2025-02-23,Web,Consumer,Basic Plan,1,29
+S-01807,2025-12-01,Web,Business,Basic Plan,5,29
+S-01808,2025-12-24,Web,Consumer,Pro Plan,5,79
+S-01809,2025-08-31,Store,Business,Pro Plan,3,79
+S-01810,2025-06-17,Store,Consumer,Basic Plan,1,29
+S-01811,2025-06-22,Web,Consumer,Pro Plan,3,79
+S-01812,2025-10-12,Web,Business,Pro Plan,3,79
+S-01813,2025-08-31,Web,Business,Basic Plan,1,29
+S-01814,2025-12-21,Web,Consumer,Basic Plan,5,29
+S-01815,2025-12-20,Web,Consumer,Basic Plan,1,29
+S-01816,2025-05-15,Store,Business,Training,2,149
+S-01817,2025-02-27,Web,Business,Add-on Support,2,19
+S-01818,2025-11-08,Web,Consumer,Pro Plan,5,79
+S-01819,2025-08-04,Store,Consumer,Basic Plan,1,29
+S-01820,2025-04-02,Store,Consumer,Basic Plan,1,29
+S-01821,2025-05-28,Mobile App,Business,Enterprise Plan,5,249
+S-01822,2025-09-01,Web,Consumer,Pro Plan,1,79
+S-01823,2025-01-30,Mobile App,Business,Pro Plan,4,79
+S-01824,2025-11-05,Store,Business,Pro Plan,2,79
+S-01825,2025-06-14,Store,Business,Basic Plan,1,29
+S-01826,2025-01-11,Store,Business,Enterprise Plan,3,249
+S-01827,2025-09-13,Mobile App,Consumer,Pro Plan,3,79
+S-01828,2025-03-08,Store,Consumer,Basic Plan,5,29
+S-01829,2025-07-17,Mobile App,Consumer,Add-on Support,3,19
+S-01830,2025-03-11,Mobile App,Business,Basic Plan,2,29
+S-01831,2025-10-28,Store,Consumer,Basic Plan,1,29
+S-01832,2025-12-14,Mobile App,Business,Add-on Support,5,19
+S-01833,2025-12-16,Mobile App,Consumer,Pro Plan,4,79
+S-01834,2025-02-15,Store,Business,Pro Plan,5,79
+S-01835,2025-03-01,Web,Business,Add-on Support,1,19
+S-01836,2025-11-27,Store,Business,Basic Plan,4,29
+S-01837,2025-08-04,Mobile App,Consumer,Pro Plan,5,79
+S-01838,2025-01-17,Mobile App,Consumer,Pro Plan,4,79
+S-01839,2025-06-14,Mobile App,Consumer,Pro Plan,1,79
+S-01840,2025-09-18,Store,Business,Pro Plan,3,79
+S-01841,2025-03-24,Web,Business,Training,1,149
+S-01842,2025-07-15,Store,Consumer,Pro Plan,5,79
+S-01843,2025-01-19,Mobile App,Business,Pro Plan,5,79
+S-01844,2025-11-05,Web,Consumer,Add-on Support,3,19
+S-01845,2025-02-15,Store,Consumer,Basic Plan,2,29
+S-01846,2025-11-27,Web,Business,Enterprise Plan,4,249
+S-01847,2025-07-30,Mobile App,Consumer,Training,2,149
+S-01848,2025-12-27,Mobile App,Consumer,Add-on Support,1,19
+S-01849,2025-10-13,Store,Business,Basic Plan,1,29
+S-01850,2025-06-17,Web,Business,Pro Plan,2,79
+S-01851,2025-12-30,Web,Consumer,Add-on Support,2,19
+S-01852,2025-02-08,Store,Business,Add-on Support,3,19
+S-01853,2025-02-11,Mobile App,Consumer,Pro Plan,5,79
+S-01854,2025-03-15,Mobile App,Business,Enterprise Plan,3,249
+S-01855,2025-12-30,Web,Business,Enterprise Plan,5,249
+S-01856,2025-08-04,Mobile App,Consumer,Basic Plan,2,29
+S-01857,2025-09-05,Mobile App,Business,Basic Plan,1,29
+S-01858,2025-09-02,Web,Business,Add-on Support,3,19
+S-01859,2025-02-18,Mobile App,Consumer,Basic Plan,3,29
+S-01860,2025-12-27,Store,Business,Basic Plan,4,29
+S-01861,2025-04-17,Store,Consumer,Add-on Support,1,19
+S-01862,2025-03-07,Store,Business,Enterprise Plan,3,249
+S-01863,2025-10-18,Store,Business,Add-on Support,4,19
+S-01864,2025-10-10,Store,Consumer,Basic Plan,3,29
+S-01865,2025-05-12,Store,Consumer,Pro Plan,3,79
+S-01866,2025-05-04,Mobile App,Business,Basic Plan,1,29
+S-01867,2025-11-06,Store,Business,Enterprise Plan,3,249
+S-01868,2025-10-05,Web,Business,Add-on Support,1,19
+S-01869,2025-07-05,Store,Consumer,Pro Plan,5,79
+S-01870,2025-09-08,Mobile App,Business,Enterprise Plan,1,249
+S-01871,2025-02-07,Store,Consumer,Basic Plan,5,29
+S-01872,2025-12-10,Mobile App,Consumer,Basic Plan,1,29
+S-01873,2025-11-16,Store,Business,Basic Plan,3,29
+S-01874,2025-04-14,Web,Consumer,Pro Plan,3,79
+S-01875,2025-10-04,Store,Consumer,Basic Plan,4,29
+S-01876,2025-07-06,Mobile App,Consumer,Add-on Support,5,19
+S-01877,2025-02-05,Store,Consumer,Add-on Support,4,19
+S-01878,2025-06-08,Store,Business,Training,5,149
+S-01879,2025-07-06,Store,Business,Add-on Support,2,19
+S-01880,2025-10-13,Store,Consumer,Basic Plan,4,29
+S-01881,2025-07-06,Store,Business,Basic Plan,1,29
+S-01882,2025-11-22,Web,Consumer,Basic Plan,3,29
+S-01883,2025-09-23,Web,Consumer,Pro Plan,3,79
+S-01884,2025-03-11,Mobile App,Consumer,Add-on Support,5,19
+S-01885,2025-11-19,Store,Consumer,Pro Plan,3,79
+S-01886,2025-09-04,Store,Consumer,Basic Plan,3,29
+S-01887,2025-10-03,Web,Consumer,Pro Plan,1,79
+S-01888,2025-02-09,Store,Consumer,Pro Plan,3,79
+S-01889,2025-07-07,Web,Consumer,Training,4,149
+S-01890,2025-10-11,Mobile App,Business,Pro Plan,2,79
+S-01891,2025-09-29,Store,Consumer,Basic Plan,4,29
+S-01892,2025-01-31,Mobile App,Consumer,Pro Plan,1,79
+S-01893,2025-10-09,Web,Business,Training,5,149
+S-01894,2025-08-26,Mobile App,Business,Pro Plan,3,79
+S-01895,2025-09-24,Mobile App,Consumer,Pro Plan,5,79
+S-01896,2025-03-09,Store,Business,Basic Plan,2,29
+S-01897,2025-01-21,Mobile App,Business,Enterprise Plan,2,249
+S-01898,2025-06-03,Mobile App,Consumer,Training,3,149
+S-01899,2025-03-03,Mobile App,Business,Pro Plan,4,79
+S-01900,2025-06-19,Mobile App,Consumer,Pro Plan,4,79
+S-01901,2025-07-01,Store,Business,Pro Plan,4,79
+S-01902,2025-02-27,Mobile App,Consumer,Basic Plan,3,29
+S-01903,2025-04-04,Store,Business,Basic Plan,2,29
+S-01904,2025-04-30,Web,Consumer,Training,4,149
+S-01905,2025-12-16,Store,Business,Basic Plan,1,29
+S-01906,2025-12-12,Mobile App,Business,Add-on Support,5,19
+S-01907,2025-10-06,Mobile App,Consumer,Add-on Support,3,19
+S-01908,2025-07-11,Web,Consumer,Pro Plan,1,79
+S-01909,2025-02-02,Mobile App,Business,Pro Plan,3,79
+S-01910,2025-05-10,Web,Consumer,Training,2,149
+S-01911,2025-09-18,Web,Business,Basic Plan,4,29
+S-01912,2025-08-10,Web,Consumer,Training,2,149
+S-01913,2025-05-27,Store,Business,Training,5,149
+S-01914,2025-03-12,Mobile App,Consumer,Basic Plan,5,29
+S-01915,2025-04-14,Web,Business,Pro Plan,4,79
+S-01916,2025-05-31,Store,Business,Pro Plan,1,79
+S-01917,2025-04-18,Store,Consumer,Add-on Support,5,19
+S-01918,2025-01-30,Web,Consumer,Add-on Support,4,19
+S-01919,2025-11-30,Web,Business,Training,2,149
+S-01920,2025-04-10,Web,Consumer,Pro Plan,2,79
+S-01921,2025-01-17,Store,Consumer,Pro Plan,5,79
+S-01922,2025-02-27,Store,Business,Pro Plan,3,79
+S-01923,2025-07-20,Store,Consumer,Training,4,149
+S-01924,2025-10-10,Web,Business,Enterprise Plan,5,249
+S-01925,2025-01-23,Mobile App,Consumer,Add-on Support,4,19
+S-01926,2025-01-28,Store,Consumer,Training,5,149
+S-01927,2025-03-25,Store,Consumer,Basic Plan,4,29
+S-01928,2025-03-26,Web,Consumer,Basic Plan,5,29
+S-01929,2025-09-25,Web,Consumer,Enterprise Plan,4,249
+S-01930,2025-09-08,Web,Consumer,Training,4,149
+S-01931,2025-03-04,Mobile App,Consumer,Basic Plan,5,29
+S-01932,2025-04-23,Web,Business,Pro Plan,2,79
+S-01933,2025-09-04,Store,Consumer,Pro Plan,4,79
+S-01934,2025-06-01,Mobile App,Consumer,Training,4,149
+S-01935,2025-09-14,Store,Consumer,Pro Plan,3,79
+S-01936,2025-02-01,Web,Consumer,Pro Plan,3,79
+S-01937,2025-01-08,Store,Business,Pro Plan,5,79
+S-01938,2025-08-21,Mobile App,Business,Add-on Support,4,19
+S-01939,2025-10-04,Store,Consumer,Enterprise Plan,1,249
+S-01940,2025-05-04,Mobile App,Consumer,Training,5,149
+S-01941,2025-02-15,Web,Consumer,Add-on Support,1,19
+S-01942,2025-12-13,Mobile App,Consumer,Basic Plan,5,29
+S-01943,2025-09-17,Web,Business,Pro Plan,4,79
+S-01944,2025-04-05,Store,Consumer,Basic Plan,4,29
+S-01945,2025-02-17,Store,Business,Training,3,149
+S-01946,2025-11-09,Web,Consumer,Pro Plan,3,79
+S-01947,2025-04-14,Mobile App,Consumer,Enterprise Plan,4,249
+S-01948,2025-06-21,Store,Consumer,Basic Plan,4,29
+S-01949,2025-09-12,Mobile App,Consumer,Pro Plan,4,79
+S-01950,2025-09-05,Mobile App,Business,Pro Plan,3,79
+S-01951,2025-09-10,Web,Consumer,Add-on Support,3,19
+S-01952,2025-10-07,Mobile App,Consumer,Basic Plan,2,29
+S-01953,2025-02-17,Web,Business,Training,2,149
+S-01954,2025-02-16,Store,Consumer,Training,1,149
+S-01955,2025-09-19,Mobile App,Consumer,Enterprise Plan,3,249
+S-01956,2025-08-16,Store,Consumer,Basic Plan,5,29
+S-01957,2025-12-05,Store,Consumer,Basic Plan,5,29
+S-01958,2025-10-08,Mobile App,Business,Basic Plan,5,29
+S-01959,2025-11-12,Web,Consumer,Enterprise Plan,4,249
+S-01960,2025-12-27,Store,Consumer,Basic Plan,1,29
+S-01961,2025-01-20,Mobile App,Business,Pro Plan,5,79
+S-01962,2025-01-11,Store,Business,Pro Plan,1,79
+S-01963,2025-07-12,Mobile App,Business,Pro Plan,1,79
+S-01964,2025-12-08,Web,Consumer,Pro Plan,4,79
+S-01965,2025-03-24,Web,Business,Add-on Support,3,19
+S-01966,2025-10-14,Web,Consumer,Training,2,149
+S-01967,2025-12-23,Web,Consumer,Basic Plan,2,29
+S-01968,2025-01-04,Store,Consumer,Add-on Support,2,19
+S-01969,2025-02-13,Store,Business,Pro Plan,2,79
+S-01970,2025-02-27,Mobile App,Consumer,Basic Plan,2,29
+S-01971,2025-02-03,Web,Consumer,Pro Plan,2,79
+S-01972,2025-03-05,Web,Consumer,Basic Plan,3,29
+S-01973,2025-06-16,Web,Business,Pro Plan,5,79
+S-01974,2025-07-05,Web,Business,Training,3,149
+S-01975,2025-11-20,Web,Business,Pro Plan,5,79
+S-01976,2025-10-27,Mobile App,Consumer,Enterprise Plan,2,249
+S-01977,2025-01-09,Web,Business,Basic Plan,1,29
+S-01978,2025-09-02,Store,Business,Basic Plan,5,29
+S-01979,2025-02-07,Store,Consumer,Enterprise Plan,3,249
+S-01980,2025-12-25,Mobile App,Business,Training,2,149
+S-01981,2025-08-27,Store,Business,Basic Plan,1,29
+S-01982,2025-05-18,Mobile App,Consumer,Enterprise Plan,1,249
+S-01983,2025-09-11,Mobile App,Business,Enterprise Plan,5,249
+S-01984,2025-11-15,Mobile App,Consumer,Training,2,149
+S-01985,2025-03-08,Mobile App,Business,Add-on Support,1,19
+S-01986,2025-01-11,Web,Business,Add-on Support,2,19
+S-01987,2025-10-04,Store,Consumer,Basic Plan,4,29
+S-01988,2025-06-15,Store,Consumer,Pro Plan,5,79
+S-01989,2025-07-24,Store,Business,Enterprise Plan,5,249
+S-01990,2025-04-21,Mobile App,Business,Pro Plan,2,79
+S-01991,2025-12-24,Mobile App,Consumer,Add-on Support,5,19
+S-01992,2025-04-03,Store,Consumer,Pro Plan,4,79
+S-01993,2025-08-12,Web,Business,Basic Plan,4,29
+S-01994,2025-05-27,Mobile App,Business,Basic Plan,2,29
+S-01995,2025-11-02,Mobile App,Consumer,Basic Plan,3,29
+S-01996,2025-08-11,Mobile App,Business,Pro Plan,5,79
+S-01997,2025-01-06,Web,Consumer,Basic Plan,1,29
+S-01998,2025-07-31,Web,Consumer,Enterprise Plan,2,249
+S-01999,2025-11-25,Store,Consumer,Pro Plan,3,79
+S-02000,2025-02-08,Store,Consumer,Add-on Support,1,19
+S-02001,2025-12-20,Mobile App,Consumer,Pro Plan,2,79
+S-02002,2025-08-13,Store,Consumer,Add-on Support,2,19
+S-02003,2025-09-01,Web,Consumer,Basic Plan,5,29
+S-02004,2025-08-19,Store,Consumer,Basic Plan,3,29
+S-02005,2025-03-07,Mobile App,Business,Add-on Support,5,19
+S-02006,2025-01-27,Store,Business,Pro Plan,5,79
+S-02007,2025-05-13,Mobile App,Business,Training,4,149
+S-02008,2025-11-30,Store,Consumer,Add-on Support,2,19
+S-02009,2025-10-29,Store,Consumer,Enterprise Plan,3,249
+S-02010,2025-07-02,Store,Consumer,Pro Plan,1,79
+S-02011,2025-05-18,Store,Business,Pro Plan,3,79
+S-02012,2025-10-03,Store,Business,Pro Plan,3,79
+S-02013,2025-04-05,Store,Consumer,Basic Plan,5,29
+S-02014,2025-05-04,Web,Business,Add-on Support,1,19
+S-02015,2025-10-02,Mobile App,Business,Training,3,149
+S-02016,2025-05-08,Web,Consumer,Pro Plan,5,79
+S-02017,2025-08-31,Store,Consumer,Basic Plan,1,29
+S-02018,2025-02-16,Web,Consumer,Pro Plan,1,79
+S-02019,2025-11-01,Web,Business,Add-on Support,2,19
+S-02020,2025-06-03,Web,Business,Enterprise Plan,1,249
+S-02021,2025-03-03,Mobile App,Consumer,Pro Plan,2,79
+S-02022,2025-12-26,Web,Consumer,Training,4,149
+S-02023,2025-03-16,Store,Business,Pro Plan,4,79
+S-02024,2025-09-02,Web,Business,Basic Plan,5,29
+S-02025,2025-06-22,Store,Consumer,Basic Plan,5,29
+S-02026,2025-10-10,Store,Business,Pro Plan,3,79
+S-02027,2025-04-20,Mobile App,Consumer,Basic Plan,4,29
+S-02028,2025-03-18,Web,Consumer,Pro Plan,4,79
+S-02029,2025-12-19,Mobile App,Consumer,Training,5,149
+S-02030,2025-01-23,Store,Business,Basic Plan,1,29
+S-02031,2025-07-30,Mobile App,Business,Enterprise Plan,3,249
+S-02032,2025-05-31,Mobile App,Consumer,Basic Plan,3,29
+S-02033,2025-12-25,Store,Business,Pro Plan,2,79
+S-02034,2025-05-30,Mobile App,Consumer,Add-on Support,3,19
+S-02035,2025-08-31,Store,Business,Enterprise Plan,4,249
+S-02036,2025-08-26,Store,Business,Pro Plan,4,79
+S-02037,2025-07-04,Web,Business,Training,2,149
+S-02038,2025-04-13,Mobile App,Business,Basic Plan,2,29
+S-02039,2025-09-10,Web,Business,Enterprise Plan,2,249
+S-02040,2025-12-18,Web,Business,Basic Plan,3,29
+S-02041,2025-04-18,Store,Business,Basic Plan,3,29
+S-02042,2025-07-27,Web,Consumer,Basic Plan,1,29
+S-02043,2025-01-27,Web,Business,Pro Plan,4,79
+S-02044,2025-03-16,Store,Consumer,Pro Plan,2,79
+S-02045,2025-03-22,Web,Consumer,Enterprise Plan,2,249
+S-02046,2025-10-10,Store,Consumer,Basic Plan,2,29
+S-02047,2025-03-31,Web,Consumer,Basic Plan,3,29
+S-02048,2025-02-04,Web,Consumer,Basic Plan,1,29
+S-02049,2025-06-04,Web,Consumer,Pro Plan,5,79
+S-02050,2025-06-22,Store,Consumer,Basic Plan,1,29
+S-02051,2025-03-06,Store,Consumer,Basic Plan,4,29
+S-02052,2025-04-19,Store,Consumer,Basic Plan,2,29
+S-02053,2025-01-20,Store,Business,Basic Plan,3,29
+S-02054,2025-10-03,Store,Consumer,Basic Plan,2,29
+S-02055,2025-08-31,Store,Business,Basic Plan,4,29
+S-02056,2025-10-17,Mobile App,Consumer,Basic Plan,4,29
+S-02057,2025-11-29,Store,Business,Training,4,149
+S-02058,2025-04-07,Store,Business,Training,4,149
+S-02059,2025-07-21,Web,Consumer,Basic Plan,3,29
+S-02060,2025-04-21,Store,Business,Add-on Support,2,19
+S-02061,2025-03-06,Web,Consumer,Add-on Support,1,19
+S-02062,2025-07-18,Mobile App,Consumer,Add-on Support,5,19
+S-02063,2025-02-17,Mobile App,Consumer,Pro Plan,1,79
+S-02064,2025-07-27,Mobile App,Consumer,Pro Plan,5,79
+S-02065,2025-11-02,Web,Consumer,Pro Plan,5,79
+S-02066,2025-03-09,Web,Consumer,Pro Plan,3,79
+S-02067,2025-12-08,Store,Business,Enterprise Plan,4,249
+S-02068,2025-06-05,Store,Business,Training,1,149
+S-02069,2025-01-29,Web,Business,Basic Plan,5,29
+S-02070,2025-05-25,Mobile App,Consumer,Training,1,149
+S-02071,2025-10-31,Web,Business,Add-on Support,5,19
+S-02072,2025-03-16,Web,Consumer,Basic Plan,4,29
+S-02073,2025-06-29,Store,Consumer,Basic Plan,4,29
+S-02074,2025-12-03,Web,Consumer,Pro Plan,4,79
+S-02075,2025-03-01,Web,Consumer,Basic Plan,1,29
+S-02076,2025-10-22,Store,Business,Training,5,149
+S-02077,2025-09-24,Web,Consumer,Basic Plan,2,29
+S-02078,2025-02-17,Store,Business,Pro Plan,3,79
+S-02079,2025-01-25,Store,Consumer,Add-on Support,1,19
+S-02080,2025-10-10,Store,Consumer,Basic Plan,4,29
+S-02081,2025-10-04,Store,Business,Basic Plan,3,29
+S-02082,2025-11-06,Mobile App,Business,Enterprise Plan,4,249
+S-02083,2025-10-10,Mobile App,Consumer,Basic Plan,5,29
+S-02084,2025-08-04,Web,Consumer,Pro Plan,4,79
+S-02085,2025-10-22,Mobile App,Business,Add-on Support,1,19
+S-02086,2025-12-31,Store,Consumer,Pro Plan,2,79
+S-02087,2025-01-09,Store,Consumer,Pro Plan,2,79
+S-02088,2025-03-02,Web,Consumer,Basic Plan,1,29
+S-02089,2025-11-11,Web,Business,Training,1,149
+S-02090,2025-11-30,Store,Business,Basic Plan,3,29
+S-02091,2025-02-12,Web,Business,Basic Plan,5,29
+S-02092,2025-08-03,Web,Business,Pro Plan,2,79
+S-02093,2025-06-20,Store,Business,Basic Plan,4,29
+S-02094,2025-11-16,Web,Consumer,Training,1,149
+S-02095,2025-03-30,Mobile App,Business,Pro Plan,5,79
+S-02096,2025-10-16,Store,Business,Add-on Support,4,19
+S-02097,2025-10-16,Mobile App,Consumer,Basic Plan,1,29
+S-02098,2025-06-23,Mobile App,Business,Pro Plan,5,79
+S-02099,2025-09-27,Mobile App,Business,Basic Plan,5,29
+S-02100,2025-09-27,Store,Business,Training,2,149
+S-02101,2025-09-06,Mobile App,Business,Training,5,149
+S-02102,2025-01-19,Store,Consumer,Basic Plan,2,29
+S-02103,2025-12-07,Web,Consumer,Pro Plan,2,79
+S-02104,2025-07-14,Store,Consumer,Training,4,149
+S-02105,2025-11-07,Mobile App,Consumer,Pro Plan,5,79
+S-02106,2025-11-23,Mobile App,Consumer,Basic Plan,5,29
+S-02107,2025-10-26,Web,Business,Enterprise Plan,4,249
+S-02108,2025-12-24,Mobile App,Business,Basic Plan,5,29
+S-02109,2025-04-09,Mobile App,Consumer,Pro Plan,2,79
+S-02110,2025-09-09,Mobile App,Business,Add-on Support,1,19
+S-02111,2025-01-07,Store,Business,Pro Plan,1,79
+S-02112,2025-11-03,Store,Business,Pro Plan,5,79
+S-02113,2025-02-23,Store,Business,Pro Plan,5,79
+S-02114,2025-11-11,Web,Business,Pro Plan,2,79
+S-02115,2025-07-07,Web,Consumer,Basic Plan,3,29
+S-02116,2025-06-11,Mobile App,Business,Add-on Support,1,19
+S-02117,2025-02-15,Mobile App,Business,Training,1,149
+S-02118,2025-10-20,Web,Consumer,Basic Plan,4,29
+S-02119,2025-04-03,Web,Business,Pro Plan,2,79
+S-02120,2025-10-22,Store,Consumer,Pro Plan,1,79
+S-02121,2025-02-03,Store,Business,Basic Plan,1,29
+S-02122,2025-08-18,Web,Business,Training,2,149
+S-02123,2025-08-27,Store,Consumer,Basic Plan,5,29
+S-02124,2025-12-09,Web,Consumer,Basic Plan,4,29
+S-02125,2025-11-13,Store,Consumer,Basic Plan,4,29
+S-02126,2025-01-31,Store,Business,Basic Plan,2,29
+S-02127,2025-11-01,Mobile App,Business,Pro Plan,3,79
+S-02128,2025-06-24,Web,Consumer,Basic Plan,5,29
+S-02129,2025-01-31,Store,Business,Pro Plan,2,79
+S-02130,2025-10-17,Store,Business,Basic Plan,4,29
+S-02131,2025-01-05,Store,Consumer,Pro Plan,3,79
+S-02132,2025-06-24,Mobile App,Business,Pro Plan,3,79
+S-02133,2025-08-10,Web,Business,Pro Plan,3,79
+S-02134,2025-07-18,Mobile App,Consumer,Add-on Support,2,19
+S-02135,2025-12-17,Mobile App,Consumer,Basic Plan,3,29
+S-02136,2025-02-02,Store,Business,Pro Plan,2,79
+S-02137,2025-03-08,Mobile App,Business,Pro Plan,4,79
+S-02138,2025-03-19,Store,Business,Enterprise Plan,1,249
+S-02139,2025-11-20,Store,Consumer,Basic Plan,4,29
+S-02140,2025-08-18,Web,Consumer,Add-on Support,2,19
+S-02141,2025-05-08,Store,Business,Training,5,149
+S-02142,2025-09-27,Mobile App,Consumer,Basic Plan,4,29
+S-02143,2025-11-08,Web,Business,Basic Plan,5,29
+S-02144,2025-10-03,Web,Consumer,Pro Plan,4,79
+S-02145,2025-03-02,Mobile App,Business,Basic Plan,4,29
+S-02146,2025-12-23,Store,Business,Add-on Support,1,19
+S-02147,2025-11-21,Web,Business,Pro Plan,5,79
+S-02148,2025-01-17,Store,Business,Enterprise Plan,5,249
+S-02149,2025-06-12,Mobile App,Business,Pro Plan,1,79
+S-02150,2025-09-27,Store,Business,Pro Plan,4,79
+S-02151,2025-05-19,Mobile App,Business,Add-on Support,4,19
+S-02152,2025-08-30,Web,Business,Pro Plan,2,79
+S-02153,2025-03-19,Mobile App,Consumer,Pro Plan,3,79
+S-02154,2025-10-20,Web,Business,Pro Plan,2,79
+S-02155,2025-08-24,Mobile App,Consumer,Pro Plan,1,79
+S-02156,2025-06-22,Store,Consumer,Basic Plan,2,29
+S-02157,2025-03-11,Mobile App,Business,Basic Plan,3,29
+S-02158,2025-05-22,Store,Consumer,Pro Plan,4,79
+S-02159,2025-09-05,Store,Business,Enterprise Plan,4,249
+S-02160,2025-01-11,Web,Business,Pro Plan,5,79
+S-02161,2025-03-26,Mobile App,Business,Basic Plan,4,29
+S-02162,2025-02-26,Web,Business,Training,2,149
+S-02163,2025-01-28,Mobile App,Business,Pro Plan,4,79
+S-02164,2025-05-25,Mobile App,Business,Training,1,149
+S-02165,2025-07-10,Store,Consumer,Pro Plan,4,79
+S-02166,2025-04-26,Mobile App,Consumer,Basic Plan,5,29
+S-02167,2025-05-26,Store,Consumer,Pro Plan,1,79
+S-02168,2025-08-12,Mobile App,Business,Basic Plan,2,29
+S-02169,2025-04-29,Mobile App,Business,Basic Plan,1,29
+S-02170,2025-11-26,Web,Business,Pro Plan,5,79
+S-02171,2025-01-11,Mobile App,Consumer,Basic Plan,2,29
+S-02172,2025-12-24,Web,Consumer,Basic Plan,5,29
+S-02173,2025-02-25,Store,Business,Basic Plan,3,29
+S-02174,2025-05-30,Store,Consumer,Basic Plan,5,29
+S-02175,2025-10-28,Mobile App,Consumer,Basic Plan,4,29
+S-02176,2025-04-24,Web,Business,Pro Plan,5,79
+S-02177,2025-06-09,Store,Consumer,Pro Plan,4,79
+S-02178,2025-02-18,Mobile App,Business,Basic Plan,4,29
+S-02179,2025-07-04,Mobile App,Consumer,Enterprise Plan,5,249
+S-02180,2025-04-03,Web,Business,Training,5,149
+S-02181,2025-01-01,Web,Consumer,Basic Plan,3,29
+S-02182,2025-05-29,Web,Business,Pro Plan,1,79
+S-02183,2025-12-11,Mobile App,Business,Enterprise Plan,1,249
+S-02184,2025-10-18,Store,Business,Basic Plan,5,29
+S-02185,2025-08-06,Mobile App,Business,Basic Plan,4,29
+S-02186,2025-12-14,Store,Business,Pro Plan,3,79
+S-02187,2025-04-18,Mobile App,Business,Pro Plan,1,79
+S-02188,2025-02-24,Mobile App,Business,Add-on Support,4,19
+S-02189,2025-10-20,Web,Business,Add-on Support,5,19
+S-02190,2025-10-20,Web,Business,Basic Plan,4,29
+S-02191,2025-08-18,Mobile App,Consumer,Enterprise Plan,2,249
+S-02192,2025-03-21,Store,Consumer,Add-on Support,5,19
+S-02193,2025-09-21,Mobile App,Business,Pro Plan,4,79
+S-02194,2025-09-07,Store,Consumer,Pro Plan,2,79
+S-02195,2025-01-22,Mobile App,Business,Basic Plan,3,29
+S-02196,2025-04-10,Mobile App,Business,Pro Plan,5,79
+S-02197,2025-02-23,Mobile App,Consumer,Pro Plan,1,79
+S-02198,2025-01-11,Store,Consumer,Basic Plan,2,29
+S-02199,2025-12-06,Mobile App,Business,Add-on Support,4,19
+S-02200,2025-05-06,Mobile App,Business,Pro Plan,3,79
+S-02201,2025-06-25,Web,Business,Pro Plan,2,79
+S-02202,2025-02-01,Web,Consumer,Add-on Support,5,19
+S-02203,2025-10-12,Mobile App,Consumer,Pro Plan,4,79
+S-02204,2025-04-23,Mobile App,Consumer,Training,5,149
+S-02205,2025-08-17,Store,Consumer,Pro Plan,1,79
+S-02206,2025-12-27,Store,Business,Add-on Support,2,19
+S-02207,2025-01-27,Mobile App,Business,Basic Plan,5,29
+S-02208,2025-07-04,Store,Consumer,Enterprise Plan,4,249
+S-02209,2025-10-27,Web,Business,Basic Plan,5,29
+S-02210,2025-08-05,Web,Business,Enterprise Plan,5,249
+S-02211,2025-06-30,Web,Business,Pro Plan,5,79
+S-02212,2025-11-16,Web,Business,Basic Plan,5,29
+S-02213,2025-03-09,Mobile App,Consumer,Add-on Support,3,19
+S-02214,2025-02-24,Web,Consumer,Basic Plan,3,29
+S-02215,2025-09-28,Store,Consumer,Basic Plan,4,29
+S-02216,2025-07-10,Web,Business,Basic Plan,3,29
+S-02217,2025-10-01,Web,Business,Add-on Support,1,19
+S-02218,2025-09-13,Store,Consumer,Pro Plan,2,79
+S-02219,2025-06-13,Store,Business,Add-on Support,1,19
+S-02220,2025-03-21,Store,Consumer,Basic Plan,2,29
+S-02221,2025-01-29,Web,Business,Pro Plan,1,79
+S-02222,2025-11-23,Mobile App,Business,Training,5,149
+S-02223,2025-09-12,Mobile App,Business,Pro Plan,4,79
+S-02224,2025-10-01,Mobile App,Business,Pro Plan,3,79
+S-02225,2025-07-25,Web,Consumer,Pro Plan,3,79
+S-02226,2025-04-07,Store,Business,Training,2,149
+S-02227,2025-10-24,Store,Consumer,Basic Plan,1,29
+S-02228,2025-11-26,Web,Consumer,Pro Plan,2,79
+S-02229,2025-10-14,Mobile App,Business,Pro Plan,3,79
+S-02230,2025-08-23,Store,Consumer,Pro Plan,4,79
+S-02231,2025-09-08,Web,Business,Pro Plan,5,79
+S-02232,2025-12-23,Mobile App,Business,Basic Plan,5,29
+S-02233,2025-12-20,Store,Business,Basic Plan,4,29
+S-02234,2025-05-15,Mobile App,Business,Enterprise Plan,3,249
+S-02235,2025-01-26,Store,Consumer,Pro Plan,4,79
+S-02236,2025-02-09,Store,Consumer,Add-on Support,1,19
+S-02237,2025-12-18,Mobile App,Business,Pro Plan,4,79
+S-02238,2025-02-22,Store,Business,Training,2,149
+S-02239,2025-10-28,Web,Business,Pro Plan,1,79
+S-02240,2025-05-10,Mobile App,Consumer,Add-on Support,5,19
+S-02241,2025-01-09,Web,Consumer,Enterprise Plan,4,249
+S-02242,2025-02-16,Web,Consumer,Add-on Support,2,19
+S-02243,2025-10-31,Web,Consumer,Pro Plan,3,79
+S-02244,2025-12-18,Store,Business,Training,2,149
+S-02245,2025-02-21,Web,Consumer,Add-on Support,5,19
+S-02246,2025-06-24,Mobile App,Consumer,Basic Plan,5,29
+S-02247,2025-07-07,Web,Consumer,Add-on Support,1,19
+S-02248,2025-07-25,Web,Business,Basic Plan,2,29
+S-02249,2025-09-21,Mobile App,Consumer,Basic Plan,1,29
+S-02250,2025-12-13,Mobile App,Consumer,Basic Plan,5,29
+S-02251,2025-03-01,Mobile App,Business,Enterprise Plan,1,249
+S-02252,2025-03-09,Mobile App,Consumer,Pro Plan,3,79
+S-02253,2025-05-11,Web,Consumer,Basic Plan,2,29
+S-02254,2025-06-30,Store,Consumer,Basic Plan,1,29
+S-02255,2025-02-23,Store,Business,Pro Plan,3,79
+S-02256,2025-03-15,Mobile App,Business,Basic Plan,5,29
+S-02257,2025-06-01,Web,Consumer,Basic Plan,5,29
+S-02258,2025-07-06,Mobile App,Consumer,Basic Plan,3,29
+S-02259,2025-02-24,Mobile App,Consumer,Pro Plan,4,79
+S-02260,2025-01-12,Store,Business,Enterprise Plan,2,249
+S-02261,2025-02-18,Mobile App,Consumer,Basic Plan,3,29
+S-02262,2025-02-24,Mobile App,Business,Pro Plan,4,79
+S-02263,2025-08-08,Web,Consumer,Basic Plan,4,29
+S-02264,2025-10-12,Mobile App,Business,Training,1,149
+S-02265,2025-12-07,Mobile App,Consumer,Basic Plan,2,29
+S-02266,2025-05-23,Web,Consumer,Pro Plan,3,79
+S-02267,2025-11-25,Web,Business,Basic Plan,5,29
+S-02268,2025-09-06,Store,Business,Basic Plan,1,29
+S-02269,2025-09-02,Store,Business,Basic Plan,2,29
+S-02270,2025-10-07,Web,Consumer,Enterprise Plan,1,249
+S-02271,2025-03-01,Web,Business,Enterprise Plan,2,249
+S-02272,2025-07-24,Store,Consumer,Pro Plan,4,79
+S-02273,2025-03-01,Store,Consumer,Pro Plan,5,79
+S-02274,2025-01-24,Store,Consumer,Training,3,149
+S-02275,2025-08-22,Store,Consumer,Basic Plan,2,29
+S-02276,2025-12-08,Store,Business,Basic Plan,4,29
+S-02277,2025-10-02,Mobile App,Consumer,Enterprise Plan,5,249
+S-02278,2025-12-27,Web,Business,Pro Plan,1,79
+S-02279,2025-08-22,Web,Business,Basic Plan,5,29
+S-02280,2025-01-21,Web,Business,Basic Plan,1,29
+S-02281,2025-09-28,Store,Consumer,Basic Plan,2,29
+S-02282,2025-09-23,Store,Business,Add-on Support,5,19
+S-02283,2025-11-14,Mobile App,Business,Add-on Support,5,19
+S-02284,2025-06-21,Mobile App,Consumer,Enterprise Plan,5,249
+S-02285,2025-09-20,Mobile App,Consumer,Pro Plan,1,79
+S-02286,2025-08-21,Store,Business,Pro Plan,4,79
+S-02287,2025-01-27,Mobile App,Consumer,Pro Plan,4,79
+S-02288,2025-04-11,Mobile App,Consumer,Add-on Support,1,19
+S-02289,2025-06-27,Store,Consumer,Basic Plan,3,29
+S-02290,2025-10-18,Web,Consumer,Training,4,149
+S-02291,2025-01-28,Store,Consumer,Basic Plan,3,29
+S-02292,2025-10-12,Store,Business,Pro Plan,1,79
+S-02293,2025-02-07,Mobile App,Business,Basic Plan,3,29
+S-02294,2025-12-22,Web,Consumer,Add-on Support,4,19
+S-02295,2025-05-12,Web,Consumer,Add-on Support,3,19
+S-02296,2025-12-28,Web,Business,Training,5,149
+S-02297,2025-09-28,Web,Business,Pro Plan,3,79
+S-02298,2025-10-24,Store,Business,Pro Plan,4,79
+S-02299,2025-12-25,Store,Consumer,Add-on Support,5,19
+S-02300,2025-05-06,Store,Consumer,Training,3,149
+S-02301,2025-06-10,Store,Consumer,Enterprise Plan,3,249
+S-02302,2025-06-18,Store,Business,Basic Plan,4,29
+S-02303,2025-04-04,Web,Business,Basic Plan,5,29
+S-02304,2025-03-29,Web,Business,Add-on Support,1,19
+S-02305,2025-10-19,Store,Business,Basic Plan,4,29
+S-02306,2025-12-10,Store,Consumer,Pro Plan,4,79
+S-02307,2025-01-11,Web,Business,Basic Plan,2,29
+S-02308,2025-03-17,Mobile App,Business,Basic Plan,4,29
+S-02309,2025-02-11,Store,Consumer,Add-on Support,4,19
+S-02310,2025-09-07,Mobile App,Business,Pro Plan,3,79
+S-02311,2025-10-03,Mobile App,Consumer,Training,3,149
+S-02312,2025-12-10,Web,Consumer,Add-on Support,4,19
+S-02313,2025-11-12,Mobile App,Business,Enterprise Plan,4,249
+S-02314,2025-10-22,Web,Consumer,Basic Plan,3,29
+S-02315,2025-04-10,Web,Consumer,Training,4,149
+S-02316,2025-01-07,Web,Business,Basic Plan,2,29
+S-02317,2025-01-28,Web,Consumer,Pro Plan,5,79
+S-02318,2025-05-12,Mobile App,Business,Basic Plan,2,29
+S-02319,2025-12-29,Web,Business,Pro Plan,3,79
+S-02320,2025-12-31,Web,Business,Pro Plan,3,79
+S-02321,2025-09-16,Web,Consumer,Enterprise Plan,2,249
+S-02322,2025-10-19,Web,Consumer,Basic Plan,4,29
+S-02323,2025-01-19,Mobile App,Consumer,Pro Plan,2,79
+S-02324,2025-03-21,Web,Business,Enterprise Plan,2,249
+S-02325,2025-10-11,Store,Consumer,Basic Plan,4,29
+S-02326,2025-04-14,Store,Business,Add-on Support,1,19
+S-02327,2025-02-07,Store,Business,Basic Plan,4,29
+S-02328,2025-10-17,Store,Consumer,Pro Plan,3,79
+S-02329,2025-06-25,Store,Business,Basic Plan,5,29
+S-02330,2025-02-26,Store,Business,Add-on Support,4,19
+S-02331,2025-06-02,Mobile App,Consumer,Enterprise Plan,4,249
+S-02332,2025-07-24,Store,Business,Basic Plan,4,29
+S-02333,2025-02-03,Mobile App,Consumer,Pro Plan,3,79
+S-02334,2025-08-13,Mobile App,Business,Enterprise Plan,4,249
+S-02335,2025-04-27,Web,Business,Add-on Support,4,19
+S-02336,2025-10-01,Store,Consumer,Basic Plan,3,29
+S-02337,2025-10-01,Mobile App,Consumer,Pro Plan,1,79
+S-02338,2025-03-18,Web,Business,Add-on Support,5,19
+S-02339,2025-08-27,Mobile App,Business,Pro Plan,2,79
+S-02340,2025-11-17,Web,Consumer,Pro Plan,4,79
+S-02341,2025-04-25,Web,Business,Basic Plan,1,29
+S-02342,2025-09-09,Mobile App,Consumer,Pro Plan,1,79
+S-02343,2025-11-16,Mobile App,Business,Pro Plan,1,79
+S-02344,2025-02-20,Mobile App,Business,Pro Plan,1,79
+S-02345,2025-04-23,Mobile App,Business,Basic Plan,4,29
+S-02346,2025-02-22,Web,Consumer,Enterprise Plan,1,249
+S-02347,2025-12-09,Mobile App,Business,Basic Plan,1,29
+S-02348,2025-06-27,Store,Business,Pro Plan,4,79
+S-02349,2025-05-01,Store,Business,Pro Plan,3,79
+S-02350,2025-09-15,Mobile App,Business,Basic Plan,2,29
+S-02351,2025-08-17,Mobile App,Business,Pro Plan,5,79
+S-02352,2025-10-18,Mobile App,Business,Training,2,149
+S-02353,2025-12-22,Web,Consumer,Pro Plan,5,79
+S-02354,2025-03-10,Web,Consumer,Pro Plan,1,79
+S-02355,2025-04-30,Store,Business,Basic Plan,3,29
+S-02356,2025-12-14,Web,Consumer,Training,4,149
+S-02357,2025-01-08,Mobile App,Business,Basic Plan,5,29
+S-02358,2025-01-24,Mobile App,Consumer,Pro Plan,3,79
+S-02359,2025-08-27,Mobile App,Consumer,Pro Plan,1,79
+S-02360,2025-05-09,Mobile App,Business,Pro Plan,3,79
+S-02361,2025-07-26,Mobile App,Consumer,Pro Plan,1,79
+S-02362,2025-08-16,Mobile App,Business,Basic Plan,4,29
+S-02363,2025-02-22,Store,Consumer,Basic Plan,4,29
+S-02364,2025-01-25,Mobile App,Business,Add-on Support,4,19
+S-02365,2025-09-22,Web,Business,Basic Plan,2,29
+S-02366,2025-02-17,Mobile App,Consumer,Training,4,149
+S-02367,2025-04-20,Web,Business,Basic Plan,3,29
+S-02368,2025-08-29,Web,Consumer,Training,5,149
+S-02369,2025-08-26,Store,Business,Basic Plan,1,29
+S-02370,2025-10-01,Web,Business,Add-on Support,3,19
+S-02371,2025-08-30,Store,Consumer,Pro Plan,1,79
+S-02372,2025-12-01,Web,Consumer,Add-on Support,2,19
+S-02373,2025-08-25,Web,Business,Pro Plan,5,79
+S-02374,2025-03-18,Web,Consumer,Pro Plan,2,79
+S-02375,2025-01-22,Store,Business,Add-on Support,1,19
+S-02376,2025-01-19,Store,Business,Pro Plan,2,79
+S-02377,2025-10-06,Mobile App,Consumer,Add-on Support,1,19
+S-02378,2025-07-29,Mobile App,Consumer,Enterprise Plan,4,249
+S-02379,2025-03-19,Store,Business,Basic Plan,3,29
+S-02380,2025-04-24,Web,Business,Enterprise Plan,1,249
+S-02381,2025-08-13,Web,Consumer,Add-on Support,4,19
+S-02382,2025-12-25,Store,Consumer,Basic Plan,2,29
+S-02383,2025-03-04,Store,Consumer,Basic Plan,2,29
+S-02384,2025-10-08,Mobile App,Consumer,Enterprise Plan,4,249
+S-02385,2025-09-17,Web,Business,Enterprise Plan,5,249
+S-02386,2025-12-27,Store,Consumer,Basic Plan,4,29
+S-02387,2025-07-12,Web,Consumer,Basic Plan,3,29
+S-02388,2025-08-12,Store,Consumer,Training,4,149
+S-02389,2025-07-18,Mobile App,Business,Basic Plan,4,29
+S-02390,2025-04-19,Web,Business,Training,4,149
+S-02391,2025-04-30,Mobile App,Business,Add-on Support,5,19
+S-02392,2025-08-29,Web,Business,Pro Plan,3,79
+S-02393,2025-03-23,Mobile App,Consumer,Training,4,149
+S-02394,2025-10-08,Store,Consumer,Pro Plan,3,79
+S-02395,2025-05-03,Web,Business,Pro Plan,4,79
+S-02396,2025-06-11,Web,Business,Add-on Support,1,19
+S-02397,2025-05-17,Web,Consumer,Pro Plan,5,79
+S-02398,2025-08-16,Web,Business,Pro Plan,4,79
+S-02399,2025-02-24,Mobile App,Consumer,Training,3,149
+S-02400,2025-07-03,Mobile App,Business,Basic Plan,5,29
+S-02401,2025-10-21,Store,Business,Pro Plan,2,79
+S-02402,2025-07-06,Mobile App,Business,Basic Plan,1,29
+S-02403,2025-08-26,Store,Business,Pro Plan,2,79
+S-02404,2025-02-04,Store,Consumer,Enterprise Plan,5,249
+S-02405,2025-01-21,Store,Business,Enterprise Plan,5,249
+S-02406,2025-06-12,Web,Business,Pro Plan,4,79
+S-02407,2025-08-11,Mobile App,Consumer,Basic Plan,4,29
+S-02408,2025-09-22,Web,Business,Pro Plan,5,79
+S-02409,2025-10-03,Mobile App,Consumer,Pro Plan,4,79
+S-02410,2025-10-18,Store,Consumer,Pro Plan,5,79
+S-02411,2025-05-05,Web,Business,Enterprise Plan,3,249
+S-02412,2025-09-29,Web,Consumer,Basic Plan,2,29
+S-02413,2025-05-06,Mobile App,Business,Pro Plan,5,79
+S-02414,2025-09-17,Web,Business,Basic Plan,1,29
+S-02415,2025-11-21,Mobile App,Business,Basic Plan,1,29
+S-02416,2025-07-08,Store,Consumer,Add-on Support,2,19
+S-02417,2025-04-28,Store,Business,Pro Plan,2,79
+S-02418,2025-05-03,Web,Consumer,Add-on Support,5,19
+S-02419,2025-09-14,Store,Business,Pro Plan,2,79
+S-02420,2025-04-18,Store,Business,Basic Plan,1,29
+S-02421,2025-10-12,Store,Consumer,Enterprise Plan,3,249
+S-02422,2025-04-28,Store,Business,Pro Plan,4,79
+S-02423,2025-05-05,Web,Business,Basic Plan,4,29
+S-02424,2025-05-02,Web,Consumer,Basic Plan,4,29
+S-02425,2025-07-28,Store,Business,Pro Plan,3,79
+S-02426,2025-09-05,Web,Consumer,Pro Plan,1,79
+S-02427,2025-06-15,Mobile App,Business,Basic Plan,4,29
+S-02428,2025-10-05,Web,Consumer,Pro Plan,1,79
+S-02429,2025-12-21,Mobile App,Business,Pro Plan,2,79
+S-02430,2025-04-26,Web,Business,Basic Plan,5,29
+S-02431,2025-04-27,Store,Consumer,Pro Plan,2,79
+S-02432,2025-08-19,Mobile App,Consumer,Pro Plan,2,79
+S-02433,2025-03-29,Web,Consumer,Pro Plan,5,79
+S-02434,2025-08-21,Web,Consumer,Pro Plan,5,79
+S-02435,2025-12-23,Mobile App,Business,Basic Plan,1,29
+S-02436,2025-07-08,Mobile App,Business,Pro Plan,2,79
+S-02437,2025-08-02,Mobile App,Consumer,Basic Plan,1,29
+S-02438,2025-03-20,Mobile App,Consumer,Add-on Support,2,19
+S-02439,2025-10-14,Mobile App,Consumer,Basic Plan,1,29
+S-02440,2025-12-26,Store,Business,Basic Plan,4,29
+S-02441,2025-06-20,Web,Consumer,Enterprise Plan,3,249
+S-02442,2025-04-21,Mobile App,Business,Pro Plan,1,79
+S-02443,2025-12-13,Web,Business,Add-on Support,2,19
+S-02444,2025-06-09,Mobile App,Consumer,Add-on Support,5,19
+S-02445,2025-10-01,Store,Consumer,Basic Plan,2,29
+S-02446,2025-11-21,Mobile App,Consumer,Pro Plan,1,79
+S-02447,2025-06-21,Mobile App,Consumer,Add-on Support,4,19
+S-02448,2025-06-01,Store,Consumer,Pro Plan,1,79
+S-02449,2025-10-14,Mobile App,Business,Enterprise Plan,4,249
+S-02450,2025-08-01,Web,Business,Basic Plan,5,29
+S-02451,2025-04-24,Mobile App,Consumer,Pro Plan,3,79
+S-02452,2025-02-18,Store,Consumer,Enterprise Plan,1,249
+S-02453,2025-03-17,Store,Business,Pro Plan,5,79
+S-02454,2025-05-30,Mobile App,Business,Training,1,149
+S-02455,2025-10-24,Store,Business,Basic Plan,3,29
+S-02456,2025-08-11,Web,Business,Pro Plan,1,79
+S-02457,2025-08-03,Store,Business,Enterprise Plan,3,249
+S-02458,2025-10-17,Mobile App,Business,Enterprise Plan,2,249
+S-02459,2025-08-09,Store,Consumer,Pro Plan,2,79
+S-02460,2025-03-11,Mobile App,Consumer,Pro Plan,4,79
+S-02461,2025-03-18,Web,Business,Basic Plan,5,29
+S-02462,2025-04-14,Store,Consumer,Basic Plan,3,29
+S-02463,2025-06-29,Store,Business,Pro Plan,5,79
+S-02464,2025-07-03,Mobile App,Business,Pro Plan,3,79
+S-02465,2025-09-09,Mobile App,Business,Training,3,149
+S-02466,2025-08-15,Store,Consumer,Basic Plan,3,29
+S-02467,2025-02-17,Store,Business,Pro Plan,5,79
+S-02468,2025-01-01,Web,Consumer,Basic Plan,3,29
+S-02469,2025-09-16,Web,Consumer,Add-on Support,4,19
+S-02470,2025-02-05,Mobile App,Business,Pro Plan,1,79
+S-02471,2025-01-04,Web,Business,Training,5,149
+S-02472,2025-06-29,Web,Consumer,Training,3,149
+S-02473,2025-11-12,Web,Business,Basic Plan,4,29
+S-02474,2025-10-21,Mobile App,Business,Add-on Support,3,19
+S-02475,2025-03-27,Mobile App,Business,Pro Plan,5,79
+S-02476,2025-05-14,Web,Consumer,Add-on Support,5,19
+S-02477,2025-06-13,Web,Consumer,Pro Plan,5,79
+S-02478,2025-05-28,Web,Business,Add-on Support,5,19
+S-02479,2025-08-14,Store,Business,Training,3,149
+S-02480,2025-12-14,Mobile App,Business,Add-on Support,1,19
+S-02481,2025-02-22,Mobile App,Consumer,Basic Plan,5,29
+S-02482,2025-04-21,Mobile App,Consumer,Pro Plan,1,79
+S-02483,2025-01-16,Web,Business,Pro Plan,1,79
+S-02484,2025-06-16,Store,Consumer,Basic Plan,5,29
+S-02485,2025-09-09,Mobile App,Consumer,Pro Plan,1,79
+S-02486,2025-08-29,Mobile App,Consumer,Training,5,149
+S-02487,2025-02-13,Web,Consumer,Basic Plan,3,29
+S-02488,2025-10-06,Web,Business,Pro Plan,3,79
+S-02489,2025-07-18,Store,Consumer,Basic Plan,5,29
+S-02490,2025-05-17,Mobile App,Business,Basic Plan,2,29
+S-02491,2025-10-17,Mobile App,Business,Training,3,149
+S-02492,2025-12-15,Mobile App,Consumer,Enterprise Plan,4,249
+S-02493,2025-08-05,Mobile App,Business,Basic Plan,2,29
+S-02494,2025-02-06,Store,Consumer,Pro Plan,2,79
+S-02495,2025-05-23,Mobile App,Consumer,Basic Plan,3,29
+S-02496,2025-09-13,Store,Business,Pro Plan,1,79
+S-02497,2025-12-04,Store,Business,Pro Plan,1,79
+S-02498,2025-04-20,Web,Consumer,Basic Plan,1,29
+S-02499,2025-01-21,Store,Business,Basic Plan,1,29
+S-02500,2025-02-28,Web,Business,Pro Plan,3,79
+S-02501,2025-08-09,Mobile App,Consumer,Pro Plan,5,79
+S-02502,2025-03-13,Store,Business,Add-on Support,3,19
+S-02503,2025-07-06,Web,Business,Training,1,149
+S-02504,2025-12-07,Mobile App,Consumer,Add-on Support,4,19
+S-02505,2025-06-12,Store,Consumer,Basic Plan,4,29
+S-02506,2025-02-13,Web,Consumer,Basic Plan,3,29
+S-02507,2025-05-18,Store,Consumer,Basic Plan,2,29
+S-02508,2025-05-18,Mobile App,Business,Basic Plan,4,29
+S-02509,2025-03-26,Web,Consumer,Pro Plan,5,79
+S-02510,2025-09-15,Store,Consumer,Pro Plan,3,79
+S-02511,2025-07-31,Store,Business,Basic Plan,4,29
+S-02512,2025-06-23,Web,Business,Pro Plan,4,79
+S-02513,2025-10-10,Store,Consumer,Pro Plan,5,79
+S-02514,2025-07-06,Mobile App,Business,Pro Plan,5,79
+S-02515,2025-06-06,Mobile App,Business,Basic Plan,2,29
+S-02516,2025-06-05,Mobile App,Consumer,Pro Plan,4,79
+S-02517,2025-03-30,Mobile App,Consumer,Training,3,149
+S-02518,2025-10-15,Store,Consumer,Add-on Support,1,19
+S-02519,2025-12-30,Web,Consumer,Training,1,149
+S-02520,2025-08-30,Web,Business,Basic Plan,1,29
+S-02521,2025-11-06,Web,Consumer,Pro Plan,1,79
+S-02522,2025-10-17,Mobile App,Business,Add-on Support,3,19
+S-02523,2025-09-27,Store,Business,Basic Plan,3,29
+S-02524,2025-05-22,Web,Business,Basic Plan,1,29
+S-02525,2025-05-15,Mobile App,Consumer,Pro Plan,1,79
+S-02526,2025-07-19,Store,Consumer,Basic Plan,1,29
+S-02527,2025-07-22,Mobile App,Business,Pro Plan,1,79
+S-02528,2025-03-26,Store,Business,Basic Plan,3,29
+S-02529,2025-04-25,Store,Consumer,Basic Plan,2,29
+S-02530,2025-10-25,Store,Business,Basic Plan,5,29
+S-02531,2025-02-04,Web,Business,Basic Plan,3,29
+S-02532,2025-12-21,Web,Consumer,Basic Plan,1,29
+S-02533,2025-02-27,Mobile App,Business,Basic Plan,5,29
+S-02534,2025-07-18,Mobile App,Business,Basic Plan,5,29
+S-02535,2025-09-08,Store,Business,Training,1,149
+S-02536,2025-05-26,Store,Business,Training,2,149
+S-02537,2025-04-10,Web,Consumer,Basic Plan,3,29
+S-02538,2025-06-13,Store,Consumer,Training,4,149
+S-02539,2025-09-20,Web,Business,Pro Plan,2,79
+S-02540,2025-03-09,Mobile App,Business,Training,2,149
+S-02541,2025-08-07,Store,Consumer,Basic Plan,2,29
+S-02542,2025-04-10,Web,Business,Add-on Support,1,19
+S-02543,2025-04-27,Mobile App,Consumer,Add-on Support,5,19
+S-02544,2025-11-19,Store,Business,Basic Plan,3,29
+S-02545,2025-09-28,Mobile App,Consumer,Pro Plan,1,79
+S-02546,2025-08-03,Mobile App,Business,Basic Plan,5,29
+S-02547,2025-09-01,Store,Business,Add-on Support,2,19
+S-02548,2025-01-21,Web,Business,Training,5,149
+S-02549,2025-02-20,Store,Consumer,Enterprise Plan,3,249
+S-02550,2025-07-12,Mobile App,Business,Basic Plan,3,29
+S-02551,2025-04-05,Store,Consumer,Basic Plan,3,29
+S-02552,2025-08-21,Store,Business,Pro Plan,4,79
+S-02553,2025-10-18,Mobile App,Consumer,Pro Plan,3,79
+S-02554,2025-09-22,Web,Business,Enterprise Plan,5,249
+S-02555,2025-07-22,Store,Consumer,Pro Plan,1,79
+S-02556,2025-07-16,Store,Business,Enterprise Plan,1,249
+S-02557,2025-06-19,Mobile App,Consumer,Training,4,149
+S-02558,2025-09-28,Mobile App,Consumer,Basic Plan,3,29
+S-02559,2025-06-10,Store,Business,Basic Plan,5,29
+S-02560,2025-03-09,Store,Business,Basic Plan,3,29
+S-02561,2025-02-27,Store,Consumer,Basic Plan,3,29
+S-02562,2025-08-01,Web,Consumer,Basic Plan,2,29
+S-02563,2025-08-26,Store,Consumer,Add-on Support,4,19
+S-02564,2025-08-02,Store,Business,Add-on Support,4,19
+S-02565,2025-08-26,Web,Business,Pro Plan,2,79
+S-02566,2025-02-23,Store,Business,Basic Plan,4,29
+S-02567,2025-07-24,Mobile App,Business,Basic Plan,4,29
+S-02568,2025-08-23,Mobile App,Consumer,Enterprise Plan,2,249
+S-02569,2025-08-25,Mobile App,Consumer,Enterprise Plan,5,249
+S-02570,2025-09-01,Web,Consumer,Basic Plan,5,29
+S-02571,2025-06-26,Mobile App,Consumer,Pro Plan,5,79
+S-02572,2025-07-15,Store,Consumer,Pro Plan,4,79
+S-02573,2025-11-15,Mobile App,Consumer,Basic Plan,5,29
+S-02574,2025-08-14,Mobile App,Business,Training,5,149
+S-02575,2025-10-06,Mobile App,Business,Enterprise Plan,4,249
+S-02576,2025-08-12,Mobile App,Business,Pro Plan,1,79
+S-02577,2025-07-22,Mobile App,Consumer,Basic Plan,1,29
+S-02578,2025-12-26,Store,Business,Pro Plan,4,79
+S-02579,2025-08-04,Web,Consumer,Enterprise Plan,1,249
+S-02580,2025-12-23,Store,Business,Enterprise Plan,3,249
+S-02581,2025-06-25,Web,Consumer,Pro Plan,1,79
+S-02582,2025-01-21,Mobile App,Business,Add-on Support,5,19
+S-02583,2025-01-05,Web,Business,Pro Plan,3,79
+S-02584,2025-05-15,Mobile App,Consumer,Training,3,149
+S-02585,2025-02-25,Store,Consumer,Add-on Support,4,19
+S-02586,2025-01-28,Store,Consumer,Enterprise Plan,1,249
+S-02587,2025-09-21,Web,Business,Add-on Support,5,19
+S-02588,2025-12-28,Web,Business,Basic Plan,1,29
+S-02589,2025-06-10,Web,Business,Pro Plan,3,79
+S-02590,2025-04-07,Mobile App,Business,Pro Plan,4,79
+S-02591,2025-01-24,Store,Consumer,Pro Plan,5,79
+S-02592,2025-08-16,Mobile App,Consumer,Training,1,149
+S-02593,2025-11-24,Store,Consumer,Basic Plan,5,29
+S-02594,2025-01-31,Web,Business,Enterprise Plan,3,249
+S-02595,2025-10-30,Web,Consumer,Basic Plan,1,29
+S-02596,2025-08-14,Store,Consumer,Basic Plan,4,29
+S-02597,2025-04-25,Web,Consumer,Add-on Support,5,19
+S-02598,2025-09-28,Mobile App,Consumer,Add-on Support,3,19
+S-02599,2025-05-22,Web,Business,Basic Plan,3,29
+S-02600,2025-12-05,Mobile App,Business,Pro Plan,3,79
+S-02601,2025-01-15,Store,Consumer,Enterprise Plan,3,249
+S-02602,2025-08-01,Web,Consumer,Enterprise Plan,5,249
+S-02603,2025-04-06,Mobile App,Consumer,Add-on Support,2,19
+S-02604,2025-02-10,Mobile App,Business,Basic Plan,3,29
+S-02605,2025-09-21,Mobile App,Business,Basic Plan,2,29
+S-02606,2025-02-25,Store,Consumer,Pro Plan,2,79
+S-02607,2025-05-14,Web,Business,Pro Plan,1,79
+S-02608,2025-11-25,Web,Consumer,Basic Plan,5,29
+S-02609,2025-08-22,Store,Business,Training,3,149
+S-02610,2025-09-18,Mobile App,Consumer,Pro Plan,5,79
+S-02611,2025-06-15,Web,Business,Enterprise Plan,3,249
+S-02612,2025-02-10,Mobile App,Business,Enterprise Plan,2,249
+S-02613,2025-01-03,Web,Consumer,Pro Plan,2,79
+S-02614,2025-07-23,Store,Consumer,Basic Plan,1,29
+S-02615,2025-04-16,Mobile App,Business,Pro Plan,5,79
+S-02616,2025-11-06,Web,Consumer,Pro Plan,5,79
+S-02617,2025-06-12,Store,Consumer,Training,2,149
+S-02618,2025-09-18,Web,Consumer,Pro Plan,1,79
+S-02619,2025-10-16,Web,Business,Basic Plan,3,29
+S-02620,2025-03-05,Store,Business,Basic Plan,4,29
+S-02621,2025-07-13,Web,Consumer,Basic Plan,4,29
+S-02622,2025-07-21,Store,Consumer,Pro Plan,3,79
+S-02623,2025-10-21,Store,Business,Basic Plan,3,29
+S-02624,2025-03-18,Mobile App,Consumer,Basic Plan,2,29
+S-02625,2025-06-25,Web,Consumer,Basic Plan,2,29
+S-02626,2025-01-13,Web,Consumer,Add-on Support,3,19
+S-02627,2025-06-06,Mobile App,Consumer,Training,4,149
+S-02628,2025-05-07,Web,Business,Pro Plan,2,79
+S-02629,2025-11-15,Store,Consumer,Basic Plan,2,29
+S-02630,2025-12-16,Mobile App,Business,Pro Plan,2,79
+S-02631,2025-09-27,Store,Consumer,Basic Plan,1,29
+S-02632,2025-05-31,Mobile App,Consumer,Pro Plan,1,79
+S-02633,2025-01-22,Web,Consumer,Basic Plan,5,29
+S-02634,2025-09-13,Store,Consumer,Basic Plan,1,29
+S-02635,2025-12-19,Store,Consumer,Pro Plan,1,79
+S-02636,2025-03-09,Store,Consumer,Basic Plan,3,29
+S-02637,2025-10-12,Mobile App,Business,Pro Plan,4,79
+S-02638,2025-08-27,Store,Consumer,Basic Plan,3,29
+S-02639,2025-08-24,Store,Business,Enterprise Plan,3,249
+S-02640,2025-11-29,Web,Business,Pro Plan,1,79
+S-02641,2025-08-01,Mobile App,Consumer,Basic Plan,4,29
+S-02642,2025-03-12,Web,Consumer,Pro Plan,4,79
+S-02643,2025-12-12,Web,Business,Training,3,149
+S-02644,2025-01-01,Mobile App,Consumer,Training,3,149
+S-02645,2025-05-21,Store,Business,Basic Plan,1,29
+S-02646,2025-04-22,Mobile App,Business,Basic Plan,2,29
+S-02647,2025-11-22,Store,Consumer,Pro Plan,3,79
+S-02648,2025-06-07,Web,Business,Pro Plan,3,79
+S-02649,2025-04-22,Web,Consumer,Pro Plan,5,79
+S-02650,2025-07-13,Store,Consumer,Pro Plan,5,79
+S-02651,2025-02-12,Web,Consumer,Pro Plan,1,79
+S-02652,2025-07-30,Web,Business,Basic Plan,3,29
+S-02653,2025-04-09,Web,Consumer,Pro Plan,2,79
+S-02654,2025-08-19,Web,Consumer,Add-on Support,3,19
+S-02655,2025-06-27,Store,Consumer,Basic Plan,1,29
+S-02656,2025-03-14,Mobile App,Business,Enterprise Plan,2,249
+S-02657,2025-09-25,Store,Business,Enterprise Plan,1,249
+S-02658,2025-08-19,Mobile App,Business,Basic Plan,2,29
+S-02659,2025-04-07,Web,Business,Pro Plan,2,79
+S-02660,2025-12-10,Store,Business,Basic Plan,2,29
+S-02661,2025-09-29,Web,Business,Basic Plan,5,29
+S-02662,2025-07-25,Store,Consumer,Basic Plan,5,29
+S-02663,2025-11-13,Web,Consumer,Basic Plan,3,29
+S-02664,2025-11-27,Web,Consumer,Pro Plan,1,79
+S-02665,2025-02-16,Store,Business,Training,1,149
+S-02666,2025-08-14,Web,Business,Basic Plan,3,29
+S-02667,2025-04-14,Store,Consumer,Basic Plan,4,29
+S-02668,2025-05-09,Web,Business,Enterprise Plan,3,249
+S-02669,2025-08-01,Mobile App,Consumer,Basic Plan,4,29
+S-02670,2025-01-12,Store,Business,Add-on Support,1,19
+S-02671,2025-01-20,Web,Business,Pro Plan,4,79
+S-02672,2025-04-24,Store,Consumer,Basic Plan,5,29
+S-02673,2025-01-07,Store,Consumer,Enterprise Plan,2,249
+S-02674,2025-08-15,Web,Business,Add-on Support,4,19
+S-02675,2025-10-23,Mobile App,Consumer,Pro Plan,2,79
+S-02676,2025-12-03,Store,Consumer,Add-on Support,3,19
+S-02677,2025-11-24,Mobile App,Consumer,Basic Plan,1,29
+S-02678,2025-11-21,Store,Consumer,Add-on Support,5,19
+S-02679,2025-05-13,Mobile App,Consumer,Basic Plan,3,29
+S-02680,2025-05-03,Store,Consumer,Basic Plan,4,29
+S-02681,2025-04-11,Store,Business,Add-on Support,3,19
+S-02682,2025-10-25,Mobile App,Consumer,Basic Plan,4,29
+S-02683,2025-12-13,Mobile App,Business,Basic Plan,5,29
+S-02684,2025-01-15,Web,Business,Enterprise Plan,1,249
+S-02685,2025-08-16,Mobile App,Consumer,Pro Plan,1,79
+S-02686,2025-12-06,Web,Business,Add-on Support,2,19
+S-02687,2025-11-29,Mobile App,Consumer,Basic Plan,2,29
+S-02688,2025-03-30,Web,Business,Basic Plan,2,29
+S-02689,2025-05-23,Mobile App,Consumer,Training,4,149
+S-02690,2025-03-13,Store,Consumer,Pro Plan,3,79
+S-02691,2025-05-12,Store,Consumer,Basic Plan,3,29
+S-02692,2025-09-26,Web,Business,Pro Plan,3,79
+S-02693,2025-07-31,Mobile App,Business,Pro Plan,2,79
+S-02694,2025-02-21,Store,Consumer,Pro Plan,1,79
+S-02695,2025-12-24,Store,Consumer,Training,3,149
+S-02696,2025-11-02,Store,Consumer,Add-on Support,1,19
+S-02697,2025-07-29,Mobile App,Consumer,Enterprise Plan,2,249
+S-02698,2025-03-08,Store,Consumer,Enterprise Plan,5,249
+S-02699,2025-08-20,Web,Consumer,Add-on Support,2,19
+S-02700,2025-09-04,Web,Business,Training,1,149
+S-02701,2025-11-17,Web,Business,Basic Plan,1,29
+S-02702,2025-05-26,Mobile App,Consumer,Enterprise Plan,2,249
+S-02703,2025-04-19,Store,Consumer,Enterprise Plan,2,249
+S-02704,2025-01-03,Store,Business,Training,5,149
+S-02705,2025-05-14,Store,Business,Pro Plan,2,79
+S-02706,2025-06-04,Store,Consumer,Pro Plan,2,79
+S-02707,2025-10-25,Mobile App,Consumer,Pro Plan,1,79
+S-02708,2025-03-02,Web,Consumer,Basic Plan,3,29
+S-02709,2025-11-01,Store,Consumer,Add-on Support,3,19
+S-02710,2025-02-13,Store,Consumer,Basic Plan,5,29
+S-02711,2025-05-30,Store,Business,Pro Plan,3,79
+S-02712,2025-11-21,Mobile App,Consumer,Basic Plan,5,29
+S-02713,2025-08-28,Web,Business,Basic Plan,2,29
+S-02714,2025-11-30,Web,Business,Add-on Support,1,19
+S-02715,2025-07-03,Store,Consumer,Pro Plan,1,79
+S-02716,2025-04-16,Mobile App,Business,Basic Plan,1,29
+S-02717,2025-09-29,Web,Business,Enterprise Plan,1,249
+S-02718,2025-02-28,Store,Consumer,Basic Plan,1,29
+S-02719,2025-11-13,Store,Business,Basic Plan,3,29
+S-02720,2025-06-16,Store,Business,Basic Plan,3,29
+S-02721,2025-12-22,Mobile App,Consumer,Enterprise Plan,2,249
+S-02722,2025-10-01,Store,Business,Pro Plan,1,79
+S-02723,2025-09-17,Mobile App,Business,Training,4,149
+S-02724,2025-09-29,Mobile App,Consumer,Pro Plan,5,79
+S-02725,2025-03-09,Mobile App,Consumer,Pro Plan,2,79
+S-02726,2025-12-25,Mobile App,Business,Enterprise Plan,4,249
+S-02727,2025-09-24,Web,Consumer,Pro Plan,1,79
+S-02728,2025-07-27,Web,Consumer,Pro Plan,4,79
+S-02729,2025-10-22,Store,Business,Add-on Support,2,19
+S-02730,2025-02-01,Mobile App,Business,Basic Plan,2,29
+S-02731,2025-06-28,Web,Business,Add-on Support,1,19
+S-02732,2025-03-28,Web,Consumer,Basic Plan,5,29
+S-02733,2025-05-05,Store,Consumer,Add-on Support,3,19
+S-02734,2025-10-30,Store,Consumer,Add-on Support,4,19
+S-02735,2025-01-10,Mobile App,Business,Basic Plan,2,29
+S-02736,2025-12-25,Store,Business,Pro Plan,2,79
+S-02737,2025-05-20,Mobile App,Consumer,Training,5,149
+S-02738,2025-06-18,Web,Consumer,Basic Plan,1,29
+S-02739,2025-10-22,Web,Business,Training,2,149
+S-02740,2025-05-31,Web,Consumer,Basic Plan,2,29
+S-02741,2025-05-20,Web,Business,Enterprise Plan,5,249
+S-02742,2025-11-07,Store,Business,Basic Plan,2,29
+S-02743,2025-04-03,Store,Business,Pro Plan,4,79
+S-02744,2025-03-26,Store,Consumer,Training,1,149
+S-02745,2025-12-19,Store,Consumer,Pro Plan,2,79
+S-02746,2025-09-30,Mobile App,Business,Basic Plan,3,29
+S-02747,2025-10-13,Mobile App,Business,Basic Plan,1,29
+S-02748,2025-11-03,Web,Business,Basic Plan,1,29
+S-02749,2025-06-05,Web,Business,Basic Plan,4,29
+S-02750,2025-03-21,Web,Business,Pro Plan,5,79
+S-02751,2025-05-12,Web,Consumer,Pro Plan,4,79
+S-02752,2025-12-05,Web,Business,Training,3,149
+S-02753,2025-06-15,Web,Business,Pro Plan,2,79
+S-02754,2025-04-14,Web,Consumer,Pro Plan,2,79
+S-02755,2025-06-04,Mobile App,Business,Basic Plan,5,29
+S-02756,2025-08-24,Web,Business,Pro Plan,3,79
+S-02757,2025-01-28,Mobile App,Business,Pro Plan,4,79
+S-02758,2025-09-03,Mobile App,Consumer,Enterprise Plan,1,249
+S-02759,2025-07-06,Mobile App,Business,Enterprise Plan,2,249
+S-02760,2025-12-16,Store,Business,Pro Plan,4,79
+S-02761,2025-11-07,Store,Consumer,Add-on Support,5,19
+S-02762,2025-01-29,Store,Consumer,Enterprise Plan,4,249
+S-02763,2025-06-14,Mobile App,Business,Add-on Support,3,19
+S-02764,2025-02-06,Mobile App,Consumer,Pro Plan,2,79
+S-02765,2025-09-28,Web,Business,Basic Plan,1,29
+S-02766,2025-01-01,Web,Business,Pro Plan,5,79
+S-02767,2025-06-24,Store,Business,Basic Plan,1,29
+S-02768,2025-09-29,Store,Business,Basic Plan,2,29
+S-02769,2025-11-24,Mobile App,Consumer,Basic Plan,2,29
+S-02770,2025-10-01,Web,Consumer,Training,2,149
+S-02771,2025-09-29,Web,Consumer,Enterprise Plan,5,249
+S-02772,2025-04-17,Web,Consumer,Basic Plan,4,29
+S-02773,2025-08-15,Store,Consumer,Basic Plan,2,29
+S-02774,2025-08-09,Mobile App,Consumer,Pro Plan,2,79
+S-02775,2025-06-14,Web,Business,Basic Plan,1,29
+S-02776,2025-05-12,Web,Business,Basic Plan,4,29
+S-02777,2025-11-11,Store,Business,Basic Plan,4,29
+S-02778,2025-10-31,Mobile App,Consumer,Pro Plan,3,79
+S-02779,2025-03-15,Store,Consumer,Basic Plan,4,29
+S-02780,2025-02-22,Store,Consumer,Basic Plan,2,29
+S-02781,2025-09-04,Store,Business,Basic Plan,5,29
+S-02782,2025-08-18,Mobile App,Consumer,Add-on Support,3,19
+S-02783,2025-12-21,Mobile App,Business,Basic Plan,3,29
+S-02784,2025-04-12,Web,Business,Basic Plan,4,29
+S-02785,2025-01-22,Mobile App,Consumer,Basic Plan,2,29
+S-02786,2025-05-02,Web,Business,Basic Plan,3,29
+S-02787,2025-08-04,Store,Business,Pro Plan,2,79
+S-02788,2025-07-17,Web,Consumer,Enterprise Plan,5,249
+S-02789,2025-03-13,Web,Business,Pro Plan,3,79
+S-02790,2025-11-03,Mobile App,Consumer,Add-on Support,3,19
+S-02791,2025-08-14,Web,Business,Add-on Support,5,19
+S-02792,2025-04-29,Store,Consumer,Pro Plan,5,79
+S-02793,2025-04-11,Store,Consumer,Pro Plan,2,79
+S-02794,2025-07-11,Mobile App,Business,Pro Plan,4,79
+S-02795,2025-08-14,Store,Business,Enterprise Plan,3,249
+S-02796,2025-12-13,Store,Consumer,Pro Plan,4,79
+S-02797,2025-05-12,Web,Business,Pro Plan,5,79
+S-02798,2025-02-25,Web,Business,Basic Plan,3,29
+S-02799,2025-07-13,Store,Business,Basic Plan,5,29
+S-02800,2025-08-16,Mobile App,Business,Basic Plan,3,29
+S-02801,2025-12-15,Mobile App,Business,Basic Plan,5,29
+S-02802,2025-04-28,Mobile App,Business,Pro Plan,1,79
+S-02803,2025-10-16,Web,Business,Add-on Support,3,19
+S-02804,2025-04-07,Web,Business,Basic Plan,4,29
+S-02805,2025-03-16,Mobile App,Consumer,Pro Plan,3,79
+S-02806,2025-09-14,Web,Business,Basic Plan,5,29
+S-02807,2025-06-03,Web,Business,Pro Plan,1,79
+S-02808,2025-05-31,Store,Consumer,Basic Plan,1,29
+S-02809,2025-01-13,Web,Business,Enterprise Plan,5,249
+S-02810,2025-12-12,Mobile App,Business,Enterprise Plan,4,249
+S-02811,2025-08-28,Store,Business,Training,5,149
+S-02812,2025-09-30,Store,Consumer,Enterprise Plan,5,249
+S-02813,2025-05-09,Web,Consumer,Training,2,149
+S-02814,2025-10-05,Mobile App,Consumer,Training,3,149
+S-02815,2025-06-08,Store,Consumer,Basic Plan,1,29
+S-02816,2025-06-30,Web,Consumer,Add-on Support,5,19
+S-02817,2025-02-02,Mobile App,Business,Basic Plan,2,29
+S-02818,2025-08-17,Store,Business,Training,5,149
+S-02819,2025-06-23,Mobile App,Consumer,Pro Plan,1,79
+S-02820,2025-11-04,Store,Consumer,Pro Plan,4,79
+S-02821,2025-03-20,Web,Consumer,Basic Plan,2,29
+S-02822,2025-10-12,Store,Consumer,Training,5,149
+S-02823,2025-01-26,Mobile App,Consumer,Training,2,149
+S-02824,2025-03-17,Mobile App,Consumer,Basic Plan,5,29
+S-02825,2025-12-04,Mobile App,Consumer,Basic Plan,4,29
+S-02826,2025-06-22,Web,Consumer,Pro Plan,4,79
+S-02827,2025-06-01,Store,Consumer,Pro Plan,3,79
+S-02828,2025-02-06,Mobile App,Consumer,Pro Plan,2,79
+S-02829,2025-08-18,Store,Consumer,Enterprise Plan,3,249
+S-02830,2025-02-15,Store,Consumer,Training,3,149
+S-02831,2025-01-19,Store,Business,Enterprise Plan,5,249
+S-02832,2025-04-11,Web,Consumer,Basic Plan,3,29
+S-02833,2025-11-27,Web,Business,Pro Plan,2,79
+S-02834,2025-03-27,Web,Business,Basic Plan,3,29
+S-02835,2025-12-25,Mobile App,Consumer,Pro Plan,2,79
+S-02836,2025-11-06,Store,Consumer,Pro Plan,5,79
+S-02837,2025-03-02,Web,Consumer,Add-on Support,1,19
+S-02838,2025-06-13,Mobile App,Business,Basic Plan,2,29
+S-02839,2025-08-08,Web,Business,Training,4,149
+S-02840,2025-05-16,Web,Consumer,Add-on Support,4,19
+S-02841,2025-05-29,Store,Consumer,Basic Plan,4,29
+S-02842,2025-04-07,Store,Consumer,Basic Plan,5,29
+S-02843,2025-10-28,Store,Business,Training,4,149
+S-02844,2025-09-10,Mobile App,Business,Pro Plan,4,79
+S-02845,2025-10-23,Mobile App,Business,Basic Plan,4,29
+S-02846,2025-11-07,Web,Business,Pro Plan,4,79
+S-02847,2025-10-02,Mobile App,Business,Pro Plan,1,79
+S-02848,2025-03-24,Mobile App,Business,Basic Plan,3,29
+S-02849,2025-06-15,Web,Business,Basic Plan,1,29
+S-02850,2025-03-07,Web,Consumer,Basic Plan,5,29
+S-02851,2025-02-10,Web,Business,Basic Plan,3,29
+S-02852,2025-07-25,Store,Consumer,Pro Plan,2,79
+S-02853,2025-08-27,Mobile App,Business,Pro Plan,1,79
+S-02854,2025-04-19,Mobile App,Consumer,Add-on Support,4,19
+S-02855,2025-11-21,Web,Consumer,Basic Plan,5,29
+S-02856,2025-08-07,Store,Consumer,Basic Plan,5,29
+S-02857,2025-05-25,Mobile App,Business,Add-on Support,4,19
+S-02858,2025-10-29,Store,Business,Basic Plan,5,29
+S-02859,2025-12-12,Mobile App,Consumer,Add-on Support,5,19
+S-02860,2025-12-08,Mobile App,Consumer,Basic Plan,2,29
+S-02861,2025-10-27,Mobile App,Consumer,Basic Plan,3,29
+S-02862,2025-09-12,Mobile App,Business,Pro Plan,3,79
+S-02863,2025-09-08,Web,Business,Basic Plan,4,29
+S-02864,2025-11-02,Web,Consumer,Pro Plan,1,79
+S-02865,2025-07-03,Web,Consumer,Pro Plan,1,79
+S-02866,2025-03-06,Store,Consumer,Pro Plan,3,79
+S-02867,2025-11-13,Web,Business,Pro Plan,5,79
+S-02868,2025-06-16,Mobile App,Consumer,Basic Plan,1,29
+S-02869,2025-09-11,Store,Business,Basic Plan,3,29
+S-02870,2025-04-16,Store,Business,Basic Plan,3,29
+S-02871,2025-03-06,Mobile App,Business,Basic Plan,4,29
+S-02872,2025-08-24,Web,Business,Pro Plan,3,79
+S-02873,2025-01-20,Mobile App,Business,Basic Plan,3,29
+S-02874,2025-11-01,Web,Business,Basic Plan,4,29
+S-02875,2025-04-23,Web,Consumer,Basic Plan,3,29
+S-02876,2025-07-29,Store,Business,Training,1,149
+S-02877,2025-02-08,Web,Business,Basic Plan,2,29
+S-02878,2025-05-17,Web,Consumer,Pro Plan,5,79
+S-02879,2025-09-18,Mobile App,Consumer,Pro Plan,2,79
+S-02880,2025-08-18,Store,Business,Pro Plan,5,79
+S-02881,2025-07-16,Web,Consumer,Basic Plan,2,29
+S-02882,2025-09-27,Web,Consumer,Basic Plan,4,29
+S-02883,2025-01-18,Store,Business,Pro Plan,1,79
+S-02884,2025-08-31,Store,Business,Basic Plan,5,29
+S-02885,2025-11-20,Web,Consumer,Enterprise Plan,5,249
+S-02886,2025-06-18,Store,Business,Pro Plan,2,79
+S-02887,2025-03-30,Store,Business,Pro Plan,4,79
+S-02888,2025-04-27,Store,Business,Pro Plan,4,79
+S-02889,2025-01-30,Store,Consumer,Basic Plan,5,29
+S-02890,2025-08-27,Store,Business,Enterprise Plan,1,249
+S-02891,2025-08-03,Mobile App,Business,Enterprise Plan,4,249
+S-02892,2025-11-07,Web,Business,Basic Plan,4,29
+S-02893,2025-04-15,Store,Business,Basic Plan,2,29
+S-02894,2025-08-09,Web,Business,Add-on Support,3,19
+S-02895,2025-01-07,Mobile App,Business,Pro Plan,2,79
+S-02896,2025-11-25,Store,Consumer,Pro Plan,5,79
+S-02897,2025-06-09,Store,Consumer,Enterprise Plan,5,249
+S-02898,2025-10-04,Web,Business,Pro Plan,3,79
+S-02899,2025-12-11,Store,Business,Basic Plan,3,29
+S-02900,2025-11-03,Store,Consumer,Basic Plan,1,29
+S-02901,2025-02-27,Store,Business,Basic Plan,2,29
+S-02902,2025-06-11,Web,Business,Pro Plan,1,79
+S-02903,2025-12-14,Store,Business,Add-on Support,3,19
+S-02904,2025-01-16,Store,Consumer,Add-on Support,1,19
+S-02905,2025-03-01,Store,Consumer,Basic Plan,5,29
+S-02906,2025-08-10,Web,Business,Basic Plan,5,29
+S-02907,2025-07-16,Mobile App,Business,Add-on Support,3,19
+S-02908,2025-11-05,Web,Business,Pro Plan,5,79
+S-02909,2025-05-08,Web,Business,Training,5,149
+S-02910,2025-06-04,Mobile App,Consumer,Basic Plan,2,29
+S-02911,2025-09-14,Web,Consumer,Pro Plan,1,79
+S-02912,2025-04-14,Mobile App,Business,Basic Plan,1,29
+S-02913,2025-11-24,Store,Consumer,Training,1,149
+S-02914,2025-07-24,Web,Business,Basic Plan,4,29
+S-02915,2025-06-16,Web,Consumer,Add-on Support,1,19
+S-02916,2025-07-19,Store,Consumer,Enterprise Plan,1,249
+S-02917,2025-12-03,Store,Business,Training,2,149
+S-02918,2025-04-28,Store,Business,Basic Plan,3,29
+S-02919,2025-12-25,Web,Business,Pro Plan,2,79
+S-02920,2025-01-28,Web,Consumer,Pro Plan,1,79
+S-02921,2025-04-18,Web,Business,Add-on Support,5,19
+S-02922,2025-05-02,Mobile App,Consumer,Add-on Support,5,19
+S-02923,2025-08-02,Store,Business,Basic Plan,1,29
+S-02924,2025-10-27,Store,Business,Pro Plan,5,79
+S-02925,2025-01-10,Mobile App,Business,Pro Plan,1,79
+S-02926,2025-05-06,Mobile App,Consumer,Basic Plan,4,29
+S-02927,2025-06-02,Mobile App,Business,Basic Plan,5,29
+S-02928,2025-10-28,Mobile App,Consumer,Basic Plan,3,29
+S-02929,2025-10-01,Web,Business,Basic Plan,5,29
+S-02930,2025-11-10,Mobile App,Consumer,Basic Plan,4,29
+S-02931,2025-08-06,Web,Business,Pro Plan,4,79
+S-02932,2025-12-22,Mobile App,Consumer,Basic Plan,5,29
+S-02933,2025-12-28,Store,Business,Add-on Support,3,19
+S-02934,2025-01-27,Mobile App,Business,Basic Plan,4,29
+S-02935,2025-11-17,Web,Consumer,Basic Plan,1,29
+S-02936,2025-09-30,Mobile App,Business,Pro Plan,1,79
+S-02937,2025-11-19,Store,Consumer,Enterprise Plan,2,249
+S-02938,2025-12-03,Web,Business,Training,1,149
+S-02939,2025-03-08,Store,Business,Add-on Support,4,19
+S-02940,2025-09-10,Store,Business,Basic Plan,5,29
+S-02941,2025-03-03,Web,Business,Pro Plan,5,79
+S-02942,2025-04-29,Web,Business,Basic Plan,5,29
+S-02943,2025-09-08,Mobile App,Consumer,Basic Plan,3,29
+S-02944,2025-03-11,Mobile App,Consumer,Basic Plan,3,29
+S-02945,2025-09-19,Web,Business,Basic Plan,1,29
+S-02946,2025-10-10,Web,Business,Pro Plan,4,79
+S-02947,2025-08-26,Web,Consumer,Add-on Support,5,19
+S-02948,2025-04-25,Web,Business,Add-on Support,2,19
+S-02949,2025-12-27,Store,Consumer,Add-on Support,3,19
+S-02950,2025-12-09,Web,Consumer,Basic Plan,1,29
+S-02951,2025-06-12,Store,Consumer,Basic Plan,2,29
+S-02952,2025-09-17,Web,Business,Pro Plan,2,79
+S-02953,2025-01-29,Web,Consumer,Pro Plan,3,79
+S-02954,2025-03-25,Web,Consumer,Pro Plan,5,79
+S-02955,2025-06-10,Store,Business,Basic Plan,4,29
+S-02956,2025-03-02,Web,Business,Pro Plan,1,79
+S-02957,2025-06-17,Mobile App,Consumer,Basic Plan,5,29
+S-02958,2025-08-18,Store,Business,Basic Plan,4,29
+S-02959,2025-08-25,Store,Consumer,Enterprise Plan,5,249
+S-02960,2025-06-23,Mobile App,Consumer,Basic Plan,1,29
+S-02961,2025-05-17,Store,Consumer,Basic Plan,1,29
+S-02962,2025-10-27,Store,Consumer,Training,2,149
+S-02963,2025-04-03,Web,Consumer,Basic Plan,4,29
+S-02964,2025-04-13,Web,Consumer,Add-on Support,5,19
+S-02965,2025-05-04,Store,Business,Enterprise Plan,2,249
+S-02966,2025-01-20,Store,Business,Basic Plan,1,29
+S-02967,2025-02-16,Web,Consumer,Training,2,149
+S-02968,2025-06-03,Web,Business,Pro Plan,3,79
+S-02969,2025-11-28,Mobile App,Business,Pro Plan,1,79
+S-02970,2025-08-04,Mobile App,Business,Pro Plan,3,79
+S-02971,2025-07-07,Web,Business,Pro Plan,1,79
+S-02972,2025-07-13,Mobile App,Consumer,Enterprise Plan,4,249
+S-02973,2025-06-18,Mobile App,Business,Pro Plan,4,79
+S-02974,2025-09-27,Store,Consumer,Basic Plan,1,29
+S-02975,2025-10-09,Mobile App,Consumer,Basic Plan,2,29
+S-02976,2025-03-31,Web,Consumer,Enterprise Plan,2,249
+S-02977,2025-10-10,Mobile App,Business,Basic Plan,1,29
+S-02978,2025-03-03,Mobile App,Consumer,Basic Plan,3,29
+S-02979,2025-09-13,Web,Business,Pro Plan,4,79
+S-02980,2025-08-10,Web,Consumer,Pro Plan,1,79
+S-02981,2025-09-16,Web,Consumer,Enterprise Plan,2,249
+S-02982,2025-01-27,Mobile App,Consumer,Basic Plan,5,29
+S-02983,2025-02-02,Store,Business,Pro Plan,3,79
+S-02984,2025-07-24,Store,Consumer,Pro Plan,2,79
+S-02985,2025-12-20,Store,Consumer,Add-on Support,4,19
+S-02986,2025-12-25,Mobile App,Consumer,Basic Plan,3,29
+S-02987,2025-02-03,Mobile App,Consumer,Add-on Support,5,19
+S-02988,2025-08-11,Web,Consumer,Pro Plan,4,79
+S-02989,2025-07-27,Mobile App,Consumer,Training,2,149
+S-02990,2025-10-05,Web,Consumer,Enterprise Plan,4,249
+S-02991,2025-11-19,Store,Consumer,Pro Plan,5,79
+S-02992,2025-01-28,Mobile App,Consumer,Basic Plan,2,29
+S-02993,2025-03-22,Mobile App,Business,Add-on Support,2,19
+S-02994,2025-09-11,Web,Business,Basic Plan,5,29
+S-02995,2025-04-27,Mobile App,Business,Add-on Support,4,19
+S-02996,2025-07-26,Store,Business,Basic Plan,2,29
+S-02997,2025-09-08,Store,Business,Basic Plan,3,29
+S-02998,2025-03-02,Store,Consumer,Add-on Support,1,19
+S-02999,2025-02-20,Store,Consumer,Add-on Support,1,19
+S-03000,2025-04-23,Mobile App,Business,Basic Plan,4,29
