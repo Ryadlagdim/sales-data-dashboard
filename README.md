@@ -8,6 +8,10 @@ Builds a self-contained, interactive HTML sales dashboard from a CSV dataset usi
 
 ![Dashboard](screenshots/dashboard.png)
 
+Responsive from 375px phones to wide desktops:
+
+<img src="screenshots/mobile.png" alt="Mobile view" width="260">
+
 ## What it does
 
 1. `data/generate_dataset.py` creates a reproducible 3,000-row e-commerce dataset (channels, segments, products, quantities, prices).

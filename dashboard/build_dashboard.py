@@ -13,6 +13,7 @@ TEMPLATE = """<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sales Dashboard 2025</title>
 <style>
   body {{ font-family: 'Segoe UI', sans-serif; background: #0f111a; color: #e6e9f0;
@@ -24,6 +25,10 @@ TEMPLATE = """<!DOCTYPE html>
   .kpi .value {{ font-size: 26px; font-weight: 700; color: #66d9a8; }}
   .kpi .label {{ color: #9aa3b2; font-size: 13px; }}
   .chart {{ background: #181c2b; border-radius: 12px; padding: 12px; margin-bottom: 20px; }}
+  .kpi {{ flex: 1 1 150px; min-width: 0; }}
+  .chart {{ overflow: hidden; }}
+  .chart .plotly-graph-div {{ max-width: 100%; }}
+  @media (max-width: 600px) {{ body {{ padding: 14px; }} h1 {{ font-size: 19px; }} .kpi {{ padding: 12px 16px; }} .kpi .value {{ font-size: 22px; }} .chart {{ padding: 6px; }} }}
 </style>
 </head>
 <body>
