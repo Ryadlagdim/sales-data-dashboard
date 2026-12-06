@@ -1,5 +1,7 @@
 # Sales Data Dashboard
 
+**Live demo:** [https://ryadlagdim.github.io/sales-data-dashboard/output/dashboard.html](https://ryadlagdim.github.io/sales-data-dashboard/output/dashboard.html)
+
 Builds a self-contained, interactive HTML sales dashboard from a CSV dataset using Python, pandas and plotly. Open the result in any browser, no server needed.
 
 ## Screenshots
